@@ -16,7 +16,7 @@ If you board has Z-Limit on pin 11 make sure to comment out
 `#define VARIABLE_SPINDLE `  
 In the **config.h** file in the GRBL library
 
-## Raspberry Pi:
+## Raspberry Pi
 [Raspberry Pi CNC Shield](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC)
 
 ## Sensors
@@ -27,14 +27,13 @@ In the **config.h** file in the GRBL library
 * [Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
 * [Stepper Drivers - DRV8825](https://www.pololu.com/product/2133)
 
-# Software / Firmware:
-
+# Software / Firmware
 ## GRBL
 The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)  
 Later versions or GRBL are not supported  
 [GRBL v0.9 - cheat sheet](http://www.diymachining.com/downloads/GRBL_Settings_Pocket_Guide_Rev_B.pdf)
 
-## Microscope Control:
+## Microscope Control
 * [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
 * Node.js Based [UVCC](https://www.npmjs.com/package/uvcc)
 * [Pythoin UVC Library](https://github.com/pupil-labs/pyuvc)
