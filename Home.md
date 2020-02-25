@@ -24,7 +24,8 @@ In the **config.h** file in the GRBL library
 * [Temperature Sensor](https://www.adafruit.com/product/1748)
 
 ## Motors
-[Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
+* [Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
+* [Stepper Drivers - DRV8825](https://www.pololu.com/product/2133)
 
 # Software / Firmware:
 
