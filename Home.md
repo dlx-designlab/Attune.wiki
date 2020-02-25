@@ -25,6 +25,8 @@ In the **config.h** file in the GRBL library
 [Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
 
 # Software:
+
+## GRBL
 The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)
 Later versions or GRBL are not supported  
 [GRBL v0.9 - cheat sheet](http://www.diymachining.com/downloads/GRBL_Settings_Pocket_Guide_Rev_B.pdf)
