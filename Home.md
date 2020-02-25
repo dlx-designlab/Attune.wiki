@@ -6,11 +6,11 @@ See some details about the project specs and guidelines below
 [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
 
 ## Arduino
-[Arduino CNC Shield](https://blog.protoneer.co.nz/arduino-cnc-shield/)
-Important: 
+[Arduino CNC Shield](https://blog.protoneer.co.nz/arduino-cnc-shield/)  
+**Important:**
 Check the shield version as the Z-Limit and the Spindle enable pins might be flipped.
-If you board has Z-Limit on pin 11 make sure to comment out 
-`#define VARIABLE_SPINDLE `
+If you board has Z-Limit on pin 11 make sure to comment out  
+`#define VARIABLE_SPINDLE `  
 In the **config.h** file in the GRBL library
 
 ## Raspberry Pi:
