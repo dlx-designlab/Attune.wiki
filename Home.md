@@ -27,7 +27,7 @@ In the **config.h** file in the GRBL library
 # Software / Firmware:
 
 ## GRBL
-The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)
+The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)  
 Later versions or GRBL are not supported  
 [GRBL v0.9 - cheat sheet](http://www.diymachining.com/downloads/GRBL_Settings_Pocket_Guide_Rev_B.pdf)
 
