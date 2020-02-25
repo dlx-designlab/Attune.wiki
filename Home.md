@@ -3,7 +3,8 @@ See some details about the project specs and guidelines below
 
 # Hardware
 ## Microscope
-[Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
+* [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
+* [G-Scope Stand](http://www.genie-tech.co.kr/document/english/product/G-SCOPE_STAND.php)
 
 ## Arduino
 [Arduino CNC Shield](https://blog.protoneer.co.nz/arduino-cnc-shield/)  
