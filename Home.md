@@ -24,7 +24,7 @@ In the **config.h** file in the GRBL library
 ## Motors
 [Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
 
-# Software:
+# Software / Firmware:
 
 ## GRBL
 The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)
@@ -32,6 +32,7 @@ Later versions or GRBL are not supported
 [GRBL v0.9 - cheat sheet](http://www.diymachining.com/downloads/GRBL_Settings_Pocket_Guide_Rev_B.pdf)
 
 ## Microscope Control:
+* [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
 * Node.js Based [UVCC](https://www.npmjs.com/package/uvcc)
 * [Pythoin UVC Library](https://github.com/pupil-labs/pyuvc)
 * [Linux V4L2-CTL](https://www.kurokesu.com/main/2016/01/16/manual-usb-camera-settings-in-linux/)
