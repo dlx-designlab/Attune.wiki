@@ -1,0 +1,35 @@
+# Welcome to the Attune Project wiki!
+See some details about the project specs and guidelines below
+
+# Hardware
+## Microscope
+[Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
+
+## Arduino
+[Arduino CNC Shield](https://blog.protoneer.co.nz/arduino-cnc-shield/)
+Important: 
+Check the shield version as the Z-Limit and the Spindle enable pins might be flipped.
+If you board has Z-Limit on pin 11 make sure to comment out 
+`#define VARIABLE_SPINDLE `
+In the **config.h** file in the GRBL library
+
+## Raspberry Pi:
+[Raspberry Pi CNC Shield](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC)
+
+## Sensors
+* [TOF Sensor](https://www.adafruit.com/product/3316)
+* [Temperature Sensor](https://www.adafruit.com/product/1748)
+
+## Motors
+[Nema8 Stepper 2x2x4cm ](https://www.amazon.co.jp/dp/B07CPLH7DG/ref=sr_1_1?keywords=nema+8&qid=1582629384&sr=8-1)
+
+# Software:
+The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)
+Later versions or GRBL are not supported
+
+## Microscope Control:
+* Node.js Based [UVCC](https://www.npmjs.com/package/uvcc)
+* [Pythoin UVC Library](https://github.com/pupil-labs/pyuvc)
+* [Linux V4L2-CTL](https://www.kurokesu.com/main/2016/01/16/manual-usb-camera-settings-in-linux/)
+* [v4l2-ctl Manual](https://www.mankier.com/1/v4l2-ctl)
+
