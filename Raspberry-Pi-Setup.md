@@ -4,5 +4,5 @@
 2. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 3. [Install fswebcam](https://www.raspberrypi.org/documentation/usage/webcams/) for USB webcams support
 4. [Install CMake and OpenCV 4.0.0](https://circuitdigest.com/microcontroller-projects/how-to-install-python-opencv-on-raspberry-pi)
-5.
+5. [Another Tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/) to install OpenCV 4 on Raspbian Buster
 6.
