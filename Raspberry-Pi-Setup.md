@@ -3,6 +3,6 @@
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 3. [Install fswebcam](https://www.raspberrypi.org/documentation/usage/webcams/) for USB webcams support
-4. [install CMake and OpenCV 4.0.0](https://circuitdigest.com/microcontroller-projects/how-to-install-python-opencv-on-raspberry-pi)
+4. [Install CMake and OpenCV 4.0.0](https://circuitdigest.com/microcontroller-projects/how-to-install-python-opencv-on-raspberry-pi)
 5.
 6.
