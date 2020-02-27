@@ -37,6 +37,7 @@ Later versions or GRBL are not supported
 * [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
 * Node.js Based [UVCC](https://www.npmjs.com/package/uvcc)
 * [Pythoin UVC Library](https://github.com/pupil-labs/pyuvc)
+* [RaspberryPi Webcam](https://www.raspberrypi.org/documentation/usage/webcams/)
 * [Linux V4L2-CTL](https://www.kurokesu.com/main/2016/01/16/manual-usb-camera-settings-in-linux/)
 * [v4l2-ctl Manual](https://www.mankier.com/1/v4l2-ctl)
 
