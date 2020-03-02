@@ -5,4 +5,6 @@
 3. [Install fswebcam](https://www.raspberrypi.org/documentation/usage/webcams/) for USB webcams support
 4. [Install CMake and OpenCV 4.0.0](https://circuitdigest.com/microcontroller-projects/how-to-install-python-opencv-on-raspberry-pi)
 5. [Another Tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/) to install OpenCV 4 on Raspbian Buster
-6.
+6. Install libusb: `sudo apt-get install libusb-1.0`
+7. Install [pyuvc](https://github.com/pupil-labs/pyuvc)
+
