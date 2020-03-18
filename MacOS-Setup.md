@@ -1,2 +1,2 @@
 **Note for Catalina** (10.15): 
-When installing pyuvc you will need to install the Pupil Labs version of libuvc. If you are on Catalina please follow [these instructions](https://github.com/pupil-labs/pupil/blob/master/docs/dependencies-macos.md#libuvc)
+When installing pyuvc you will need to install the Pupil Labs **Fixed-Version** of libuvc. If you are on Catalina please follow [these instructions](https://github.com/pupil-labs/pupil/blob/master/docs/dependencies-macos.md#libuvc)
