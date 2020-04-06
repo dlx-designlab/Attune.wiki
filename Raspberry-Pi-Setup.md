@@ -7,3 +7,6 @@
 5. Attach a G-Scope to the Pi
 6. Download and run the [uvc-test.py](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/YurisTests/uvc-test.py) example to check OpenCV and pyuvc were installed correctly
 7. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
+
+
+[Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
