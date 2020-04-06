@@ -6,7 +6,5 @@
 4. [Install OpenCV 4](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/) Pay close attention to all the steps, some you can skip as you already did them in step 3
 5. Attach a G-Scope to the Pi
 6. Download and run the [uvc-test.py](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/YurisTests/uvc-test.py) example to check OpenCV and pyuvc were installed correctly
-7. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
-
-
-[Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+7. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
+8. [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
