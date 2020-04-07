@@ -16,8 +16,8 @@
 ## Downloading Captured Image files from the Pi
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
 * Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
-* Type in:  
+* To download all the captured images stored on the Pi, Type in:  
  `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
-* If you want to download the data of a specific user add his UUID to the Path:  
+* If you want to download the images of a specific user add his UUID to the Path:  
  `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics/ABCD1234 local-copy-of-folder-name`
 
