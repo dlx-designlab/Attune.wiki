@@ -13,7 +13,7 @@
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
 * Open a terminal and type in: `ssh pi@192.168.4.1`
 
-## Downloading files from the Pi:
+## Downloading Captured Image files from the Pi:
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
 * Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
 * Type in:  
