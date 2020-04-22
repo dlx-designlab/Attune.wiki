@@ -31,7 +31,9 @@ If everything was installed correctly you should see the video feed from the sco
 10. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
 Name the AP using the following convention:  
 scoPi_[Attached Gscope Number] for example: **"scoPi_04"**
-11. Change Pi boot settings to "Boot to CLI" in Pi Preferences > Raspberry Pi Configuration
+11. In Pi Preferences > Raspberry Pi Configuration:  
+    - Change Pi boot settings to "Boot to CLI"
+    - Enable the SSH interface
 11. 
 12. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
