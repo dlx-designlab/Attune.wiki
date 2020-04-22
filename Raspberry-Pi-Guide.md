@@ -45,12 +45,35 @@ macaddr_acl=0
 auth_algs=1  
 ignore_broadcast_ssid=0
 ```
-12. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up: follow [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux) with the following notes:  
-    - `sudo apt-get install supervisor`  
-    - `pip3 install gunicorn`
-    - Skip to the "Setting Up Gunicorn and Supervisor" part
-    - 
-13. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+12. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
+`sudo apt-get install supervisor`  
+`pip3 install gunicorn`  
+`sudo reboot now`  
+  
+`sudo nano /etc/supervisor/conf.d/scope_app.conf`  
+  
+Input the following settings and save the file:  
+```
+[program:scope_app]
+command=/home/pi/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=4 app:APP
+directory=/home/pi/Projects/Attune/scope_control_app
+user=pi
+autostart=true
+autorestart=true
+stopasgroup=true
+killasgroup=true
+```  
+  
+Restart supervisorctl and reboot the Pi:  
+`sudo supervisorctl reload`  
+`sudo reboot now`
+
+Upon reboot the "scope_control_app" should be launced, the GScope Light should turn on and the GScope screen should read "Capillary".  
+Connect to the WiFi Access Point "scoPi_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
+On an a Mobile phone you can select to add this Link to your Home-Screen so it Acts like an app
+13. Save your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+
+More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
