@@ -1,5 +1,8 @@
-# Pi Setup step by step:
+# Raspberry Pi Setup:
+## Clone pre-configured Image:
+tbd...
 
+## Step by step:
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
@@ -28,8 +31,9 @@ If everything was installed correctly you should see the video feed from the sco
 10. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
 Name the AP using the following convention:  
 scoPi_[Attached Gscope Number] for example: **"scoPi_04"**
+11. Change Pi boot settings to "Boot to CLI" in Pi Preferences > Raspberry Pi Configuration
 11. 
-12. [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+12. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
