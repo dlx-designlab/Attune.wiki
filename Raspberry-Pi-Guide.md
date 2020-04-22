@@ -34,43 +34,43 @@ If everything was installed correctly you should see the video feed from the sco
 11. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
 When configuring the "hostapd.conf" file use the settings below.  
 **IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04`
-```
-interface=wlan0  
-driver=nl80211
-ssid=scoPi_YourGscope##  
-hw_mode=g  
-channel=7  
-wmm_enabled=0  
-macaddr_acl=0  
-auth_algs=1  
-ignore_broadcast_ssid=0
-```
+    ```
+    interface=wlan0  
+    driver=nl80211
+    ssid=scoPi_YourGscope##  
+    hw_mode=g  
+    channel=7  
+    wmm_enabled=0  
+    macaddr_acl=0  
+    auth_algs=1  
+    ignore_broadcast_ssid=0
+    ```
 12. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`  
 `sudo reboot now`  
   
-`sudo nano /etc/supervisor/conf.d/scope_app.conf`  
+    create a new config file for the "scope_control_app":   
+    `sudo nano /etc/supervisor/conf.d/scope_app.conf`  
   
-Input the following settings and save the file:  
-```
-[program:scope_app]
-command=/home/pi/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=4 app:APP
-directory=/home/pi/Projects/Attune/scope_control_app
-user=pi
-autostart=true
-autorestart=true
-stopasgroup=true
-killasgroup=true
-```  
+    Input the following settings and save the file:  
+    ```
+    [program:scope_app]
+    command=/home/pi/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=4 app:APP
+    directory=/home/pi/Projects/Attune/scope_control_app
+    user=pi
+    autostart=true
+    autorestart=true
+    stopasgroup=true
+    killasgroup=true
+    ```  
   
-Restart supervisorctl and reboot the Pi:  
-`sudo supervisorctl reload`  
-`sudo reboot now`
+    Reboot the Pi:  
+    `sudo reboot now`
 
-Upon reboot the "scope_control_app" should be launced, the GScope Light should turn on and the GScope screen should read "Capillary".  
-Connect to the WiFi Access Point "scoPi_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
-On an a Mobile phone you can select to add this Link to your Home-Screen so it Acts like an app
+    Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
+    Connect to the WiFi Access Point "scoPi_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
+    On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.
 13. Save your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
 More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
