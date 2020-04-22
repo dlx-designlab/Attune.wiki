@@ -12,7 +12,7 @@ update the `ssid=scoPi_##` line and save the file
 7. Reboot the pi
 8. Check everything works as expected:
     - The scope_control_app starts upon boot - GScope Light goes on and the screen says "Capillary"
-    - WiFi-AP "scoPi_##" is Available
+    - WiFi-AP "**scoPi_##**" is Available
     - Connection to http://192.168.4.1:8000  work from another device (phone or laptop)
 
 ## Step by step from scratch:
