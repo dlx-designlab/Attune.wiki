@@ -4,14 +4,15 @@
 2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
 3. Insert the card into a RaspberryPi
 3. Upon 1st boot make sure to expand the file-system. The Pi should do it automatically, so keep attention to the terminal log)
-4. Check file-system was expanded to accommodate all the space available on the SD card: `df -h`
+4. Check the file-system was expanded to accommodate all the space available on the SD card:  
+`df -h`
 6. Update the WiFi-AP SSID to correspond with Attached the GScope number:  
 `sudo nano /etc/hostapd/hostapd.conf`  
 update the `ssid=scoPi_##` line and save the file
 7. Reboot the pi
 8. Check everything works as expected:
     - The scope_control_app starts upon boot - GScope Light goes on and the screen says "Capillary"
-    - WiFi-AP is Available
+    - WiFi-AP "scoPi_##" is Available
     - Connection to http://192.168.4.1:8000  work from another device (phone or laptop)
 
 ## Step by step from scratch:
