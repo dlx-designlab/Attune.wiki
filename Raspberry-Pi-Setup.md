@@ -32,12 +32,12 @@ If everything was installed correctly you should see the video feed from the sco
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
 11. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
-When configuring the "hostapd.conf" file use the settings below  
-**important**: change the "GScopeNumber" to to the number of the actual G-Scope attached to your station. e.g. scoPi_04):  
+When configuring the "hostapd.conf" file use the settings below.  
+**IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04`
 ```
 interface=wlan0  
 driver=nl80211
-ssid=scoPi_GscopeNumber  
+ssid=scoPi_YourGscope##  
 hw_mode=g  
 channel=7  
 wmm_enabled=0  
@@ -45,7 +45,11 @@ macaddr_acl=0
 auth_algs=1  
 ignore_broadcast_ssid=0
 ```
-12. 
+12. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up: follow [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux) with the following notes:  
+    - `sudo apt-get install supervisor`  
+    - `pip3 install gunicorn`
+    - Skip to the "Setting Up Gunicorn and Supervisor" part
+    - 
 13. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
 ## Access the Pi via SSH
