@@ -88,7 +88,7 @@ When configuring the "hostapd.conf" file use the settings below.
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
 13. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
-The backup IMG will be quite big (same size as the SD card), you can shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
+The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
