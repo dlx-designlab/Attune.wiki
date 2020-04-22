@@ -93,8 +93,8 @@ The backup IMG will be quite big (same size as the SD card), shrink it using thi
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (ssid: scopPi_##)
 * Open a terminal and type in: `ssh pi@192.168.4.1`
-* Username: pi  
-pass: attune2020
+* U: pi  
+P: attune2020
 
 ## Downloading Captured Image files from the Pi
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
