@@ -1,5 +1,5 @@
 # Raspberry Pi Setup:
-## Use a pre-configured SD card Image:
+## Using a preconfigured SD card Image:
 1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside
 2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
 3. Insert the card into a RaspberryPi
@@ -13,9 +13,9 @@ update the `ssid=scoPi_##` line and save the file
 8. Check everything works as expected:
     - The scope_control_app starts upon boot - GScope Light goes on and the screen says "Capillary"
     - WiFi-AP "**scoPi_##**" is Available
-    - Connection to http://192.168.4.1:8000  work from another device (phone or laptop)
+    - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
-## Step by step from scratch:
+## Fresh Install Step by step:
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
