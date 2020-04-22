@@ -1,4 +1,4 @@
-# Pi Setup Checklist:
+# Pi Setup step by step:
 
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
@@ -15,12 +15,21 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 `pip3 install opencv-contrib-python==4.1.0.25`
 
 6. Attach a G-Scope to the Pi
-7. Clone the "scope_pi_app" branch of this repo:
-`mkdir`
-
-8. Download and run the [uvc-test.py](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/YurisTests/uvc-test.py) example to check OpenCV and pyuvc were installed correctly
-9. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
-10. [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+7. Clone the "scope_pi_app" branch of this repo:  
+`mkdir ~/Projects`  
+`cd ~/Projects/`  
+`git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
+8. Try running the scope control app:  
+`cd ~/Projects/Attune/scope_control_app`  
+`flask run`  
+Open a browser and navigate to: http://localhost:5000/  
+If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
+9. Grab a coffee
+10. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
+Name the AP using the following convention:  
+scoPi_[Attached Gscope Number] for example: **"scoPi_04"**
+11. 
+12. [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
