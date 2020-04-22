@@ -1,8 +1,12 @@
 # Raspberry Pi Setup:
-## Clone pre-configured Image:
-tbd...
+## Use a pre-configured SD card Image:
+1. Download this Zip  and Extract the IMG file inside
+2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
+3. Insert the card into a RaspberryPi
+3. Upon 1st boot make sure to expand the file-system (the Pi might do it automatically, so keep attention to the messages)
+4. Check file-system was expanded to accommodate all the space available on the SD card: `df -h`
 
-## Step by step:
+## Step by step from scratch:
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
@@ -74,7 +78,8 @@ When configuring the "hostapd.conf" file use the settings below.
   
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
-13. Save your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+13. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+The backup IMG will be quite big (same size as the SD card), you can shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
