@@ -1,6 +1,6 @@
 # Raspberry Pi Setup:
 ## Use a pre-configured SD card Image:
-1. Download this Zip  and Extract the IMG file inside
+1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside
 2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
 3. Insert the card into a RaspberryPi
 3. Upon 1st boot make sure to expand the file-system. The Pi should do it automatically, so keep attention to the terminal log)
