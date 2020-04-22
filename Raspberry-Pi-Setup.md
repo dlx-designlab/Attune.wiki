@@ -28,14 +28,25 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 Open a browser and navigate to: http://localhost:5000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 9. Grab a coffee
-10. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
-Name the AP using the following convention:  
-scoPi_[Attached Gscope Number] for example: **"scoPi_04"**
-11. In Pi Preferences > Raspberry Pi Configuration:  
+10. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-11. 
-12. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
+11. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
+When configuring the "hostapd.conf" file use the settings below  
+**important**: change the "GScopeNumber" to to the number of the actual G-Scope attached to your station. e.g. scoPi_04):  
+```
+interface=wlan0  
+driver=nl80211
+ssid=scoPi_GscopeNumber  
+hw_mode=g  
+channel=7  
+wmm_enabled=0  
+macaddr_acl=0  
+auth_algs=1  
+ignore_broadcast_ssid=0
+```
+12. 
+13. ave your current setup: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)
 
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (default ssid: scopPi)
