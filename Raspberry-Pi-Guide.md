@@ -15,7 +15,7 @@ update the `ssid=scoPi_##` line and save the file
     - WiFi-AP "**scoPi_##**" is Available
     - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
-## Fresh Install Step by step:
+## Fresh Install Step by Step:
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
