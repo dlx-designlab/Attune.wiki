@@ -106,7 +106,7 @@ P: attune2020
 
 ## Update Default Scope Settings
 1. [Connect to the Pi via SSH](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide#access-the-pi-via-ssh)
-2. The default capture settings are saved inside the scope_settings.json file:  
+2. The default capture settings are saved inside the "scope_settings.json" file:  
 `sudo nano Projects/Attune/scope_control_app/scope_settings.json `
 3. Update the settings and save the file
 4. Reboot the Pi
