@@ -178,7 +178,8 @@ You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en
 11. Get the latest version of the app from Github:  
 `git pull`  
 Input your Github username and password.  
-If successful, you should see the list of the updated files.
+If successful, you should see the list of the updated files (something similar to this):  
+![git pull screenshot](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/git-update-screenshot.png)
 
 12. Activate the "scopi_##" Network:  
 `sudo nano /etc/dhcpcd.conf `  
