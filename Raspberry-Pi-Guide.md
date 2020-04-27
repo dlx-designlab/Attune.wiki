@@ -126,8 +126,9 @@ In order to update the Scope-Control app to the latest version you will need to:
 1. Turn on the scope and connect to the "scoPi_##" hotspot
 
 2. Connect to the Pi via SSH:
-    * On MacOS/Linux open terminal and type: `ssh pi@raspberrypi.local`
-    * On Windows use [PuTTY](https://www.putty.org/) and open a new SSH connection to: "raspberrypi.local" (you might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en_US) to be able to connect to ".local" hostnames)  
+    * **On MacOS/Linux** open terminal and type: `ssh pi@raspberrypi.local`
+    * **On Windows** use [PuTTY](https://www.putty.org/) and open a new SSH connection to: "raspberrypi.local"  
+You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en_US) to be able to connect to "hostname.local" address instead of an IP address
 
     If it's the 1st time you are connecting to this Pi, type in: 'yes'  
     Input password: attune2020  
