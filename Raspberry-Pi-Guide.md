@@ -116,7 +116,7 @@ P: attune2020
 # Updating
  
 In order to update the Scope-Control app to the latest version you will need to:
-1. Disable the #scoPi_##" hotspot
+1. Disable the "scoPi_##" hotspot
 2. Connect the Pi to your home/work wifi network which has access to the internet
 3. Download the update from this Github repo
 4. Re-enable the  #scoPi_##" hotspot
