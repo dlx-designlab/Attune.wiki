@@ -90,6 +90,8 @@ When configuring the "hostapd.conf" file use the settings below.
 13. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
+# Maintenance 
+
 ## Access the Pi via SSH
 * Connect to the Pi WiFi Hotspot (ssid: scopPi_##)
 * Open a terminal and type in: `ssh pi@192.168.4.1`
@@ -111,7 +113,8 @@ P: attune2020
 3. Update the settings and save the file
 4. Reboot the Pi
 
-## Update the Scope-Control app to the latest version:
+# Updating
+ 
 In order to update the Scope-Control app to the latest version you will need to:
 1. Disable the #scoPi_##" hotspot
 2. Connect the Pi to your home/work wifi network which has access to the internet
