@@ -167,9 +167,7 @@ You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en
 
 7. The Pi Should reboot and connect to your local WiFi network configured in step 4
 
-8. Connect your computer to the same local WiFi network and SSH into the Pi gain:  
-`ssh pi@raspberrypi.local`  
-Input password: attune2020
+8. Connect your computer to the same local WiFi network and SSH into the Pi gain (as described in step 2)
 
 9. Turn off the scope-control app:  
 `sudo supervisorctl stop scope_app`
