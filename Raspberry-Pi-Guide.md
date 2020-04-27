@@ -112,7 +112,15 @@ P: attune2020
 4. Reboot the Pi
 
 ## Update the Scope-Control app to the latest version:
-1. Turn on the scope and connect to the "scoPi_##" Hotspot
+In order to update the Scope-Control app to the latest version you will need to:
+* Disable the #scoPi_##" hotspot
+* Connect the Pi to your home/work wifi network which has access to the internet.
+* Download the update from this Github repo
+* Re-enable the  #scoPi_##" hotspot. 
+  
+Just follow the instructions below:  
+  
+1. Turn on the scope and connect to the "scoPi_##" hotspot
 
 2. Connect to the Pi via SSH:
     * On MacOS/Linux open terminal and type: `ssh pi@raspberrypi.local`
