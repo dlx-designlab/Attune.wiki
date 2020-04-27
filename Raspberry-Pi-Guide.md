@@ -118,7 +118,7 @@ In order to update the Scope-Control app to the latest version you will need to:
 * Download the update from this Github repo
 * Re-enable the  #scoPi_##" hotspot. 
   
-**Just follow the instructions below:  **
+**Just follow the instructions below:**  
   
 1. Turn on the scope and connect to the "scoPi_##" hotspot
 
