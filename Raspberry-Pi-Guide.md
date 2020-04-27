@@ -184,13 +184,13 @@ If successful, you should see the list of the updated files (something similar t
 12. Activate the "scopi_##" Network:  
 `sudo nano /etc/dhcpcd.conf `  
 Go to the bottom of the file and un-comment the last 3 lines, (remove '#' before each line) so it looks like this:  
-```
-interface wlan0
-    static ip_address=192.168.4.1/24
-    nohook wpa_supplicant
-```  
-Press CTL + X to save and close the file   
-Press 'Y' to confirm saving changes
+    ```
+    interface wlan0
+        static ip_address=192.168.4.1/24
+        nohook wpa_supplicant
+    ```  
+    Press CTL + X to save and close the file   
+    Press 'Y' to confirm saving changes
 
 13. Reboot the pi (the SSH connection to the pi will close):  
 `sudo reboot now`
