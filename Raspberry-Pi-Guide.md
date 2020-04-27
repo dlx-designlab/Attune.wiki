@@ -111,5 +111,82 @@ P: attune2020
 3. Update the settings and save the file
 4. Reboot the Pi
 
+## Update the Scope-Control app to the latest version:
+1. Turn on the scope and connect to the "scoPi_##" Hotspot
+
+2. Connect to the Pi via SSH:
+    * On MacOS/Linux open terminal and type: `ssh pi@raspberrypi.local`
+    * On Windows use Putty and open a new SSH connection to: "raspberrypi.local" (you might need to install bonjour to be able to connect to ".local" hostnames)  
+
+    If it's the 1st time you are connecting to this Pi, type in: 'yes'  
+    Input password: attune2020  
+    If successful, your command line should say: `pi@raspberrypi:~ $`
+
+3. Turn off the scope-control app: `sudo supervisorctl stop scope_app`
+
+4. Configure your WiFi settings (skip this step if you configured this before):  
+    `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`  
+  
+    Go to the bottom of the file and add the following:  
+    ```
+    network={
+        ssid="testing"
+        psk="testingPassword"
+    }
+    ```  
+    Update the `ssid` and the `psk` values to match your WiFi network Name and Password  
+    Press CTL + X to save and close the file  
+    Press 'Y' to confirm saving changes
+
+5. Disable the "scopi_##" Network:  
+`sudo nano /etc/dhcpcd.conf `  
+  
+    Go to the bottom of the file and comment the last 3 lines (add '#' before each line) so it looks like this:
+    ```
+    #interface wlan0
+    #    static ip_address=192.168.4.1/24
+    #    nohook wpa_supplicant
+    ```  
+    Press CTL + X to save and close the file  
+    Press 'Y' to confirm saving changes
+
+6. Reboot the pi (the SSH connection to the pi will close):  
+`sudo reboot now`
+
+7. The Pi Should reboot and connect to your local WiFi network configured in step 4
+
+8. SSH into the Pi gain:  
+`ssh pi@raspberrypi.local`  
+Input password: attune2020
+
+9. Turn off the scope-control app:  
+`sudo supervisorctl stop scope_app`
+
+10. Goto the App Directory:  
+`cd Projects/Attune/`
+
+11. Get the latest version of the app from Github:  
+`git pull`  
+Input your Github username and password.  
+If successful, you should see the list of the updated files.
+
+12. Activate the "scopi_##" Network:  
+`sudo nano /etc/dhcpcd.conf `  
+  
+Go to the bottom of the file and un-comment the last 3 lines, (remove '#' before each line) so it looks like this:  
+```
+interface wlan0
+    static ip_address=192.168.4.1/24
+    nohook wpa_supplicant
+```  
+Press CTL + X to save and close the file   
+Press 'Y' to confirm saving changes
+
+13. Reboot the pi (the SSH connection to the pi will close):  
+`sudo reboot now`
+
+14. Wait for the Pi to reboot.  
+Connect to the "scopi_##" network from your laptop or phone.  
+Check the app works and the new features are available!
 
 
