@@ -183,7 +183,6 @@ If successful, you should see the list of the updated files (something similar t
 
 12. Activate the "scopi_##" Network:  
 `sudo nano /etc/dhcpcd.conf `  
-  
 Go to the bottom of the file and un-comment the last 3 lines, (remove '#' before each line) so it looks like this:  
 ```
 interface wlan0
