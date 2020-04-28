@@ -131,6 +131,7 @@ In order to update the Scope-Control app to the latest version you will need to:
 You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en_US) to be able to connect to "hostname.local" address instead of an IP address
 
     If it's the 1st time you are connecting to this Pi, type in: 'yes'  
+    Input username (Windows only): pi
     Input password: attune2020  
     If successful, your command line should say: `pi@raspberrypi:~ $`
 
