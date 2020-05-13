@@ -30,21 +30,24 @@ update the `ssid=scoPi_##` line and save the file
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip3 install opencv-contrib-python==4.1.0.25`
 
-6. Attach a G-Scope to the Pi
-7. Clone the "scope_pi_app" branch of this repo:  
+6. Install few more required dependencies:  
+`pip3 install pyfolder`  
+`pip3 install pyzip`  
+7. Attach a G-Scope to the Pi
+8. Clone the "scope_pi_app" branch of this repo:  
 `mkdir ~/Projects`  
 `cd ~/Projects/`  
 `git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
-8. Try running the scope control app:  
+9. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
 Open a browser and navigate to: http://localhost:5000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
-9. Grab a coffee
-10. In Pi Preferences > Raspberry Pi Configuration:  
+10. Grab a coffee
+11. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-11. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
+12. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
 When configuring the "hostapd.conf" file use the settings below.  
 **IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04`
     ```
@@ -58,7 +61,7 @@ When configuring the "hostapd.conf" file use the settings below.
     auth_algs=1  
     ignore_broadcast_ssid=0
     ```
-12. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
+13. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`  
 `sudo reboot now`  
@@ -87,7 +90,7 @@ When configuring the "hostapd.conf" file use the settings below.
   
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
-13. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+14. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
