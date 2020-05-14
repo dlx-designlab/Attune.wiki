@@ -31,8 +31,7 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 `pip3 install opencv-contrib-python==4.1.0.25`
 
 6. Install few more required dependencies:  
-`pip3 install pyfolder`  
-`pip3 install pyzip`  
+`pip3 install pyfolder pyzip`  
 7. Attach a G-Scope to the Pi
 8. Clone the "scope_pi_app" branch of this repo:  
 `mkdir ~/Projects`  
