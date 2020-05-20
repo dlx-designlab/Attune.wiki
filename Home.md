@@ -29,9 +29,7 @@ In the **config.h** file in the GRBL library
 
 # Software / Firmware
 ## GRBL
-The Arduino CNC Board plays nice with [GRBL v0.9](https://github.com/grbl/grbl)  
-Later versions or GRBL are not supported  
-[GRBL v0.9 - cheat sheet](http://www.diymachining.com/downloads/GRBL_Settings_Pocket_Guide_Rev_B.pdf)
+See GRBL Page for more info
 
 ## Microscope Control
 * [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
