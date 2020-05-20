@@ -1,6 +1,9 @@
-Latest Settings:
+We use GRBL to control the X,Y,Z axis stepper motors on the self-positioning scope rig. 
+We are using GRBL 1.1 which comes pre-installed on the RaspberryPi CNC Hat.
+ 
+More information about working with and configuring GRBL can be found on the [GRBL Settings Wiki](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration)
 
-
+Latest Settings For our device v1.1:
 ```
 $0=10 (step pulse, usec)
 $1=25 (step idle delay, msec)
