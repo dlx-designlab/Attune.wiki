@@ -29,7 +29,7 @@ In the **config.h** file in the GRBL library
 
 # Software / Firmware
 ## GRBL
-See [GRBL Page](/GRBL) for more info
+See [GRBL Page](https://github.com/dlx-designlab/Attune/wiki/GRBL) for more info
 
 ## Microscope Control
 * [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
