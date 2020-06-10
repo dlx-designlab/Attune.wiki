@@ -26,6 +26,8 @@ update the `ssid=scoPi_##` line and save the file
 
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
+**IMPORTANT:** when installing `libuvc` use the modified version compatible with the G-Scope:  
+`git clone https://github.com/yurikleb/libuvc`
 5. Install OpenCV 4: Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip3 install opencv-contrib-python==4.1.0.25`
