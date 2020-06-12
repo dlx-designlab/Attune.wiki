@@ -1,4 +1,11 @@
 # Setup:
+## Requirements:
+1. Raspberry Pi3 or above
+2. SD Card (min 16gb)
+4. Raspberry Pi Power Supply. 2 Amps (10W) Min
+5. Good quality USB cable
+3. [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
+
 ## Using a preconfigured SD card Image:
 1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside
 2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
