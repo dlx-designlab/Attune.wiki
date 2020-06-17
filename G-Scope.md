@@ -1,0 +1,7 @@
+# Manual
+Each G-scope should have small booklet included in the box, describing the functionality of each button on the G-Scope. Get familiar with the manual as some buttons have miltiple functionalities which might come handdy when working with the scope.  
+
+# Updating Firmware
+1. Download the [Firmware Uploader and Drivers](https://drive.google.com/open?id=1YQM_qMEyGqQvfJqzLtM6RqQVSBEU1Ua9)
+3. Download [the latest firmware](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5) v.1.4.2 (recommended) or v.1.4.3 (bleeding edge)
+2. Follow [this manual](https://drive.google.com/open?id=12-oNxyQDORUEEqDXW5UGW7Cqoicm1LJv) to install the driver and update the firmware
