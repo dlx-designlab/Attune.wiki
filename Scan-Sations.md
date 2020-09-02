@@ -48,7 +48,8 @@
 - TOF Sensor Holder Attachment
 
 ### Mechanical Assembly
-1. Plate Adaptor Assembly
+1. Plate Adaptor Assembly  
+![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/assembly_anim_01.gif)
 2. Pre-Attach Motors to Brackets
 3. Y-Bracket Assembly on Stand Base
 4. X-Bracket Assembly
