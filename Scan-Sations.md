@@ -34,6 +34,7 @@
 * Solder Stepdown Input cable
 * Solder Pi Shield DC Power cable
 * Solder sensors to Grove cables
+* [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
 * Solder DC input cable and connector to the splitter
 * Solder Audio Jack and Socket
 * Solder 5V Connector to PI CNC Shield
