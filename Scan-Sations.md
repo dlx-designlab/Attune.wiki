@@ -49,6 +49,9 @@
 
 ### Mechanical Assembly
 1. Plate Adaptor Assembly  
+A few words and comments about this step go here.  
+Things to pay attention to links to files and anything else to make this step clear.  
+We can also make some imposrtant notes in **BOLD** or _italic_  
 ![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/assembly_anim_01.gif)
 2. Pre-Attach Motors to Brackets
 3. Y-Bracket Assembly on Stand Base
