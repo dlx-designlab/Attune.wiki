@@ -39,8 +39,13 @@ update the `ssid=scoPi_##` line and save the file
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip3 install opencv-contrib-python==4.1.0.25`
 
-6. Install few more required dependencies:  
+6. Install a few more required dependencies:  
+for file management:  
 `pip3 install pyfolder pyzip`  
+for communication with the TMP and TOF sensors:  
+`pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
+7. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
+**IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
 7. Attach a G-Scope to the Pi
 8. Clone the "scope_pi_app" branch of this repo:  
 `mkdir ~/Projects`  
