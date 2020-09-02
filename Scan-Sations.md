@@ -15,29 +15,65 @@
 
 ## Assembly Manual:
 ### Pre-Assembly Fabrication
-1. 3d print all PLA parts
-2. Laser-cut all acrylic parts
-3. Sand and drill 3D printed parts 
-4. Placing Inserts
+1. 3D Printing and Laser Cutting:
+- 3d print all PLA parts
+- aser-cut all acrylic parts
+- Sand and drill 3D printed parts 
+- Placing Inserts
 
-5. Dissaembling Scope Stand
-6. Scope Stand Base Plate Drilling
-7. Scope Stand Bottom Hole Milling
-7. Scope Stand X-Bracket Holes Drilling + Tapping
+2. Scope Stand
+- Dissaembling Scope Stand
+- Scope Stand Base Plate Drilling
+- Scope Stand Bottom Hole Milling
+- Scope Stand X-Bracket Holes Drilling + Tapping
 
-9. Pi Software Installation
-10. Scope Firmware Update
-11. Pi and Electronics Assembly
-12. Scope Tip Diffuser Assembly
-13. TOF Sensor Holder Attachment
+3. Soldering
+* Solder X, Y Motor cables extensions
+* Solder DC Splitter
+* Solder USB Breakout to Stepdown Converter
+* Solder Stepdown Input cable
+* Solder Pi Shield DC Power cable
+* Solder sensors to Grove cables
+* Solder DC input cable and connector to the splitter
+* Solder Audio Jack and Socket
+* Solder 5V Connector to PI CNC Shield
+* Connect Cables to Green Connectors
 
-14. Solder X, Y Motor cables extensions
-15. Solder DC Splitter
-16. Solder USB Breakout to Stepdown Converter
-17. Solder Stepdown Input cable
-18. Solder Pi Shield DC Power cable
-19. Solder sensors to Grove cables
-20. Solder DC input cable and connector to the splitter
-21. Solder Audio Jack and Socket
-22. Solder 5V Connector to PI CNC Shield
-23. Connect Cables to Green Connectors
+4. Software
+- Pi Software Installation
+- Scope Firmware Update
+- Pi and Electronics Assembly
+- Scope Tip Diffuser Assembly
+- TOF Sensor Holder Attachment
+
+### Mechanical Assembly
+1. Plate Adaptor Assembly
+2. Pre-Attach Motors to Brackets
+3. Y-Bracket Assembly on Stand Base
+4. X-Bracket Assembly
+5. Z-Bracket Assembly
+6. Z-Axis Scope Holder Assembly
+7. Acrylic Frame to Metal Stand + Temp Sensor Attachment
+8. X, Y Limit Switches Assembly
+9. Mount DC and audio sockets to Enclosure Bottom
+10. Mount Machanics to Enclosure Bottom Frame
+11. Motors Fatening, Balancing and Manual Callibration
+12. Attach Enclosure Back To Enclosure Bottom
+13. Mounting Raspberry Pi
+14. Wiring Pi to Assembly
+15. Fixing Scope in the Z-Axis Holder
+16. TOF Sensor Mounting
+17. Finger Rest Plate Assembly
+18. Calibrating Motors
+19. Cable Managment
+20. Printing + Applying Labels
+
+### Enclosure Assembly
+1. Glue Rail Guides to Acrylic Walls
+2. Glue Front Rails together
+3. Glue Front 2 front Acrylic Plates to rails
+4. Glue Acrylic Walls to Base
+5. Assemble Inner Drawer and Attach to back wall
+6. Attach Top Cover
+7. Slide in Front Rails
+8. Intest Pins into silde walls and front rails
