@@ -61,18 +61,19 @@ If everything was installed correctly you should see the video feed from the sco
 12. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-13. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)  
+13. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md) (skip the "Enable routing and IP masquerading" step)  
 When configuring the "hostapd.conf" file use the settings below.  
-**IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04`
+**IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04` and check the `country_code` is correct:  
     ```
-    interface=wlan0  
+    country_code=JP
+    interface=wlan0 
     driver=nl80211
-    ssid=scoPi_YourGscope##  
-    hw_mode=g  
-    channel=7  
-    wmm_enabled=0  
-    macaddr_acl=0  
-    auth_algs=1  
+    ssid=scoPi_YourGscope##
+    hw_mode=g
+    channel=7
+    wmm_enabled=0
+    macaddr_acl=0
+    auth_algs=1
     ignore_broadcast_ssid=0
     ```
 14. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
