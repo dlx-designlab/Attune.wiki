@@ -42,7 +42,7 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 
 6. Install a few more required dependencies:  
 for file management:  
-`pip3 install pyfolder pyzip`  
+`pip3 install pyfolder pyzip pyexiv2`  
 for communication with the TMP and TOF sensors:  
 `pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
 7. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
