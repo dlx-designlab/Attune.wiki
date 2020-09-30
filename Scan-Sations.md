@@ -16,69 +16,76 @@
 ## Assembly Manual:
 ### Pre-Assembly Fabrication
 1. 3D Printing and Laser Cutting:
-- 3d print all PLA parts
-- aser-cut all acrylic parts
+- 3d print all PLA parts (add link here)
+- Laser-cut all acrylic parts (add link here)
 - Sand and drill 3D printed parts 
-- Placing Inserts
+- Place Inserts (add a video and location images here)
 
 2. Scope Stand
-- Dissaembling Scope Stand
-- Scope Stand Base Plate Drilling
-- Scope Stand Bottom Hole Milling
-- Scope Stand X-Bracket Holes Drilling + Tapping
+- Dissaembling Scope Stand (add images here)
+- Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
+- Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
+- Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
 
 3. Soldering
 * Solder X, Y Motor cables extensions
-* Solder DC Splitter
-* Solder USB Breakout to Stepdown Converter
-* Solder Stepdown Input cable
-* Solder Pi Shield DC Power cable
-* Solder sensors to Grove cables
+* Solder DC Splitter (add pictures)
+* Solder USB Breakout to Stepdown Converter (add pictures)
+* Solder Stepdown Input cable (add pictures)
+* Solder Pi Shield DC Power cable (add pictures)
+* Solder sensors to Grove cables (add pictures)
 * [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
-* Solder DC input cable and connector to the splitter
-* Solder Audio Jack and Socket
-* Solder 5V Connector to PI CNC Shield
-* Connect Cables to Green Connectors
+* Solder DC input cable and connector to the splitter (add pictures)
+* Solder Audio Jack and Socket (add pictures)
+* Solder 5V Connector to PI CNC Shield (add pictures)
+* Connect Cables to Green Connectors (add pictures)
 
 4. Software
 - Pi Software Installation
 - Scope Firmware Update
-- Pi and Electronics Assembly
-- Scope Tip Diffuser Assembly
-- TOF Sensor Holder Attachment
+- Pi and Electronics Assembly (add video / pictures)
+- Scope Tip Diffuser Assembly (add pictures)
+- TOF Sensor Holder Attachment (add pictures)
 
 ### Mechanical Assembly
 1. Plate Adaptor Assembly  
 A few words and comments about this step go here.  
 Things to pay extra attention to, [links to files](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate.dxf) and anything else to makes this step clear.  
 We can also make some important notes in **BOLD** or _italic_  
-![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/assembly_anim_01.gif)
-2. Pre-Attach Motors to Brackets
-3. Y-Bracket Assembly on Stand Base
-4. X-Bracket Assembly
-5. Z-Bracket Assembly
+![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Plate_Adapter_Assembly.gif)
+2. Pre-Attach X,Y,Z Axis Motors to Brackets  
+![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_Motor_Assembly.gif)
+![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y_Motor_Assembly.gif)
+![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
+3. Y-Bracket Assembly on Stand Base (Missing Animation / Video / Pics)
+4. X-Bracket Assembly  
+![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_bracket_Assembly.gif)
+5. Z-Bracket Assembly  
+![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
 6. Z-Axis Scope Holder Assembly
-7. Acrylic Frame to Metal Stand + Temp Sensor Attachment
-8. X, Y Limit Switches Assembly
-9. Mount DC and audio sockets to Enclosure Bottom
-10. Mount Machanics to Enclosure Bottom Frame
-11. Motors Fatening, Balancing and Manual Callibration
-12. Attach Enclosure Back To Enclosure Bottom
-13. Mounting Raspberry Pi
-14. Wiring Pi to Assembly
-15. Fixing Scope in the Z-Axis Holder
-16. TOF Sensor Mounting
-17. Finger Rest Plate Assembly
-18. Calibrating Motors
-19. Cable Managment
-20. Printing + Applying Labels
+![Z-axis holder assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z-Axis_Scope_Holder_Assembly.gif)
+7. Acrylic Frame to Metal Stand + Temp Sensor Attachment (add pictures)
+8. X, Y Limit Switches Assembly (add pictures)
+9. Mount DC and audio sockets to Enclosure Bottom (add pictures)
+10. Mount Mechanics to Enclosure Bottom Frame (add pictures)
+11. Motors Fastening, Balancing and Manual Calibration  
+![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)
+12. Attach Enclosure Back To Enclosure Bottom (add animation)
+13. Mounting Raspberry Pi (add pics / animation)
+14. Wiring Pi to Assembly (add pics)
+15. Fixing Scope in the Z-Axis Holder (add pics)
+16. TOF Sensor Mounting (add pics)
+17. Finger Rest Plate Assembly (add pics / animation)
+18. Calibrating Motors (add pics / video)
+19. Cable Management (add pics)
+20. Printing + Applying Labels (add pics)
 
 ### Enclosure Assembly
-1. Glue Rail Guides to Acrylic Walls
-2. Glue Front Rails together
-3. Glue Front 2 front Acrylic Plates to rails
-4. Glue Acrylic Walls to Base
-5. Assemble Inner Drawer and Attach to back wall
-6. Attach Top Cover
-7. Slide in Front Rails
-8. Intest Pins into silde walls and front rails
+1. Glue Rail Guides to Acrylic Walls (add pics / animation)
+2. Glue Front Rails together (add pics / animation)
+3. Glue Front 2 front Acrylic Plates to rails (add pics / animation)
+4. Glue Acrylic Walls to Base (add pics / animation)
+5. Assemble Inner Drawer and Attach to back wall (add pics / animation)
+6. Attach Top Cover (add pics / animation)
+7. Slide in Front Rails (add pics / animation)
+8. Insert Pins into side walls and front rails (add pics / animation)
