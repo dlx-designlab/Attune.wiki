@@ -89,3 +89,4 @@ We can also make some important notes in **BOLD** or _italic_
 6. Attach Top Cover (add pics / animation)
 7. Slide in Front Rails (add pics / animation)
 8. Insert Pins into side walls and front rails (add pics / animation)
+![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/enclosure-animation-full.gif )
