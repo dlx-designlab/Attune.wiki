@@ -57,7 +57,8 @@ We can also make some important notes in **BOLD** or _italic_
 ![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_Motor_Assembly.gif)
 ![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y_Motor_Assembly.gif)
 ![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
-3. Y-Bracket Assembly on Stand Base (Missing Animation / Video / Pics)
+3. Y-Bracket Assembly on Stand Base  
+![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y-bracket-Assembly.gif)
 4. X-Bracket Assembly  
 ![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_bracket_Assembly.gif)
 5. Z-Bracket Assembly  
