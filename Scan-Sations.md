@@ -52,9 +52,12 @@
 A few words and comments about this step go here.  
 Things to pay extra attention to, [links to files](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate.dxf) and anything else to makes this step clear.  
 We can also make some important notes in **BOLD** or _italic_  
-**Make sure square nuts are pushed as far as possible into their locations**
+
+**Make sure square nuts are pushed in as far as possible, and that they are not at an angle**
 ![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Plate_Adapter_Assembly.gif)
 2. Pre-Attach X,Y,Z Axis Motors to Brackets  
+*This is just an initial assembly - the screws shouldn't be fastened tightly. A precise calibration will be performed later
+
 ![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_Motor_Assembly.gif)
 ![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y_Motor_Assembly.gif)
 ![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
