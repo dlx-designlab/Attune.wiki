@@ -47,7 +47,7 @@
 - Scope Tip Diffuser Assembly (add pictures)
 - TOF Sensor Holder Attachment (add pictures)
 
-## Mechanical Assembly
+### Mechanical Assembly
 1. Plate Adaptor Assembly  
 A few words and comments about this step go here.  
 Things to pay extra attention to, [links to files](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate.dxf) and anything else to makes this step clear.  
