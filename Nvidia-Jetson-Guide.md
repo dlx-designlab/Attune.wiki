@@ -1,8 +1,8 @@
 # Setup:
 ## Requirements:
-1. Nvidia Jetson Dev Kit Board (Nano)
-2. SD Card (min 16gb)
-3. Power Supply - 2 Amps (10W) Min
+1. Nvidia Jetson Nano Dev Kit Board
+2. SD Card (min 32gb)
+3. Power Supply (5V 2 Amps Min)
 4. Good quality USB cable
 5. [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
 6. For the full assembly instructions and BOM see [Scan-Stations Page](https://github.com/dlx-designlab/Attune/wiki/Scan-Sations)
@@ -62,7 +62,7 @@ $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.co
 
 ```
 7. Install v4l2: `$ sudo apt-get install v4l-utils`
-8. Rebbot the Jetson, Connect the G-Scope and check it's regonized:  
+8. Rebbot the Jetson, Connect the G-Scope and check it's being recognized:  
 `v4l2-ctl --list-devices --list-formats`
 7. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
   
