@@ -24,6 +24,7 @@ update the `ssid=scoPi_##` line and save the file
     - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
 ## Fresh Install Step by Step:
+**Please note:** this might take several hours as multiple libraries need to be downloaded/compiled:
 1. Follow [this tutorial](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to set-up the Jetson Nano Dev Kit.
 2. During / After setup:  
     * Set default username to "attune" and the "password to "attune2020"
@@ -33,7 +34,7 @@ update the `ssid=scoPi_##` line and save the file
     * Settings > Power: Don't Suspend
     * Settings > Brighness & Lock: Never Turn the Screen Off, Lock Off, Don't requre password when waking from suspend
 4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
-5. Run the following commands to install all required libraries and dependencies (it will take an hour or so and based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
+5. Run the following commands to install all required libraries and dependencies (based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
 ```
 ### Set proper environment variables
 $ mkdir ${HOME}/projects
