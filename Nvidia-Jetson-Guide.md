@@ -61,10 +61,13 @@ $ sudo pip3 install -U numpy==1.16.1 future mock h5py keras_preprocessing keras_
 $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
 
 ```
+7. Install v4l2: `$ sudo apt-get install v4l-utils`
+8. Rebbot the Jetson, Connect the G-Scope and check it's regonized:  
+`v4l2-ctl --list-devices --list-formats`
+7. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
-
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
