@@ -35,18 +35,30 @@ update the `ssid=scoPi_##` line and save the file
 4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
 5. Run the following commands to install all required libraries and dependencies (it will take an hour or so and based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
 ```
+### Set proper environment variables
 $ mkdir ${HOME}/projects
 $ cd ${HOME}/projects
 $ git clone https://github.com/jkjung-avt/jetson_nano.git
 $ cd jetson_nano
 $ ./install_basics.sh
 $ source ${HOME}/.bashrc
+
+### Install dependencies for python3 OpenCV
 $ sudo apt-get install -y build-essential make cmake cmake-curses-gui git g++ pkg-config curl libfreetype6-dev libcanberra-gtk-module libcanberra-gtk3-module
 $ sudo apt-get install -y python3-dev python3-testresources python3-pip
 $ sudo pip3 install -U pip Cython
 $ cd ${HOME}/projects/jetson_nano
 $ ./install_protobuf-3.8.0.sh
+
+### Install numpy and matplotlib, ignore NumPy version error, as it will be upgraded in the next step
 $ sudo pip3 install numpy matplotlib
+
+### Install Tensorflow:
+$ sudo apt-get install -y libhdf5-serial-dev hdf5-tools libhdf5-dev zlib1g-dev zip libjpeg8-dev liblapack-dev libblas-dev gfortran
+$ sudo pip3 install -U pip testresources setuptools
+$ sudo pip3 install -U numpy==1.16.1 future mock h5py keras_preprocessing keras_applications gast futures pybind11
+$ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
+
 ```
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
