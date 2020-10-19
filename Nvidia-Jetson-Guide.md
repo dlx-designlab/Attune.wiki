@@ -24,19 +24,17 @@ update the `ssid=scoPi_##` line and save the file
     - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
 ## Fresh Install Step by Step:
-1. Follow [this tutorial](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to set-up the Jetson Nano Dev Kit
+1. Follow [this tutorial](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to set-up the Jetson Nano Dev Kit.
+2. During / After setup:  
+    * Set default username to "attune" and the "password to "attune2020"
+    * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
+3. Attach and setup a Wifi dongle + internet connection
+4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
 
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
-2. Configure all Raspbian OS Settings:
-    * Configure Wifi connection, Timezone and Languge Settings.
-    * Change default password to "attune2020"
-    * Check filesystem was properly expanded and is matching the SD card size: `df -h`
-    * Install latest RaspbianOS updates   
-    `sudo apt-get update && sudo apt-get upgrade`
-
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
 **IMPORTANT:** when installing `libuvc` use the modified version compatible with the G-Scope:  
