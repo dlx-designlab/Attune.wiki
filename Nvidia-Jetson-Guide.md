@@ -29,7 +29,25 @@ update the `ssid=scoPi_##` line and save the file
     * Set default username to "attune" and the "password to "attune2020"
     * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
 3. Attach and setup a Wifi dongle + internet connection
+4. Disable OS Sleep settings:  
+    * Settings > Power: Don't Suspend
+    * Settings > Brighness & Lock: Never Turn the Screen Off, Lock Off, Don't requre password when waking from suspend
 4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
+5. Run the following commands to install all required libraries and dependencies (it will take an hour or so and based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
+```
+$ mkdir ${HOME}/projects
+$ cd ${HOME}/projects
+$ git clone https://github.com/jkjung-avt/jetson_nano.git
+$ cd jetson_nano
+$ ./install_basics.sh
+$ source ${HOME}/.bashrc
+$ sudo apt-get install -y build-essential make cmake cmake-curses-gui git g++ pkg-config curl libfreetype6-dev libcanberra-gtk-module libcanberra-gtk3-module
+$ sudo apt-get install -y python3-dev python3-testresources python3-pip
+$ sudo pip3 install -U pip Cython
+$ cd ${HOME}/projects/jetson_nano
+$ ./install_protobuf-3.8.0.sh
+$ sudo pip3 install numpy matplotlib
+```
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
