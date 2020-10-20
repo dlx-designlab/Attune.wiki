@@ -101,7 +101,8 @@ $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.co
       cd pyuvc/
       sudo python3 setup.py install
       ```
-    - Attach the G-Scope and run the example file to confirm pyuvc was installed and works `python3 example.py`
+    - Attach the G-Scope and run the example file to confirm pyuvc was installed and works  
+      `python3 example.py`
 
 10. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
   
