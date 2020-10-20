@@ -64,7 +64,46 @@ $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.co
 7. Install v4l2: `$ sudo apt-get install v4l-utils`
 8. Rebbot the Jetson, Connect the G-Scope and check it's being recognized:  
 `v4l2-ctl --list-devices --list-formats`
-7. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
+9. Install pyUVC:  
+    - Install libusb 1.0-0-dev:  
+      `sudo apt-get install libusb-1.0-0-dev`
+    - Change to your Downloads directory:  
+      `cd ~/Downloads`
+    - Install G-Scope Adapted version of libuvc:
+      ```
+      git clone https://github.com/yurikleb/libuvc
+      cd libuvc/
+      mkdir build
+      cd build
+      cmake ..
+      make && sudo make install
+      sudo ldconfig
+      ```  
+    - Go back to your Downloads Folder: `cd ~/Downloads`
+    - Install libjpeg-turbo:
+      ```
+      wget -O libjpeg-turbo.tar.gz https://sourceforge.net/projects/libjpeg-turbo/files/1.5.1/libjpeg-turbo-1.5.1.tar.gz/download
+      tar xvzf libjpeg-turbo.tar.gz
+      cd libjpeg-turbo-1.5.1/
+      ./configure --with-pic --prefix=/usr/local
+      sudo make install
+      sudo ldconfig
+      ```
+    - Set UDEV rules:
+      ```
+      echo 'SUBSYSTEM=="usb",  ENV{DEVTYPE}=="usb_device", GROUP="plugdev", MODE="0664"' | sudo tee /etc/udev/rules.d/10-libuvc.rules > /dev/null  
+      sudo udevadm trigger
+      ```
+    - Go back to your Downloads Folder: `cd ~/Downloads`
+    - Install pyUVC:
+      ```
+      git clone https://github.com/pupil-labs/pyuvc.git
+      cd pyuvc/
+      sudo python3 setup.py install
+      ```
+    - Run the example file to confirm pyuvc was installed and works `python3 example.py`
+
+10. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
