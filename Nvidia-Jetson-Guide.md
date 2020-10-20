@@ -60,19 +60,6 @@ $ sudo pip3 install -U pip testresources setuptools
 $ sudo pip3 install -U numpy==1.16.1 future mock h5py keras_preprocessing keras_applications gast futures pybind11
 $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
 
-### Running our custom YOLOv4 Model with the G-Scope
-$ cd ${HOME}/Projects
-$ git clone https://github.com/dlx-designlab/tensorrt_demos.git
-$ cd tensorrt_demos
-$ cd ${HOME}/Project/tensorrt_demos/ssd
-$ ./install_pycuda.sh
-$ sudo pip3 install onnx==1.4.1
-$ cd ${HOME}/Project/tensorrt_demos/plugins
-$ make
-$ cd ${HOME}/Project/tensorrt_demos
-$ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O ${HOME}/Project/tensorrt_demos/yolo
-$ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
-
 ```
 7. Install v4l2: `$ sudo apt-get install v4l-utils`
 8. Rebbot the Jetson, Connect the G-Scope and check it's being recognized:  
@@ -117,7 +104,21 @@ $ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
     - Attach the G-Scope and run the example file to confirm pyuvc was installed and works:  
       `python3 example.py`
 
-10. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
+10. Download and test our custom YOLOv4 Model with the G-Scope:
+```
+$ cd ${HOME}/Projects
+$ git clone https://github.com/dlx-designlab/tensorrt_demos.git
+$ cd tensorrt_demos
+$ cd ${HOME}/Project/tensorrt_demos/ssd
+$ ./install_pycuda.sh
+$ sudo pip3 install onnx==1.4.1
+$ cd ${HOME}/Project/tensorrt_demos/plugins
+$ make
+$ cd ${HOME}/Project/tensorrt_demos
+$ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O ${HOME}/Project/tensorrt_demos/yolo
+$ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
+```
+11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
   
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
