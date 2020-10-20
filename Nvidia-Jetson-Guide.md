@@ -37,8 +37,8 @@ update the `ssid=scoPi_##` line and save the file
 5. Run the following commands to install all required libraries and dependencies (based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
 ```
 ### Set proper environment variables
-$ mkdir ${HOME}/projects
-$ cd ${HOME}/projects
+$ mkdir ${HOME}/Projects
+$ cd ${HOME}/Projects
 $ git clone https://github.com/jkjung-avt/jetson_nano.git
 $ cd jetson_nano
 $ ./install_basics.sh
@@ -48,7 +48,7 @@ $ source ${HOME}/.bashrc
 $ sudo apt-get install -y build-essential make cmake cmake-curses-gui git g++ pkg-config curl libfreetype6-dev libcanberra-gtk-module libcanberra-gtk3-module
 $ sudo apt-get install -y python3-dev python3-testresources python3-pip
 $ sudo pip3 install -U pip Cython
-$ cd ${HOME}/projects/jetson_nano
+$ cd ${HOME}/Projects/jetson_nano
 $ ./install_protobuf-3.8.0.sh
 
 ### Install numpy and matplotlib, ignore NumPy version error, as it will be upgraded in the next step
