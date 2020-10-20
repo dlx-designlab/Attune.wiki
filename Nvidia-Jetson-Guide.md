@@ -108,14 +108,13 @@ $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.co
 ```
 $ cd ${HOME}/Projects
 $ git clone https://github.com/dlx-designlab/tensorrt_demos.git
-$ cd tensorrt_demos
-$ cd ${HOME}/Project/tensorrt_demos/ssd
+$ cd tensorrt_demos/ssd
 $ ./install_pycuda.sh
 $ sudo pip3 install onnx==1.4.1
-$ cd ${HOME}/Project/tensorrt_demos/plugins
+$ cd ${HOME}/Projects/tensorrt_demos/plugins
 $ make
-$ cd ${HOME}/Project/tensorrt_demos
-$ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O ${HOME}/Project/tensorrt_demos/yolo
+$ cd ${HOME}/Projects/tensorrt_demos
+$ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O ${HOME}/Projects/tensorrt_demos/yolo
 $ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
 ```
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
