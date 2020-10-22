@@ -17,10 +17,13 @@
 ### Pre-Assembly Fabrication
 1. 3D Printing and Laser Cutting:
 * 3d print all PLA parts:
-  - [plate adaptor/spacer](cad_files/plate-adaptor-spacer.stl)
-  - x-axis bracket
-  - y-axis bracket
-  - z-axis bracket
+  - [plate adaptor/spacer](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate-adaptor-spacer.stl)
+  - [x-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/x-bracket.stl)
+  - [y-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/y-bracket.stl)
+  - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-bracket.stl)
+  - more links here
+  - more links here
+  - more links here
 * Laser-cut all acrylic parts (add link here)
 * Sand and drill 3D printed parts 
 * Place Inserts (add a video and location images here)
