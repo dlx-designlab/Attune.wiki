@@ -24,7 +24,12 @@
   - more links here
   - more links here
   - more links here
-* Laser-cut all acrylic parts (add link here)
+* Laser-cut all acrylic parts:
+  - link to part
+  - link to part
+  - link to part
+  - link to part
+  - link to part
 * Sand and drill 3D printed parts 
 * Place Inserts (add a video and location images here)
 
