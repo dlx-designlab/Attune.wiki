@@ -16,16 +16,20 @@
 ## Assembly Manual:
 ### Pre-Assembly Fabrication
 1. 3D Printing and Laser Cutting:
-- 3d print all PLA parts (add link here)
-- Laser-cut all acrylic parts (add link here)
-- Sand and drill 3D printed parts 
-- Place Inserts (add a video and location images here)
+* 3d print all PLA parts:
+  - [plate adaptor/spacer](cad_files/plate-adaptor-spacer.stl)
+  - x-axis bracket
+  - y-axis bracket
+  - z-axis bracket
+* Laser-cut all acrylic parts (add link here)
+* Sand and drill 3D printed parts 
+* Place Inserts (add a video and location images here)
 
 2. Scope Stand
-- Dissaembling Scope Stand (add images here)
-- Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
-- Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
-- Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
+* Dissaembling Scope Stand (add images here)
+* Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
+* Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
+* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
 
 3. Soldering
 * Solder X, Y Motor cables extensions
