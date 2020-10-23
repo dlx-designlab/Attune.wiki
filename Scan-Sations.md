@@ -82,24 +82,22 @@ We can also make some important notes in **BOLD** or _italic_
 ![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y-bracket-Assembly.gif)
 4. X-Bracket Assembly  
 ![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_bracket_Assembly.gif)
-5. Z-Bracket Assembly  
-![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
+5. Z-Bracket Assembly![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
 6. Z-Axis Scope Holder Assembly
 ![Z-axis holder assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z-Axis_Scope_Holder_Assembly.gif)
-7. Acrylic Frame to Metal Stand + Temp Sensor Attachment (add pictures)
-8. X, Y Limit Switches Assembly (add pictures)
-9. Mount DC and audio sockets to Enclosure Bottom (add pictures)
-10. Mount Mechanics to Enclosure Bottom Frame (add pictures)
-11. Motors Fastening, Balancing and Manual Calibration  
-![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)
-12. Attach Enclosure Back To Enclosure Bottom (add animation)
-13. Mounting Raspberry Pi (add pics / animation)
-14. Wiring Pi to Assembly (add pics)
-15. Fixing Scope in the Z-Axis Holder (add pics)
-16. TOF Sensor Mounting (add pics)
-17. Finger Rest Plate Assembly (add pics / animation)
-18. Calibrating Motors (add pics / video)
-19. Cable Management (add pics)
+7. Motors Fastening, Balancing and Manual Calibration ![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)  
+8. Acrylic Frame to Metal Stand + Temp Sensor Attachment (add pictures) 
+9. X, Y Limit Switches Assembly (add pictures)  
+10. Mount DC and audio sockets to Enclosure Bottom (add pictures)  
+11. Mount Mechanics to Enclosure Bottom Frame (add pictures)  
+12. Attach Enclosure Back To Enclosure Bottom (add animation)  
+13. Mounting Raspberry Pi (add pics / animation)  
+14. Wiring Pi to Assembly (add pics)  
+15. Fixing Scope in the Z-Axis Holder (add pics)  
+16. TOF Sensor Mounting (add pics)  
+17. Finger Rest Plate Assembly (add pics / animation)  
+18. Calibrating Motors (add pics / video)  
+19. Cable Management (add pics)  
 20. Printing + Applying Labels (add pics)
 
 ### Enclosure Assembly
