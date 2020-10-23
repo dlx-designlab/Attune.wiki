@@ -32,6 +32,8 @@
   - link to part
 * Sand and drill 3D printed parts 
 * Place Inserts (add a video and location images here)
+  - z-bracket
+  - main plate
 
 2. Scope Stand
 * Dissaembling Scope Stand (add images here)
