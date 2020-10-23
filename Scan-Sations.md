@@ -21,6 +21,7 @@
   - [x-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/x-bracket.stl)
   - [y-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/y-bracket.stl)
   - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-bracket.stl)
+  - [z-axis microscope holder](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-axis-scope-holder.stl)
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
   - more links here
   - more links here
