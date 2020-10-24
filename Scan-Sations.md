@@ -23,7 +23,7 @@
   - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-bracket.stl)
   - [z-axis microscope holder](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-axis-scope-holder.stl)
   - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/limit-switch-spacer.stl)
-  - [TOF Range Sensor Mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)
+  - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
   - more links here
   - more links here
