@@ -15,18 +15,19 @@
 
 ## Assembly Manual:
 ### Pre-Assembly Fabrication
-1. 3D Printing and Laser Cutting:
-* 3d print all PLA parts:
+1. Laser Cutting and 3D Printing:
+* 3d print all PLA parts:  
   - [plate adaptor/spacer](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate-adaptor-spacer.stl)
   - [x-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/x-bracket.stl)
   - [y-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/y-bracket.stl)
   - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-bracket.stl)
   - [z-axis microscope holder](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-axis-scope-holder.stl)
   - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/limit-switch-spacer.stl)
-  - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)
+  - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)  
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
   - more links here
-  - more links here
+  - more links here  
+  
 * Laser-cut all acrylic parts:
   - link to part
   - link to part
