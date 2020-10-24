@@ -22,6 +22,7 @@
   - [y-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/y-bracket.stl)
   - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-bracket.stl)
   - [z-axis microscope holder](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-axis-scope-holder.stl)
+  - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/limit-switch-spacer.stl)
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
   - more links here
   - more links here
