@@ -81,7 +81,8 @@ We can also make some important notes in **BOLD** or _italic_
 ![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
 3. Y-Bracket Assembly on Stand Base  
 *The linear axis bars have a tight fit - they might require some jiggling to insert all the way.
-*The central lead screw must be screwed in all the way. It might be a stuck in the beginning and the end - some plies might be required.
+*The central lead screw must be screwed in all the way. It might be a stuck in the beginning and the end - some pliers might be required.
+*The set screws shouldn't be screwed in too tight. The torque required should be more or less 1/2 of the amount needed to unscrew the cap of a large bottle of water
 
 ![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y-bracket-Assembly.gif)
 4. X-Bracket Assembly  
