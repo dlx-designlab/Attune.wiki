@@ -25,6 +25,7 @@
   - [z-axis microscope holder spacer](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/z-clamp-spacer.stl)
   - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/limit-switch-spacer.stl)
   - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)  
+  - [finger rest](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/finger_rest.stl)  
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
   - more links here
   - more links here  
