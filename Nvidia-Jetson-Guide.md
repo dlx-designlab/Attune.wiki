@@ -118,7 +118,21 @@ $ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detecto
 $ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
 ```
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
-  
+
+12. Install pyexiv2
+```
+git clone https://github.com/mcmclx/py3exiv2.git
+sudo apt-get install -y python-all-dev
+sudo apt-get install -y libexiv2-dev
+sudo apt-get install -y libboost-python-dev
+sudo apt-get install -y g++
+cd  py3exiv2
+python3 configure.py
+./build.sh
+sudo ./build.sh -i
+```
+
+
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
