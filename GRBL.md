@@ -3,7 +3,21 @@ We are using GRBL 1.1 which comes pre-installed on the RaspberryPi CNC Hat.
  
 More information about working with and configuring GRBL can be found on the [GRBL Settings Wiki](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration)
 
-Latest Settings For our device v1.1:
+The easiest way to configure and check GRBL settings, such as motion limits and motor behavior is via the bCNC software:
+1. If it's not pre-installed on the system, get it via pip: `sudo pip3 install --upgrade bCNC`  
+2. Run: `sudo python3 -m bCNC`
+3. In "File" tab, select the right port (e.g. /dev/ttlUSB0), Baud (for GRBL 1.1 it's 115200), GRBL version and click "OPEN"
+4. In "Terminal" tab type `$$` in the "command" box and check the settings correspond to the template below
+5. Check limit switches are Installed and GRBL settings $20-$22 are set to "1"
+6. **IMPORTANT**: BE READY to UNPLUG MOTORS POWER supply in case the homing cycle goes in the wrong direction - away from the limit switches.
+7. In "Control" tab, click "Home" to check homing cycle works as expected.
+8. **IMPORTANT**: Once Homing is complete click "XYZ=0". "WPos" should update to 0,0,0 and the "MPos" to the soft limits (settings $130-132) negative values
+9. Check all motors motion smoothness, speed, noise and range using the control-arrows buttons
+10. Double check the "WPos" is set to 0,0,0 and "MPos" to the soft limits negative values after "Homing".
+
+
+
+Sample Settings For our device v1.1:
 ```
 $0=10 (step pulse, usec)
 $1=25 (step idle delay, msec)
@@ -39,10 +53,10 @@ $132=30.000 (z max travel, mm)
 
 ```
 
-GRBL Settings update October 26th 2020:
+GRBL Settings update November 18th 2020:
 ```
 $0=10
-$1=25
+$1=100
 $2=0
 $3=1
 $4=0
@@ -72,8 +86,8 @@ $112=1200.000
 $120=400.000
 $121=400.000
 $122=800.000
-$130=13.000
-$131=14.000
-$132=25.000
+$130=15.000
+$131=17.000
+$132=15.000
 ```
 
