@@ -131,7 +131,7 @@ python3 configure.py
 ./build.sh
 sudo ./build.sh -i
 ```
-
+13. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
 
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
