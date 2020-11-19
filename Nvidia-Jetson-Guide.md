@@ -145,7 +145,6 @@ sudo ./build.sh -i
     Input the following settings and save the file:  
     ```
     [program:scope_app]
-    [program:scope_app]
     command=/home/attune/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=$
     directory=/home/attune/Projects/Attune/scope_control_app
     user=attune
@@ -155,8 +154,10 @@ sudo ./build.sh -i
     killasgroup=true
     ```  
   
-    Reboot the Jetson:  
-    `sudo reboot now`
+    Shutdown the Jetson:  
+    `sudo shutdown now`
+
+    **IMPORTANT:** It's best to shutdown and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
 
     Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
     Connect to the WiFi Access Point "scoPi_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
