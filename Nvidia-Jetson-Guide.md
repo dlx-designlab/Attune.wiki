@@ -133,6 +133,8 @@ sudo ./build.sh -i
 ```
 13. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
 
+14. Configure the Jetson as a hotspot: https://askubuntu.com/questions/928594/restart-wi-fi-hotspot-automatically-on-ubuntu-17-04 https://askubuntu.com/questions/897854/how-do-i-change-wi-fi-hotspot-settings-in-ubuntu-with-gnome-3
+
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
   
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
