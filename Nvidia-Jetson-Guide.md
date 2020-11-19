@@ -105,35 +105,34 @@ $ sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.co
       `python3 example.py`
 
 10. Download and test our custom YOLOv4 Model with the G-Scope:
-```
-$ cd ${HOME}/Projects
-$ git clone https://github.com/dlx-designlab/tensorrt_demos.git
-$ cd tensorrt_demos/ssd
-$ ./install_pycuda.sh
-$ sudo pip3 install onnx==1.4.1
-$ cd ${HOME}/Projects/tensorrt_demos/plugins
-$ make
-$ cd ${HOME}/Projects/tensorrt_demos
-$ wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O ${HOME}/Projects/tensorrt_demos/yolo
-$ python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
-```
+    ```
+    cd ${HOME}/Projects
+    git clone https://github.com/dlx-designlab/tensorrt_demos.git
+    cd tensorrt_demos/ssd
+    ./install_pycuda.sh
+    sudo pip3 install onnx==1.4.1
+    cd ${HOME}/Projects/tensorrt_demos/plugins
+    ake
+    cd ${HOME}/Projects/tensorrt_demos
+    wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
+    {HOME}/Projects/tensorrt_demos/yolo
+    python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
+    ```
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
 12. Install pyexiv2
-```
-git clone https://github.com/mcmclx/py3exiv2.git
-sudo apt-get install -y python-all-dev
-sudo apt-get install -y libexiv2-dev
-sudo apt-get install -y libboost-python-dev
-sudo apt-get install -y g++
-cd  py3exiv2
-python3 configure.py
-./build.sh
-sudo ./build.sh -i
-```
+    ```
+    git clone https://github.com/mcmclx/py3exiv2.git
+    sudo apt-get install -y python-all-dev
+    sudo apt-get install -y libexiv2-dev
+    sudo apt-get install -y libboost-python-dev
+    sudo apt-get install -y g++
+    cd  py3exiv2
+    python3 configure.py
+    ./build.sh
+    sudo ./build.sh -i
+    ```
 13. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
-
-14. Configure the Jetson as a hotspot: https://askubuntu.com/questions/928594/restart-wi-fi-hotspot-automatically-on-ubuntu-17-04 https://askubuntu.com/questions/897854/how-do-i-change-wi-fi-hotspot-settings-in-ubuntu-with-gnome-3
 
 14. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
@@ -160,10 +159,31 @@ sudo ./build.sh -i
     **IMPORTANT:** It's best to shutdown and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
 
     Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
-    Connect to the WiFi Access Point "scoPi_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
+    Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
   
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
+
+15. Configure the Jetson as a hotspot: 
+    * In the Status Bar,click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
+    * Select "Hotspot" > Connection Settings Button
+    * Update the settings to:  
+    ```
+    General: Automatically Connect to this network when it is available + All users can connect to this network
+    SSID: jetscope_## (change ## to the device number)
+    Mode: Hotspot
+    Band: 2.4 GHz
+    Wi-Fi Security: None
+    IPv4: Address: 192.168.4.1 Netmask: 24
+    ```
+    * Disable "Auto Connect" for all other WiFi networks
+    * You can also set toggle between hot-spot mode and regular WiFi connection by listing all the networks:  
+    `nmcli con show`  
+    And setting the default network via:  
+    `nmcli con mod <connection-name> connection.autoconnect yes`
+
+
+16. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
 
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
@@ -218,6 +238,12 @@ When configuring the "hostapd.conf" file use the settings below.
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
+
+## Useful Commands
+* Disable boot to GUI: `sudo systemctl set-default multi-user.target`
+* Enable boot to GUI: `sudo systemctl set-default graphical.target`
+* Launch GUI: `sudo systemctl start gdm3.service`
+* Start/Stop "scope-control-app" via supervisorcontrol: `sudo supervisorctl start/stop scope_app`
 
 ## Access the Jetson via SSH
 * Connect to the Pi WiFi Hotspot (ssid: scopPi_##)
