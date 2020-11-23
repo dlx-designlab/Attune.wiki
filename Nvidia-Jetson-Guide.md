@@ -60,10 +60,11 @@ update the `ssid=scoPi_##` line and save the file
     sudo pip3 install -U numpy==1.16.1 future mock h5py keras_preprocessing keras_applications gast futures pybind11
     sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
     ```
-7. Install **v4l2** - a tool to control USB video devices: `$ sudo apt-get install v4l-utils`
+7. Install **v4l2** (a tool to control USB video devices):  
+    `$ sudo apt-get install v4l-utils`
 8. Rebbot the Jetson, Connect the G-Scope and check it's being recognized:  
-`v4l2-ctl --list-devices --list-formats`
-9. Install **pyUVC** - a python library to control USB video devices:  
+    `v4l2-ctl --list-devices --list-formats`
+9. Install **pyUVC** (a python library to control USB video devices):  
     - Install libusb 1.0-0-dev:  
       `sudo apt-get install libusb-1.0-0-dev`
     - Change to your Downloads directory:  
@@ -103,7 +104,7 @@ update the `ssid=scoPi_##` line and save the file
     - Attach the G-Scope and run the example file to confirm pyuvc was installed and works:  
       `python3 example.py`
 
-10. Download and test our custom YOLOv4 Model with the G-Scope:
+10. Download and test our **custom YOLOv4** Model with the G-Scope:
     ```
     cd ${HOME}/Projects
     git clone https://github.com/dlx-designlab/tensorrt_demos.git
