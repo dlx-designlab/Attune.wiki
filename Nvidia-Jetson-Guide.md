@@ -55,7 +55,8 @@ update the `ssid=scoPi_##` line and save the file
         cd ${HOME}/Projects/jetson_nano
         ./install_protobuf-3.8.0.sh
         ```
-    * Install numpy and matplotlib, ignore NumPy version error as it will be upgraded in the next step  
+    * Install numpy and matplotlib.  
+      **Ignore NumPy version error** as it will be upgraded in the next step  
         `sudo pip3 install numpy matplotlib`
 
     * Install Tensorflow:
