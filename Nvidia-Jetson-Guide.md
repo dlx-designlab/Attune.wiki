@@ -49,9 +49,11 @@ update the `ssid=scoPi_##` line and save the file
     sudo apt-get install -y python3-dev python3-testresources python3-pip
     sudo pip3 install -U pip Cython
     cd ${HOME}/Projects/jetson_nano
+
+    ### This script will take quite a while to execute (~1h):
     ./install_protobuf-3.8.0.sh
 
-    ### Install numpy and matplotlib, ignore NumPy version error, as it will be upgraded in the next step
+    ### Install numpy and matplotlib, ignore NumPy version error as it will be upgraded in the next step
     sudo pip3 install numpy matplotlib
 
     ### Install Tensorflow:
