@@ -27,7 +27,7 @@ update the `ssid=scoPi_##` line and save the file
 **Please note:** this might take several hours as multiple libraries need to be downloaded/compiled:
 1. Follow [this tutorial](https://developer.nvidia.com/embedded/learn/getting-started-jetson) to set-up the Jetson (Nano/Xavier) Dev Kit.
 2. During / After setup:  
-    * Set default username to "attune" and the "password to "attune2020"
+    * **IMPORTANT**: set default Username to "attune", the Password to "attune2020" and Computer Name to "attune-jetson"
     * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
 3. Attach and setup a Wifi dongle + internet connection
 4. Disable OS Sleep settings:  
