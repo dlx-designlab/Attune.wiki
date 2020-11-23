@@ -64,7 +64,7 @@ update the `ssid=scoPi_##` line and save the file
     ```
 7. Install **v4l2** (a tool to control USB video devices):  
     `$ sudo apt-get install v4l-utils`
-8. Rebbot the Jetson, Connect the G-Scope and check it's being recognized:  
+8. Reboot the Jetson, Connect the G-Scope and check it's being recognized:  
     `v4l2-ctl --list-devices --list-formats`
 9. Install **pyUVC** (a python library to control USB video devices):  
     - Install libusb 1.0-0-dev:  
