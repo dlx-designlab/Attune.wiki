@@ -48,9 +48,9 @@ update the `ssid=scoPi_##` line and save the file
     sudo apt-get install -y build-essential make cmake cmake-curses-gui git g++ pkg-config curl libfreetype6-dev libcanberra-gtk-module libcanberra-gtk3-module
     sudo apt-get install -y python3-dev python3-testresources python3-pip
     sudo pip3 install -U pip Cython
-    cd ${HOME}/Projects/jetson_nano
 
     ### This script will take quite a while to execute (~1h):
+    cd ${HOME}/Projects/jetson_nano
     ./install_protobuf-3.8.0.sh
 
     ### Install numpy and matplotlib, ignore NumPy version error as it will be upgraded in the next step
