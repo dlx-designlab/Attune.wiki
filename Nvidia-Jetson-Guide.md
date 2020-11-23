@@ -34,7 +34,7 @@ update the `ssid=scoPi_##` line and save the file
     * Settings > Power: Don't Suspend
     * Settings > Brightness & Lock: Never Turn the Screen Off, Lock Off, Don't require a password when waking from suspend
 4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
-5. Run the following commands to install all required libraries and dependencies (based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
+5. Run the following commands to install all dependencies required for YOLOv4 (based on [this post](https://jkjung-avt.github.io/jetpack-4.4/)):
     ```
     ### Set proper environment variables
     mkdir ${HOME}/Projects
