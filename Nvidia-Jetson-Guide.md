@@ -132,18 +132,18 @@ update the `ssid=scoPi_##` line and save the file
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
 12. Install a few more required dependencies:  
-Flask web application framework:  
-`sudo pip3 install flask`  
-for file management:  
-`sudo pip3 install pyfolder pyzip`  
-for communication with the TMP and TOF sensors:  
-`sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
-for gabor kernal focusing:
-```
-cd ~/Downloads
-git clone https://github.com/scikit-image/scikit-image.git
-pip3 install -e scikit-image/
-```
+    * Flask web application framework:  
+    `sudo pip3 install flask`  
+    * File management libraries:  
+    `sudo pip3 install pyfolder pyzip`  
+    * I2C libraries for communication with the TMP and TOF sensors:  
+    `sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
+    * Python Image Processing library (for gabor kernel focusing):
+        ```
+        cd ~/Downloads
+        git clone https://github.com/scikit-image/scikit-image.git
+        pip3 install -e scikit-image/
+        ```
 
 13. Install pyexiv2 (a python library to manage image metadata)
     ```
@@ -159,10 +159,7 @@ pip3 install -e scikit-image/
     sudo ./build.sh -i
     ```
 
-14. Install Nona for panorama stitching
-```
-apt-get install hugin-tools
-```
+14. Install Nona for panorama stitching: `apt-get install hugin-tools`
 
 15. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
 
