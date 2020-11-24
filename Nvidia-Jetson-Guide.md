@@ -44,7 +44,7 @@ update the `ssid=scoPi_##` line and save the file
         ./install_basics.sh
         source ${HOME}/.bashrc
         ```
-    * Set Jetson Power Mode
+    * Set Jetson Power Mode (Xavier NX only):
         ```
         sudo nvpmodel -m 2
         sudo jetson_clocks
@@ -132,6 +132,8 @@ update the `ssid=scoPi_##` line and save the file
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
 12. Install a few more required dependencies:  
+Flask web application framework:  
+`sudo pip3 install flask`  
 for file management:  
 `sudo pip3 install pyfolder pyzip`  
 for communication with the TMP and TOF sensors:  
