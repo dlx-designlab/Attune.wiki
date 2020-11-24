@@ -176,7 +176,7 @@ If everything was installed correctly you should see the video feed from the sco
 
 19. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
 `sudo apt-get install supervisor`  
-`pip3 install gunicorn`    
+`sudo pip3 install gunicorn`    
   
     create a new config file for the "scope_control_app":   
     `sudo nano /etc/supervisor/conf.d/scope_app.conf`  
