@@ -174,7 +174,7 @@ If everything was installed correctly you should see the video feed from the sco
     Input the following settings and save the file:  
     ```
     [program:scope_app]
-    command=/home/attune/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=$
+    command=/home/attune/.local/bin/gunicorn -b 0.0.0.0:8000  --workers=1 --threads=4 app:APP
     directory=/home/attune/Projects/Attune/scope_control_app
     user=attune
     autostart=true
