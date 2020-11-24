@@ -137,9 +137,13 @@ Flask web application framework:
 for file management:  
 `sudo pip3 install pyfolder pyzip`  
 for communication with the TMP and TOF sensors:  
-`sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`
-Skimage (for focusing):
-`sudo apt-get install python3-skimage`
+`sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
+for gabor kernal focusing:
+```
+cd ~/Downloads
+git clone https://github.com/scikit-image/scikit-image.git
+pip3 install -e scikit-image/
+```
 
 13. Install pyexiv2 (a python library to manage image metadata)
     ```
