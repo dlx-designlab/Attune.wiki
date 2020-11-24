@@ -128,7 +128,11 @@ update the `ssid=scoPi_##` line and save the file
     cd ${HOME}/Projects/tensorrt_demos/plugins
     make
     cd ${HOME}/Projects/tensorrt_demos
+    ### For Jetson Xavier NX:
     wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
+    ### For Jetson Nano:
+    wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
+    
     {HOME}/Projects/tensorrt_demos/yolo
     python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
     ```
