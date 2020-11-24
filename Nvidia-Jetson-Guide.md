@@ -146,7 +146,9 @@ update the `ssid=scoPi_##` line and save the file
     `sudo pip3 install pyfolder pyzip`  
     * I2C libraries for communication with the TMP and TOF sensors:  
     `sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
-    * Python Image Processing library (for gabor kernel focusing):
+    * Python Image Processing library (for gabor kernel focusing):  
+        `sudo pip3 install scikit-image`  
+        or  
         ```
         cd ~/Downloads
         git clone https://github.com/scikit-image/scikit-image.git
@@ -167,7 +169,7 @@ update the `ssid=scoPi_##` line and save the file
     sudo ./build.sh -i
     ```
 
-14. Install Nona for panorama stitching: `apt-get install hugin-tools`
+14. Install Nona for panorama stitching: `sudo apt-get install hugin-tools`
 
 15. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
 
