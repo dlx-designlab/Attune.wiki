@@ -123,7 +123,7 @@ update the `ssid=scoPi_##` line and save the file
     ./install_pycuda.sh
     sudo pip3 install onnx==1.4.1
     cd ${HOME}/Projects/tensorrt_demos/plugins
-    ake
+    make
     cd ${HOME}/Projects/tensorrt_demos
     wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
     {HOME}/Projects/tensorrt_demos/yolo
