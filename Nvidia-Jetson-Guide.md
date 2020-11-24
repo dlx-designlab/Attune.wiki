@@ -63,7 +63,7 @@ update the `ssid=scoPi_##` line and save the file
         ```
         sudo apt-get install -y libhdf5-serial-dev hdf5-tools libhdf5-dev zlib1g-dev zip libjpeg8-dev liblapack-dev libblas-dev gfortran
         sudo pip3 install -U pip testresources setuptools
-        sudo pip3 install -U numpy==1.16.1 future mock h5py keras_preprocessing keras_applications gast futures pybind11
+        sudo pip3 install -U numpy==1.16.1 future mock h5py==2.10.0 keras_preprocessing keras_applications gast futures pybind11
         sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
         ```
 7. Install **v4l2** (a tool to control USB video devices):  
