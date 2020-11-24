@@ -131,8 +131,15 @@ update the `ssid=scoPi_##` line and save the file
     ```
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
-12. Install pyexiv2
+12. Install a few more required dependencies:  
+for file management:  
+`sudo pip3 install pyfolder pyzip`  
+for communication with the TMP and TOF sensors:  
+`sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
+
+13. Install pyexiv2 (a python library to manage image metadata)
     ```
+    cd ~/Downloads
     git clone https://github.com/mcmclx/py3exiv2.git
     sudo apt-get install -y python-all-dev
     sudo apt-get install -y libexiv2-dev
@@ -143,9 +150,21 @@ update the `ssid=scoPi_##` line and save the file
     ./build.sh
     sudo ./build.sh -i
     ```
-13. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
 
-14. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
+14. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
+
+15. Clone the "scope_pi_app" branch of this repo:  
+`cd ~/Projects/`  
+`git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
+
+16. Try running the scope control app:  
+`cd ~/Projects/Attune/scope_control_app`  
+`flask run`  
+
+17. Open a browser and navigate to: http://localhost:8000/  
+If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
+
+18. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`    
   
@@ -167,15 +186,13 @@ update the `ssid=scoPi_##` line and save the file
     Shutdown the Jetson:  
     `sudo shutdown now`
 
-    **IMPORTANT:** It's best to shutdown and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
+    **IMPORTANT:** It's best to shut down and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
 
     Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
     Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
-  
-    More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
-15. Configure the Jetson as a hotspot: 
+19. Configure the Jetson as a hotspot: 
     * In the Status Bar,click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
     * Select "Hotspot" > Connection Settings Button
     * Update the settings to:  
@@ -193,8 +210,12 @@ update the `ssid=scoPi_##` line and save the file
     And setting the default network via:  
     `nmcli con mod <connection-name> connection.autoconnect yes`
 
+20. Enable the SSH interface
 
-16. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
+21. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
+
+22. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 
 **------- ↓↓↓ Update from here on  ↓↓↓ ------**
@@ -208,27 +229,12 @@ update the `ssid=scoPi_##` line and save the file
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip3 install opencv-contrib-python==4.1.0.25`
 
-6. Install a few more required dependencies:  
-for file management:  
-`pip3 install pyfolder pyzip pyexiv2`  
-for communication with the TMP and TOF sensors:  
-`pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
 7. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
 8. Attach a G-Scope to the Pi
-9. Clone the "scope_pi_app" branch of this repo:  
-`mkdir ~/Projects`  
-`cd ~/Projects/`  
-`git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
-10. Try running the scope control app:  
-`cd ~/Projects/Attune/scope_control_app`  
-`flask run`  
-Open a browser and navigate to: http://localhost:5000/  
-If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
-11. Grab a coffee
 12. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
-    - Enable the SSH interface
+
 13. [Configure the Pi as an Access Point](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-routed.md) (skip the "Enable routing and IP masquerading" step)  
 When configuring the "hostapd.conf" file use the settings below.  
 **IMPORTANT**: Update `scoPi_YourGScope##` with the real number of the G-Scope attached to the Pi. e.g. `ssid=scoPi_04` and check the `country_code` is correct:  
@@ -245,8 +251,6 @@ When configuring the "hostapd.conf" file use the settings below.
     ignore_broadcast_ssid=0
     ```
 
-15. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
-The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
 
