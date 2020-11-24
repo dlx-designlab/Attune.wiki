@@ -142,7 +142,7 @@ update the `ssid=scoPi_##` line and save the file
         ```
         cd ~/Downloads
         git clone https://github.com/scikit-image/scikit-image.git
-        pip3 install -e scikit-image/
+        sudo pip3 install -e scikit-image/
         ```
 
 13. Install pyexiv2 (a python library to manage image metadata)
