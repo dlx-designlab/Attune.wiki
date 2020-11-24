@@ -251,7 +251,7 @@ In such case remove the cached keys for the address you are trying to connect to
 4. Reboot the Pi
 
 
-# ↓↓↓ OLD Instructions here on  ↓↓↓**
+# ↓↓↓ OLD Instructions ↓↓↓
   
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
