@@ -72,7 +72,10 @@ update the `ssid=scoPi_##` line and save the file
         sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
         ```
 7. Install **v4l2** (a tool to control USB video devices):  
-    `$ sudo apt-get install v4l-utils`
+    ```
+    sudo adduser $USER dialout
+    sudo apt-get install v4l-utils
+    ```
 8. Reboot the Jetson, Connect the G-Scope and check it's being recognized:  
     `v4l2-ctl --list-devices --list-formats`
 9. Install **pyUVC** (a python library to control USB video devices):  
