@@ -4,7 +4,11 @@ We are using GRBL 1.1 which comes pre-installed on the RaspberryPi CNC Hat.
 More information about working with and configuring GRBL can be found on the [GRBL Settings Wiki](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration)
 
 The easiest way to configure and check GRBL settings, such as motion limits and motor behavior is via the bCNC software:
-1. If it's not pre-installed on the system, get it via pip: `sudo pip3 install --upgrade bCNC && sudo apt-get install python3-tk && `  
+1. If it's not pre-installed on the system, get it via pip: 
+    ```
+    sudo pip3 install --upgrade bCNC
+    sudo apt-get install python3-tk
+    ```  
 2. Run: `sudo python3 -m bCNC`
 3. In "File" tab, select the right port (e.g. /dev/ttlUSB0), Baud (for GRBL 1.1 it's 115200), GRBL version and click "OPEN"
 4. In "Terminal" tab type `$$` in the "command" box and check the settings correspond to the template below
