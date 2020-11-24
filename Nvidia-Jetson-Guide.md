@@ -217,8 +217,41 @@ If everything was installed correctly you should see the video feed from the sco
 22. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
+# Maintenance 
 
-**------- ↓↓↓ Update from here on  ↓↓↓ ------**
+## Useful Commands
+* Disable boot to GUI: `sudo systemctl set-default multi-user.target`
+* Enable boot to GUI: `sudo systemctl set-default graphical.target`
+* Launch GUI: `sudo systemctl start gdm3.service`
+* Start/Stop "scope-control-app" via supervisorcontrol: `sudo supervisorctl start/stop scope_app`
+
+## Access the Jetson via SSH
+* From your laptop, connect to the Jetson WiFi Hotspot (ssid: jetscope_##)
+* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh pi@raspberrypi.local`
+* U: attune  
+P: attune2020  
+
+**Please note:** If you are trying to connect to several different jetscope stations from the same computer you might get an SSH Key Warning or Error!  
+In such case remove the cached keys for the address you are trying to connect to:  
+`ssh-keygen -R 192.168.4.1` or `ssh-keygen -R attune-jetson.local`
+
+## Downloading Captured Image files from the Jetson
+* Connect to the Pi WiFi Hotspot (default ssid: jetscope_##)
+* Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
+* To download all the captured images stored on the Pi, Type in:  
+ `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
+* If you want to download the images of a specific user add his UUID to the Path:  
+ `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics/ABCD1234 local-copy-of-folder-name`
+
+## Update Default Scope Settings
+1. [Connect to the Pi via SSH](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide#access-the-pi-via-ssh)
+2. The default capture settings are saved inside the "scope_settings.json" file:  
+`sudo nano ~/Projects/Attune/scope_control_app/scope_settings.json `
+3. Update the settings and save the file
+4. Reboot the Pi
+
+
+# ↓↓↓ OLD Instructions here on  ↓↓↓**
   
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
@@ -252,39 +285,6 @@ When configuring the "hostapd.conf" file use the settings below.
     ```
 
 
-# Maintenance 
-
-## Useful Commands
-* Disable boot to GUI: `sudo systemctl set-default multi-user.target`
-* Enable boot to GUI: `sudo systemctl set-default graphical.target`
-* Launch GUI: `sudo systemctl start gdm3.service`
-* Start/Stop "scope-control-app" via supervisorcontrol: `sudo supervisorctl start/stop scope_app`
-
-## Access the Jetson via SSH
-* From your laptop, connect to the Jetson WiFi Hotspot (ssid: jetscope_##)
-* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh pi@raspberrypi.local`
-* U: attune  
-P: attune2020  
-
-**Please note:** If you are trying to connect to several different jetscope stations from the same computer you might get an SSH Key Warning or Error!  
-In such case remove the cached keys for the address you are trying to connect to:  
-`ssh-keygen -R 192.168.4.1` or `ssh-keygen -R raspberrypi.local`
- 
-
-## Downloading Captured Image files from the Jetson
-* Connect to the Pi WiFi Hotspot (default ssid: jetscope)
-* Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
-* To download all the captured images stored on the Pi, Type in:  
- `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
-* If you want to download the images of a specific user add his UUID to the Path:  
- `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics/ABCD1234 local-copy-of-folder-name`
-
-## Update Default Scope Settings
-1. [Connect to the Pi via SSH](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide#access-the-pi-via-ssh)
-2. The default capture settings are saved inside the "scope_settings.json" file:  
-`sudo nano ~/Projects/Attune/scope_control_app/scope_settings.json `
-3. Update the settings and save the file
-4. Reboot the Pi
 
 # Updating
  
