@@ -5,7 +5,7 @@ More information about working with and configuring GRBL can be found on the [GR
 
 The easiest way to configure and check GRBL settings, such as motion limits and motor behavior is via the bCNC software:
 1. If it's not pre-installed on the system, get it via pip: `sudo pip3 install --upgrade bCNC`  
-2. Run: `sudo python3 -m bCNC`
+2. Run: `sudo apt-get install python3-tk && sudo python3 -m bCNC`
 3. In "File" tab, select the right port (e.g. /dev/ttlUSB0), Baud (for GRBL 1.1 it's 115200), GRBL version and click "OPEN"
 4. In "Terminal" tab type `$$` in the "command" box and check the settings correspond to the template below
 5. Check limit switches are Installed and GRBL settings $20-$22 are set to "1"
