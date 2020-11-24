@@ -193,7 +193,7 @@ If everything was installed correctly you should see the video feed from the sco
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
 
 19. Configure the Jetson as a hotspot: 
-    * In the Status Bar,click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
+    * In the status bar, click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
     * Select "Hotspot" > Connection Settings Button
     * Update the settings to:  
     ```
@@ -205,12 +205,12 @@ If everything was installed correctly you should see the video feed from the sco
     IPv4: Address: 192.168.4.1 Netmask: 24
     ```
     * Disable "Auto Connect" for all other WiFi networks
-    * You can also set toggle between hot-spot mode and regular WiFi connection by listing all the networks:  
+    * You can also toggle between hot-spot mode and regular WiFi connection by listing all the networks:  
     `nmcli con show`  
     And setting the default network via:  
     `nmcli con mod <connection-name> connection.autoconnect yes`
 
-20. Enable the SSH interface
+20. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
 
 21. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
@@ -261,18 +261,18 @@ When configuring the "hostapd.conf" file use the settings below.
 * Start/Stop "scope-control-app" via supervisorcontrol: `sudo supervisorctl start/stop scope_app`
 
 ## Access the Jetson via SSH
-* Connect to the Pi WiFi Hotspot (ssid: scopPi_##)
-* Open a terminal and type in: `ssh pi@192.168.4.1` or `ssh pi@raspberrypi.local`
-* U: pi  
+* From your laptop, connect to the Jetson WiFi Hotspot (ssid: jetscope_##)
+* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh pi@raspberrypi.local`
+* U: attune  
 P: attune2020  
 
-**Please note:** If you are trying to connect to several different scoPi stations from the same computer you might get an SSH Key Warning or Error!  
+**Please note:** If you are trying to connect to several different jetscope stations from the same computer you might get an SSH Key Warning or Error!  
 In such case remove the cached keys for the address you are trying to connect to:  
 `ssh-keygen -R 192.168.4.1` or `ssh-keygen -R raspberrypi.local`
  
 
 ## Downloading Captured Image files from the Jetson
-* Connect to the Pi WiFi Hotspot (default ssid: scopPi)
+* Connect to the Pi WiFi Hotspot (default ssid: jetscope)
 * Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
 * To download all the captured images stored on the Pi, Type in:  
  `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
