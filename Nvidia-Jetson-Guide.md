@@ -121,11 +121,11 @@ update the `ssid=scoPi_##` line and save the file
 10. Download and test our **custom YOLOv4** Model with the G-Scope:
     * Install dependencies:
         ```
+        sudo pip3 install onnx==1.4.1  
         cd ${HOME}/Projects
         git clone https://github.com/dlx-designlab/tensorrt_demos.git
         cd tensorrt_demos/ssd
         ./install_pycuda.sh
-        sudo pip3 install onnx==1.4.1
         cd ${HOME}/Projects/tensorrt_demos/plugins
         make
         cd ${HOME}/Projects/tensorrt_demos
