@@ -30,9 +30,14 @@ update the `ssid=scoPi_##` line and save the file
     * **IMPORTANT**: Set Username to "attune", Password to "attune2020", Computer Name to "attune-jetson"
     * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
 3. Attach and setup a Wifi dongle + internet connection
-4. Disable OS Sleep settings:  
+4. Adjust  OS Sleep and Power settings:  
     * Settings > Power: Don't Suspend
     * Settings > Brightness & Lock: Never Turn the Screen Off, Lock Off, Don't require a password when waking from suspend
+    * Set Jetson Power Mode (Xavier NX only):
+        ```
+        sudo nvpmodel -m 2
+        sudo jetson_clocks
+        ```
 4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
 5. Run the following commands to install dependencies required for YOLOv4 (based on [this post](https://jkjung-avt.github.io/setting-up-xavier-nx/)):
     * Set proper environment variables:
@@ -43,11 +48,6 @@ update the `ssid=scoPi_##` line and save the file
         cd jetson_nano
         ./install_basics.sh
         source ${HOME}/.bashrc
-        ```
-    * Set Jetson Power Mode (Xavier NX only):
-        ```
-        sudo nvpmodel -m 2
-        sudo jetson_clocks
         ```
     * Install dependencies for python3 OpenCV
         ```
