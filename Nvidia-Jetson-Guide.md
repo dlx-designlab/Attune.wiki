@@ -128,10 +128,10 @@ update the `ssid=scoPi_##` line and save the file
         ./install_pycuda.sh
         cd ${HOME}/Projects/tensorrt_demos/plugins
         make
-        cd ${HOME}/Projects/tensorrt_demos
         ```
     * Download our YOLO Capillary Apex Detector model
         ```
+        cd ${HOME}/Projects/tensorrt_demos/yolo
         ### For Jetson Xavier NX:
         wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
         ### For Jetson Nano:
@@ -139,7 +139,7 @@ update the `ssid=scoPi_##` line and save the file
         ```
     * Test the model (you will need to have the G-Scope connected):
         ```
-        {HOME}/Projects/tensorrt_demos/yolo
+        {HOME}/Projects/tensorrt_demos/
         python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
         ```
 
