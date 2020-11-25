@@ -119,24 +119,30 @@ update the `ssid=scoPi_##` line and save the file
       `sudo python3 example.py`
 
 10. Download and test our **custom YOLOv4** Model with the G-Scope:
-    ```
-    cd ${HOME}/Projects
-    git clone https://github.com/dlx-designlab/tensorrt_demos.git
-    cd tensorrt_demos/ssd
-    ./install_pycuda.sh
-    sudo pip3 install onnx==1.4.1
-    cd ${HOME}/Projects/tensorrt_demos/plugins
-    make
-    cd ${HOME}/Projects/tensorrt_demos
-    
-    ### For Jetson Xavier NX:
-    wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
-    ### For Jetson Nano:
-    wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
-    
-    {HOME}/Projects/tensorrt_demos/yolo
-    python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
-    ```
+    * Install dependencies:
+        ```
+        cd ${HOME}/Projects
+        git clone https://github.com/dlx-designlab/tensorrt_demos.git
+        cd tensorrt_demos/ssd
+        ./install_pycuda.sh
+        sudo pip3 install onnx==1.4.1
+        cd ${HOME}/Projects/tensorrt_demos/plugins
+        make
+        cd ${HOME}/Projects/tensorrt_demos
+        ```
+    * Download our YOLO Capillary Apex Detector model
+        ```
+        ### For Jetson Xavier NX:
+        wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
+        ### For Jetson Nano:
+        wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
+        ```
+    * Test the model (you will need to have the G-Scope connected):
+        ```
+        {HOME}/Projects/tensorrt_demos/yolo
+        python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
+        ```
+
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
 12. Install a few more required dependencies:  
