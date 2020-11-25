@@ -401,3 +401,61 @@ Connect to the "scopi_##" network from your laptop or phone.
 Check the app works and the new features are available!
 
 
+error log:
+ ```
+[ WARN:0] global /home/nvidia/host/build_opencv/nv_opencv/modules/videoio/src/cap_gstreamer.cpp (933) open OpenCV | GStreamer warning: Cannot query video position: status=0, value=-1, duration=-1
+Traceback (most recent call last):
+  File "/home/attune/Projects/tensorrt_demos/utils/yolo_with_plugins.py", line 256, in __init__
+    allocate_buffers(self.engine)
+  File "/home/attune/Projects/tensorrt_demos/utils/yolo_with_plugins.py", line 153, in allocate_buffers
+    stream = cuda.Stream()
+AttributeError: module 'pycuda.driver' has no attribute 'Stream'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "trt_yolo.py", line 116, in <module>
+    main()
+  File "trt_yolo.py", line 103, in main
+    trt_yolo = TrtYOLO(args.model, (h, w), args.category_num)
+  File "/home/attune/Projects/tensorrt_demos/utils/yolo_with_plugins.py", line 258, in __init__
+    raise RuntimeError('fail to allocate CUDA resources') from e
+RuntimeError: fail to allocate CUDA resources
+^CException ignored in: <module 'threading' from '/usr/lib/python3.6/threading.py'>
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/threading.py", line 1294, in _shutdown
+    t.join()
+  File "/usr/lib/python3.6/threading.py", line 1056, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.6/threading.py", line 1072, in _wait_for_tstate_lock
+    elif lock.acquire(block, timeout):
+KeyboardInterrupt
+Exception ignored in: <bound method TrtYOLO.__del__ of <utils.yolo_with_plugins.TrtYOLO object at 0x7f7dc67a90>>
+Traceback (most recent call last):
+  File "/home/attune/Projects/tensorrt_demos/utils/yolo_with_plugins.py", line 265, in __del__
+    del self.outputs
+AttributeError: outputs
+^C^C
+attune@attune-jetson:~/Projects/tensorrt_demos$ ^C
+attune@attune-jetson:~/Projects/tensorrt_demos$ sudo python3 trt_ssd_async.py --usb 0 --model ssd_mobilenet_v1_coco
+[sudo] password for attune: 
+[ WARN:0] global /home/nvidia/host/build_opencv/nv_opencv/modules/videoio/src/cap_gstreamer.cpp (933) open OpenCV | GStreamer warning: Cannot query video position: status=0, value=-1, duration=-1
+Traceback (most recent call last):
+  File "trt_ssd_async.py", line 185, in <module>
+    main()
+  File "trt_ssd_async.py", line 166, in main
+    cuda.init()  # init pycuda driver
+AttributeError: module 'pycuda.driver' has no attribute 'init'
+^CException ignored in: <module 'threading' from '/usr/lib/python3.6/threading.py'>
+Traceback (most recent call last):
+  File "/usr/lib/python3.6/threading.py", line 1294, in _shutdown
+    t.join()
+  File "/usr/lib/python3.6/threading.py", line 1056, in join
+    self._wait_for_tstate_lock()
+  File "/usr/lib/python3.6/threading.py", line 1072, in _wait_for_tstate_lock
+    elif lock.acquire(block, timeout):
+KeyboardInterrupt
+FATAL: exception not rethrown
+^C^CAborted
+attune@attune-jetson:~/Projects/tensorrt_demos$ 
+```
