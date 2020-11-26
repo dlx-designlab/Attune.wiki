@@ -39,7 +39,7 @@ update the `ssid=scoPi_##` line and save the file
         sudo jetson_clocks
         ```
 5. Update OS package manager index: `sudo apt-get update && sudo apt udate`
-6. Install dependencies required for YOLOv4 - follow step 1 here 
+6. Install dependencies required for YOLOv4 - as described in the 1st step [here](https://github.com/dlx-designlab/Attune/wiki/Model-Training#install-dependencies-required-for-yolov4) 
 7. Install **v4l2** (a tool to control USB video devices):  
     ```
     sudo adduser $USER dialout
@@ -87,30 +87,7 @@ update the `ssid=scoPi_##` line and save the file
     - Attach the G-Scope and run the example file to confirm pyuvc was installed and works:  
       `sudo python3 example.py`
 
-10. Download and test our **custom YOLOv4** Model with the G-Scope:
-    * Install dependencies:
-        ```
-        sudo pip3 install onnx==1.4.1  
-        cd ${HOME}/Projects
-        git clone https://github.com/dlx-designlab/tensorrt_demos.git
-        cd tensorrt_demos/ssd
-        ./install_pycuda.sh
-        cd ${HOME}/Projects/tensorrt_demos/plugins
-        make
-        ```
-    * Download our YOLO Capillary Apex Detector model
-        ```
-        cd ${HOME}/Projects/tensorrt_demos/yolo
-        ### For Jetson Xavier NX:
-        wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
-        ### For Jetson Nano:
-        wget https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/yolov4-tiny-custom-416.trt?raw=true -O
-        ```
-    * Test the model (you will need to have the G-Scope connected):
-        ```
-        {HOME}/Projects/tensorrt_demos/
-        python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
-        ```
+10. Optional: Download and test our **custom YOLOv4** Model with the G-Scope. See Step 3 [here](https://github.com/dlx-designlab/Attune/wiki/Model-Training#install-dependencies-required-for-yolov4)
 
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
