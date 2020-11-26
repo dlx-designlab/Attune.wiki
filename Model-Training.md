@@ -75,4 +75,5 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
     ```
     cd ~/Projects/tensorrt_demos/
     python3 trt_yolo.py --usb 0 -m [model-file-name-without-extension] -c 1
-    ```
+    ```  
+    Put your finger under the microscope and check if capillaries are being detected.
