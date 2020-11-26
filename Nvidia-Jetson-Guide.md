@@ -130,6 +130,8 @@ update the `ssid=scoPi_##` line and save the file
 `cd ~/Projects/`  
 `git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
 
+17. Check and update the settings in `~/Projects/Attune/scope_control_app/scope_settings.json`, such as the Apex Detection Model file name to match the device you are using (the model files are located in `~/Projects/Attune/scope_control_app/yolo/`)
+
 17. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
