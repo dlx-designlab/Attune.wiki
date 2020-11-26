@@ -1,8 +1,8 @@
 # Setup:
 ## Requirements:
-1. Nvidia Jetson Nano Dev Kit Board
+1. Nvidia Jetson Dev Kit Board (Nano or Xavier NX)
 2. SD Card (min 32gb)
-3. Power Supply (5V 2 Amps Min)
+3. Power Supply (5V 2 Amps Min for the Nano, 12V or above fro the Xavier)
 4. Good quality USB cable
 5. [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
 6. For the full assembly instructions and BOM see [Scan-Stations Page](https://github.com/dlx-designlab/Attune/wiki/Scan-Sations)
