@@ -4,15 +4,15 @@ How to tag
 # Cropping and Exporting tagged images
 Howto prepare tagged images for training in roboflow
 
-# Roboflow
+# Roboflow / Colab
 Import to roboflow and train in colab
 
 # Convert to TensorTR
 At the end of the previous step, you should have 2 files: .cfg and .weights  
-You can also download the latest version from [here](https://drive.google.com/drive/u/1/folders/136dqbZByFWj8gAgZn6YKGu23IRrQTnVt)
+You can also download the latest version from [here](https://drive.google.com/drive/u/1/folders/136dqbZByFWj8gAgZn6YKGu23IRrQTnVt)  
 You will need to **convert them to an ONNX and then to TRT format** on the machine that will be running the detection software.  
 
-**The instructions below are for the NVIDIA Jetson Nano and Xavier NX Platforms.**
+**The instructions below are for the NVIDIA Jetson Nano and Xavier NX Platforms**
 
 ## Install dependencies required for YOLOv4 
 
@@ -52,7 +52,7 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
 2. Make sure the G-Scope is connected and working (follow steps 7-10 [here](https://github.com/dlx-designlab/Attune/wiki/Nvidia-Jetson-Guide#fresh-install-step-by-step))
 
 3. Compile and test the custom model:
-    * Install dependencies + download conversiontest and scripts:
+    * Install dependencies + download conversion and test scripts:
         ```
         sudo pip3 install onnx==1.4.1  
         cd ~/Projects
