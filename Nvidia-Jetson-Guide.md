@@ -87,7 +87,8 @@ update the `ssid=scoPi_##` line and save the file
     - Attach the G-Scope and run the example file to confirm pyuvc was installed and works:  
       `sudo python3 example.py`
 
-10. Optional: download and test our **custom YOLOv4** model with the G-Scope. See Step 3 [here](https://github.com/dlx-designlab/Attune/wiki/Model-Training#install-dependencies-required-for-yolov4)
+10. Download and test our **custom YOLOv4** model with the G-Scope. See Step 3 [here](https://github.com/dlx-designlab/Attune/wiki/Model-Training#install-dependencies-required-for-yolov4).  
+**IMPORTANT:** you can skip most of this step and only run the `install_pycuda.sh` script
 
 11. [Download](https://code.visualstudio.com/download) and install VS-Code (.deb ARM64 version)  
 
