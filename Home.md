@@ -1,7 +1,7 @@
 # Welcome to the Attune Project wiki!
 See some details about the project specs and guidelines below
 
-![Prototype v1 pic](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/Prototype-v1.JPG)
+![Prototype v1 pic](https://github.com/dlx-designlab/Attune/blob/Hardware/img/device-final-assembly.JPG)
 
 # Hardware
 ## Microscope
