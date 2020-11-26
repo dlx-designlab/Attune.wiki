@@ -14,8 +14,6 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
 
 **The instructions below are for the NVIDIA Jetson Nano and Xavier NX Platforms**
 
-## Install dependencies required for YOLOv4 
-
 1. Install dependencies required for YOLOv4 (based on [this post](https://jkjung-avt.github.io/setting-up-xavier-nx/)):
     * Set proper environment variables:
         ```
