@@ -72,8 +72,8 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
         python3 yolo_to_onnx.py -m [model-file-name-without-extension] -c 1
         python3 onnx_to_tensorrt.py -m [model-file-name-without-extension] -c 1
         ```
-    * Test the model (remember to have the G-Scope connected):
-        ```
-        cd ~/Projects/tensorrt_demos/
-        python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
-        ```
+4. Test the model (remember to have the G-Scope connected):  
+    ```
+    cd ~/Projects/tensorrt_demos/
+    python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
+    ```
