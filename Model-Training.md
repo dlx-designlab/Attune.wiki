@@ -10,15 +10,17 @@ Import to roboflow and train in colab
 # Convert to TensorTR
 At the end of the previous step, you should have 2 files: .cfg and .weights  
 You can also download the latest version from [here](https://drive.google.com/drive/u/1/folders/136dqbZByFWj8gAgZn6YKGu23IRrQTnVt)
-You will need to convert them to an ONNX and then to TRT format on the machine that will be running the detection software.
+You will need to **convert them to an ONNX and then to TRT format** on the machine that will be running the detection software.  
+
+**The instructions below are for the NVIDIA Jetson Nano and Xavier NX Platforms.**
 
 ## Install dependencies required for YOLOv4 
 
 1. Install dependencies required for YOLOv4 (based on [this post](https://jkjung-avt.github.io/setting-up-xavier-nx/)):
     * Set proper environment variables:
         ```
-        mkdir ${HOME}/Projects
-        cd ${HOME}/Projects
+        mkdir ~/Projects
+        cd ~/Projects
         git clone https://github.com/jkjung-avt/jetson_nano.git
         cd jetson_nano
         ./install_basics.sh
@@ -32,7 +34,7 @@ You will need to convert them to an ONNX and then to TRT format on the machine t
         ```
     * This script will take quite a while to execute (~1h):
         ```
-        cd ${HOME}/Projects/jetson_nano
+        cd ~/Projects/jetson_nano
         ./install_protobuf-3.8.0.sh
         ```
     * Install numpy and matplotlib.  
@@ -49,4 +51,29 @@ You will need to convert them to an ONNX and then to TRT format on the machine t
 
 2. Make sure the G-Scope is connected and working (follow steps 7-10 [here](https://github.com/dlx-designlab/Attune/wiki/Nvidia-Jetson-Guide#fresh-install-step-by-step))
 
-3. Download 
+3. Compile and test the custom model:
+    * Install dependencies + download conversiontest and scripts:
+        ```
+        sudo pip3 install onnx==1.4.1  
+        cd ~/Projects
+        git clone https://github.com/dlx-designlab/tensorrt_demos.git
+        cd tensorrt_demos/ssd
+        ./install_pycuda.sh
+        cd ~/Projects/tensorrt_demos/plugins
+        make
+        ```
+
+    * Copy the .cfg and .weights of the YOLO model to `~/Projects/tensorrt_demos/yolo`  
+    **IMPORTANT**: The files should have the same name, just different file extension/format
+
+    * Convert the files into .trt format (should take around 30 mins)
+        ```
+        cd ~/project/tensorrt_demos/yolo
+        python3 yolo_to_onnx.py -m [model-file-name-without-extension] -c 1
+        python3 onnx_to_tensorrt.py -m [model-file-name-without-extension] -c 1
+        ```
+    * Test the model (remember to have the G-Scope connected):
+        ```
+        cd ~/Projects/tensorrt_demos/
+        python3 trt_yolo.py --usb 0 -m yolov4-tiny-custom-416 -c 1
+        ```
