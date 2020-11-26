@@ -132,14 +132,14 @@ update the `ssid=scoPi_##` line and save the file
 
 17. Check and update the settings in `~/Projects/Attune/scope_control_app/scope_settings.json`, such as the Apex Detection Model file name to match the device you are using (the model files are located in `~/Projects/Attune/scope_control_app/yolo/`)
 
-17. Try running the scope control app:  
+18. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
 
-18. Open a browser and navigate to: http://localhost:8000/  
+19. Open a browser and navigate to: http://localhost:8000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 
-19. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
+20. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`    
   
@@ -167,7 +167,7 @@ If everything was installed correctly you should see the video feed from the sco
     Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
 
-20. Configure the Jetson as a hotspot: 
+21. Configure the Jetson as a hotspot: 
     * In the status bar, click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
     * Select "Hotspot" > Connection Settings Button
     * Update the settings to:  
@@ -185,11 +185,11 @@ If everything was installed correctly you should see the video feed from the sco
     And setting the default network via:  
     `nmcli con mod <connection-name> connection.autoconnect yes`
 
-21. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
+22. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
 
-22. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
+23. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
-23. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+24. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
