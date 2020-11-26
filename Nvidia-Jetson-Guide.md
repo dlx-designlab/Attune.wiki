@@ -38,39 +38,8 @@ update the `ssid=scoPi_##` line and save the file
         sudo nvpmodel -m 2
         sudo jetson_clocks
         ```
-4. Install latest OS updates: `sudo apt-get update && sudo apt-get upgrade`
-5. Run the following commands to install dependencies required for YOLOv4 (based on [this post](https://jkjung-avt.github.io/setting-up-xavier-nx/)):
-    * Set proper environment variables:
-        ```
-        mkdir ${HOME}/Projects
-        cd ${HOME}/Projects
-        git clone https://github.com/jkjung-avt/jetson_nano.git
-        cd jetson_nano
-        ./install_basics.sh
-        source ${HOME}/.bashrc
-        ```
-    * Install dependencies for python3 OpenCV
-        ```
-        sudo apt-get install -y build-essential make cmake cmake-curses-gui git g++ pkg-config curl libfreetype6-dev libcanberra-gtk-module libcanberra-gtk3-module
-        sudo apt-get install -y python3-dev python3-testresources python3-pip
-        sudo pip3 install -U pip Cython
-        ```
-    * This script will take quite a while to execute (~1h):
-        ```
-        cd ${HOME}/Projects/jetson_nano
-        ./install_protobuf-3.8.0.sh
-        ```
-    * Install numpy and matplotlib.  
-      **Ignore NumPy version error** as it will be upgraded in the next step  
-        `sudo pip3 install numpy matplotlib`
-
-    * Install Tensorflow:
-        ```
-        sudo apt-get install -y libhdf5-serial-dev hdf5-tools libhdf5-dev zlib1g-dev zip libjpeg8-dev liblapack-dev libblas-dev gfortran
-        sudo pip3 install -U pip testresources setuptools
-        sudo pip3 install -U numpy==1.16.1 future mock h5py==2.10.0 keras_preprocessing keras_applications gast==0.2.2 futures pybind11
-        sudo pip3 install --pre --extra-index-url https://developer.download.nvidia.com/compute/redist/jp/v44 tensorflow==1.15.2
-        ```
+5. Update OS package manager index: `sudo apt-get update && sudo apt udate`
+6. Install dependencies required for YOLOv4 - follow step 1 here 
 7. Install **v4l2** (a tool to control USB video devices):  
     ```
     sudo adduser $USER dialout
