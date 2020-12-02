@@ -125,7 +125,11 @@ update the `ssid=scoPi_##` line and save the file
 
 14. Install Nona for panorama stitching: `sudo apt-get install hugin-tools`
 
-15. **IMPORTANT:** Before running the scope-control-app make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
+15. **IMPORTANT:** Before running the scope-control-app:
+    * make sure to [configure GRBL](https://github.com/dlx-designlab/Attune/wiki/GRBL) and check motors move and behave as expected
+    * Check the i2c sensors (IR temp, TOF Range) are detected:  
+      On a Jetson Nano `i2cdetect -y -r 1`  
+      On a Jetson Xavier `i2cdetect -y -r 8`
 
 16. Clone the "scope_pi_app" branch of this repo:  
 `cd ~/Projects/`  
