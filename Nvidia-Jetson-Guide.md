@@ -100,7 +100,7 @@ update the `ssid=scoPi_##` line and save the file
     `sudo pip3 install pyfolder pyzip`  
     * I2C libraries for communication with the TMP and TOF sensors:  
     `sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
-    * Python Image Processing library (for gabor kernel focusing):  
+    * Python Image Processing library (might take a while):  
         `sudo pip3 install scikit-image`  
         or  
         ```
