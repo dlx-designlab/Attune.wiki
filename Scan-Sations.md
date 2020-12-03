@@ -16,7 +16,7 @@
 ## Assembly Manual:
 ### Pre-Assembly Fabrication
 1. Laser Cutting and 3D Printing:
-* 3d print all PLA parts:  
+* 3d print PLA parts:  
   - [plate adaptor/spacer](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate-adaptor-spacer.stl)
   - [x-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/x-bracket.stl)
   - [y-motor bracket](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/y-bracket.stl)
@@ -39,11 +39,8 @@
   - [side panel pins x2](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/side-panel-pin.stl)
 
   
-* Laser-cut all acrylic parts:
-  - link to part
-  - link to part
-  - link to part
-  - link to part
+* Laser-cut acrylic parts:
+  - [two side panels (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/side-panels.dxf)
   - link to part
 * Sand and drill 3D printed parts 
 * Place Inserts (add a video and location images here)
