@@ -36,6 +36,8 @@
   - [side panel right slider stop](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Right%20TopStop.stl)
   - [top compartment cover](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Top%20Cover.stl)
   - [top compartment frame](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Compartment.stl)
+  - [side panel pins x2](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/side-panel-pin.stl)
+
   
 * Laser-cut all acrylic parts:
   - link to part
