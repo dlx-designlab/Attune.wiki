@@ -27,7 +27,15 @@
   - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/tof-sensor-mount.stl)  
   - [finger rest](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/finger_rest.stl)  
   - [enclosure bottom/base](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom.stl)
-  - more links here
+  - [back wall](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Back-Wall-Jetson.stl)
+  - [front frame right side](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Front%20Right%20External%20Slider.stl)
+  - [front frame left side](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Front%20Left%20External%20Slider.stl)
+  - [side panel left slider](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Left%20Slider.stl)
+  - [side panel right slider](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Right%20Slider.stl)
+  - [side panel left slider stop](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Left%20TopStop.stl)
+  - [side panel right slider stop](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Right%20TopStop.stl)
+  - [top compartment cover](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Top%20Cover.stl)
+  - [top compartment frame](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Compartment.stl)
   - more links here  
   
 * Laser-cut all acrylic parts:
