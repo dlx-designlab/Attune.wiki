@@ -139,9 +139,9 @@ update the `ssid=scoPi_##` line and save the file
 
 18. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
-`sudo flask run`  
+`sudo python3 app.py`  
 
-19. Open a browser and navigate to: http://localhost:5000/  
+19. Open a browser and navigate to: http://localhost:8000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 
 20. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
