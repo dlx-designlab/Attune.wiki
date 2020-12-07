@@ -40,8 +40,14 @@
 
   
 * Laser-cut acrylic parts:
+  - [hand rest / scope mount plate (5mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Scope-Plate.dxf)
+  - [bottom plate (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Bottom-Plate.dxf)
+  - [compatrment plate (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Compartment-Plate-v2.dxf)
+  - [phone/tablet rest plate (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Front-top-panel.dxf)
+  - [front cover plate (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/Front-Bottom-panel.dxf)
   - [two side panels (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/side-panels.dxf)
-  - link to part
+  - [electric assembly plate (3mm)](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/electric-assembly-jetson-plate-v2.dxf)
+
 * Sand and drill 3D printed parts 
 * Place Inserts (add a video and location images here)
   - z-bracket
