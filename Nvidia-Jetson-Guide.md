@@ -97,7 +97,7 @@ update the `ssid=scoPi_##` line and save the file
     * Flask web application framework:  
     `sudo pip3 install flask`  
     * File management libraries:  
-    `sudo pip3 install pyfolder pyzip`  
+    `sudo pip3 install psutil pyfolder pyzip`  
     * I2C libraries for communication with the TMP and TOF sensors:  
     `sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
     * Python Image Processing library (might take a while):  
