@@ -144,7 +144,13 @@ update the `ssid=scoPi_##` line and save the file
 19. Open a browser and navigate to: http://localhost:8000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 
-20. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
+20. Configure USB drives auto-mounting settings, to allow the scope-control-app backup user data to USB Drives:  
+`sudo nano /etc/fstab`  
+add the following line at the bottom of the file:  
+`/dev/sda1 /media/usb/ vfat rw,suid,dev,nouser,nofail,uid=1000,umask=000 0 2`  
+**IMPORTANT:** for best performance and compatibility the USB drive file-system should be FAT32
+
+21. Setup a server and make the "scope_control_app" run Automatically when the Jetson boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`    
   
@@ -172,7 +178,7 @@ If everything was installed correctly you should see the video feed from the sco
     Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
 
-21. Configure the Jetson as a hotspot: 
+22. Configure the Jetson as a hotspot: 
     * In the status bar, click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
     * Select "Hotspot" > Connection Settings Button
     * Update the settings to:  
@@ -190,11 +196,11 @@ If everything was installed correctly you should see the video feed from the sco
     And setting the default network via:  
     `nmcli con mod <connection-name> connection.autoconnect yes`
 
-22. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
+23. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
 
-23. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
+24. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
-24. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+25. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
