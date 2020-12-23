@@ -188,11 +188,9 @@ add the following line at the bottom of the file:
     And setting the default network via:  
     `nmcli con mod <connection-name> connection.autoconnect yes`
 
-23. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
+23. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
-24. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
-
-25. Shutdown the Jetson:  
+24. Shutdown the Jetson:  
     `sudo shutdown now`
 
     **IMPORTANT:** It's best to shut down and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
@@ -200,6 +198,8 @@ add the following line at the bottom of the file:
     Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
     Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
     On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
+
+25. [Enable/Check SSH connection works](#access-the-jetson-via-ssh)
 
 26. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
