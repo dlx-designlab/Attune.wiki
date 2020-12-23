@@ -1,4 +1,4 @@
-# Manual Scan Station
+# Manual Scan Station (scoPi)
 * [Bill of Required Materials (BOM)](https://docs.google.com/spreadsheets/d/1G9k--4rpwO_sfalWalQUl0dGAQbnW6kOHTL1eSdhoC4/edit#gid=1395617692)
 * [Raspberry Pi Setup Guide](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide)
 * [CAD Files](https://network80.autodesk360.com/g/projects/20200608305808376/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uQU01N01Bd2RSMUNKeUE5akZLbDkxZw) (Fusion 360 Project)
@@ -6,7 +6,7 @@
 * [User Manual and Protocol](https://drive.google.com/open?id=1hRV6o16Y17pR-OBHOM5mkdMGKWqtVYQa)
 
 
-# Robotic Scan Station (Roboscope)
+# Robotic Scan Station (Jetscope)
 * [Bill of Required Materials (BOM)](https://docs.google.com/spreadsheets/d/1G9k--4rpwO_sfalWalQUl0dGAQbnW6kOHTL1eSdhoC4/edit#gid=661046889)
 * [Asembly Breakdown](https://docs.google.com/spreadsheets/d/1G9k--4rpwO_sfalWalQUl0dGAQbnW6kOHTL1eSdhoC4/edit#gid=1798248355)
 * [Raspberry Pi Setup Guide](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide)
@@ -129,3 +129,13 @@ We can also make some important notes in **BOLD** or _italic_
 7. Slide in Front Rails (add pics / animation)
 8. Insert Pins into side walls and front rails (add pics / animation)
 ![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/enclosure-animation-full.gif )
+
+## Calibration and QA:
+The machine default settings are stored in the `Attune/scope_control_app/scope_settings.json` file. Use this file to optimize the default machine settings. 
+
+To calibrate and check the machine works as expected, test it with several users (10-20).
+Turn on the machine and connect a control device (Laptop, Tablet or Phone).  
+For each user repeat the following steps on the pinky, ring, middle and index fingers on both hands:
+1. apply mineral oil to the finger and place it all the way in the finger rest.
+2. make sure the finger is relaxed and not pressed against the finger-rest.
+3. make sure the user's elbow is resting on the table or on the chair arm-rest
