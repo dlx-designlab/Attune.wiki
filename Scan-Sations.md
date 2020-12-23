@@ -131,11 +131,34 @@ We can also make some important notes in **BOLD** or _italic_
 ![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/enclosure-animation-full.gif )
 
 ## Calibration and QA:
-The machine default settings are stored in the `Attune/scope_control_app/scope_settings.json` file. Use this file to optimize the default machine settings. 
+The machine default settings are stored in the `Attune/scope_control_app/scope_settings.json` file.  
+Use this file to optimize the default machine settings. 
 
 To calibrate and check the machine works as expected, test it with several users (10-20).
-Turn on the machine and connect a control device (Laptop, Tablet or Phone).  
-For each user repeat the following steps on the pinky, ring, middle and index fingers on both hands:
-1. apply mineral oil to the finger and place it all the way in the finger rest.
-2. make sure the finger is relaxed and not pressed against the finger-rest.
-3. make sure the user's elbow is resting on the table or on the chair arm-rest
+1. Remove the machine front cover to get better visibility of the microscope position and motions.
+2. Turn on the machine and connect a control device (Laptop, Tablet or Phone).
+3. For each user repeat the following steps on the pinky, ring, middle and index fingers on both hands:  
+    1. create a new UUID (bottom left corner of the capture app)
+    2. apply mineral oil to the finger and place it all the way in the finger rest
+    3. make sure the finger is relaxed and not pressed against the finger-rest (to allow natural blood circulation in the finger)
+    4. for better stability, make sure the user's elbow is resting on the table or on the chair arm-rest
+    5. press the "find capillaries" button in the position control panel
+    6. observe the process and **make notes of any fail-points**
+    7. manually fine-tune the X,Y,Z, Focus position the to the middle of the nail-fold.
+    8. check the distance of the microscope from the finger is within a few mm range
+    9. if needed, adjust the image brightness and take note of the value 
+    10. take note of the X,Y,Z values at the middle of the nail fold
+    11. capture a single picture
+    12. capture a panorama
+    13. record video (only one video for one of the fingers is enough, there is no need to record a video for each finger)
+4. After testing with several users adjust the default scope settings in the  `scope_settings.json` file based on the notes you took during the tests, and keep testing. Here are some guidelines to help you adjust the settings:
+    * **"Absolute Focus"**: Higher value = the microscope needs to be closer to the finger. You need to find a good default value for the minimum possible distance from the user's finger (for better quality images - large capillaries) while preventing the microscope from touching the user's fingers.
+    * If the **Find-Capillaries** cycle fails before even moving along the Y-axis you might need to decrease the value of the `Absolute Focus` property or the `scope_min_dist` property. Test those settings to make sure the microscope does not touch the user's finger at any point.
+    * **"Brightness"** property should be as low as possible to decrease the noise in the image. You will have to increase it when setting lower `Absolute Focus` value or higher `scope_min_dist` values.
+    * **"fnger_home_pos"**: The values of this property should be based on the average values you collected from the users during testing.  
+        * **x_pos**: the average nail-fold center position 
+        * **y_pos**: a good starting point for the automatic "find-capillaries" cycle. Slightly above the average oil-line where the nail texture is still well visible and not smoothed by the oil to allow an easy initial-focus.
+        * **z-pos**: the initial height from which the TOF sensor measures the finger size. Preferably as far as possible (min value is 1)
+        * If you find many users hit the Y-Axis-Limit check the Y-Axis motion range or consider re-adjusting the finger rest position
+        * **panorama-size**: adjust those properties if the captured panoramas are too small or too big. Make sure the values do not exceed the X-axis motion limits.
+5. Report any issues detected in the [issues section](https://github.com/dlx-designlab/Attune/issues) 
