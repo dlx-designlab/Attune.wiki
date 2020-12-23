@@ -169,16 +169,8 @@ add the following line at the bottom of the file:
     killasgroup=true
     ```  
   
-    Shutdown the Jetson:  
-    `sudo shutdown now`
-
-    **IMPORTANT:** It's best to shut down and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
-
-    Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
-    Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
-    On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
-
 22. Configure the Jetson as a hotspot: 
+    * Open system settings > Network and  click "Use as Hotpot..."
     * In the status bar, click: Wifi > Network Connections (or run `sudo nm-connection-editor`)
     * Select "Hotspot" > Connection Settings Button
     * Update the settings to:  
@@ -200,7 +192,16 @@ add the following line at the bottom of the file:
 
 24. Make the Jetson boot into CLI: `sudo systemctl set-default multi-user.target`
 
-25. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+25. Shutdown the Jetson:  
+    `sudo shutdown now`
+
+    **IMPORTANT:** It's best to shut down and unplug the Jetson from power for a few seconds to ensure full system reset, as we experienced cases in which the G-Scope connection would not reset after a "soft reboot", blocking a new instance of the "scope_control_app" from auto-launch.
+
+    Upon reboot the "scope_control_app" should be launched, the GScope Light should turn on and the GScope screen should read "Capillary".  
+    Connect to the WiFi Access Point "jetscope_##" from any device, open google chrome and navigate to http://192.168.4.1:8000  
+    On a Mobile phone, you can select to [Add to Home Screen](https://youtu.be/XhZYL-1Prt8) so it works like any other App on your device.  
+
+26. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
