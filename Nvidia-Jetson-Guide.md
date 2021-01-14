@@ -9,14 +9,14 @@
 
 ## Using a preconfigured SD card Image:
 1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside  
-2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
+2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (32GB or bigger)
 3. Insert the card into the Jetson
-3. Upon 1st boot make sure to expand the file-system. The Pi should do it automatically, so keep attention to the terminal log)
+3. Upon 1st boot make sure to expand the file-system. The Jetson should do it automatically, so keep attention to the terminal log)
 4. Check the file-system was expanded to accommodate all the space available on the SD card:  
 `df -h`
 6. Update the WiFi-AP SSID to correspond with Attached the GScope number:  
 `sudo nano /etc/hostapd/hostapd.conf`  
-update the `ssid=scoPi_##` line and save the file
+update the `ssid=jetscope_##` line and save the file
 7. Reboot the Jetson
 8. Check everything works as expected:
     - The scope_control_app starts upon boot - GScope Light goes on and the screen says "Capillary"
