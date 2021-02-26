@@ -3,7 +3,11 @@ We are using the [labelme](https://github.com/wkentaro/labelme) software to anno
 The main reason is, this software has the option to annotae images using circles, which is very handy when it comes to labelling capillary apexes.  
 After installing labelme, load all the capillary images you would like to annotate and use the circle annotation tool to label all the capillary apexes in all of the images.  
 Make sure all the selected apexes have the same label e.g. "CAP".  
-Here is an example of an annotated image:
+  
+When done labelling an image, save your progress. Labelme will create a .json file alongside each image file.  
+Use the images and the .json files as described in the next step.  
+
+An example of an annotated image:
 ![annotaion example](https://github.com/dlx-designlab/Attune/blob/Hardware/img/apex-annotation.png)
 
 # Cropping and Exporting tagged images
