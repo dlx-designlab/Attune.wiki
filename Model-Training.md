@@ -1,5 +1,7 @@
 # Tagging images
-How to tag
+We are using the [labelme](https://github.com/wkentaro/labelme) software to annotate the capillary images.  
+The main reason is, this software has the option to annotae images using circles, which is very handy when it comes to labelling capillary apexes.  
+After installing labelme, load all the capillary images you would like to annotate and use the circle annotation tool to label all the capillary apexes in all of the images. Make sure all the selected apexes have the same label e.g. "CAP"
 
 # Cropping and Exporting tagged images
 Howto prepare tagged images for training in roboflow
