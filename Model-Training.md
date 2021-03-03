@@ -11,10 +11,22 @@ An example of an annotated image:
 ![annotaion example](https://github.com/dlx-designlab/Attune/blob/Hardware/img/apex-annotation.png)
 
 # Cropping and Exporting tagged images
-Howto prepare tagged images for training in roboflow
+Before importing to roboflow convert the .json files to .txt files using [label_converter.py](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/label_converter.py).
 
-# Roboflow / Colab
-Import to roboflow and train in colab
+This process takes the circles from labelme and converts them to squares, padding the squares by 10px in each direction. This padding improves object detection.
+
+# Roboflow
+Open Roboflow and create a new dataset with "Object Detection (Bounding Box)" as the Dataset Type.  
+Upload the images and .txt files to Roboflow, the images should be previewed with bounding boxes drawn over the apexes.  
+Generate a version of the dataset without resize (Auto-Orient is fine).  
+Under "Export your dataset" select the "YOLO Darknet" format and click "Get Link".  
+Copy the Jupyter snippet.  
+
+# Colab
+Open the [training Colab](https://colab.research.google.com/drive/1Iv-ZcJ93kTETEASVOFm0tEmFH8c4f27Z?usp=sharing) and replace the curl command under "Set up Custom Dataset for YOLOv4" with the one you copied previously.  
+Run the first two commands, if you don't have a Tesla T4 refresh the page and try again - it's substantially quicker.  
+Run the rest of the commands.  
+Download the cfg/custom-yolov4-tiny-detector.cfg and backup/backup/custom-yolov4-tiny-detector_best.weights files from the darknet folder in the Colab sidebar.  
 
 # Convert to TensorTR
 At the end of the previous step, you should have 2 files: .cfg and .weights  
