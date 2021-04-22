@@ -53,37 +53,7 @@
   - z-bracket
   - main plate
 
-2. Scope Stand
-* Dissaembling Scope Stand
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/02.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/03.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/04.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/05.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/06.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/07.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/08.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/09.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/10.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/11.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/12.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/13.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/14.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/15.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/16.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/17.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/18.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/19.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/20.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/21.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/20.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/20.jpg)
-
-* Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
-* Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
-* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
-
-3. Soldering
+2. Soldering
 * Solder X, Y Motor cables extensions
 * Solder DC Splitter (add pictures)
 * Solder USB Breakout to Stepdown Converter (add pictures)
@@ -96,7 +66,7 @@
 * Solder 5V Connector to PI CNC Shield (add pictures)
 * Connect Cables to Green Connectors (add pictures)
 
-4. Software
+3. Software
 - Pi Software Installation
 - Scope Firmware Update
 - Pi and Electronics Assembly (add video / pictures)
@@ -104,44 +74,99 @@
 - TOF Sensor Holder Attachment (add pictures)
 
 ### Mechanical Assembly
-1. Plate Adaptor Assembly  
-A few words and comments about this step go here.  
-Things to pay extra attention to, [links to files](https://github.com/dlx-designlab/Attune/blob/Hardware/cad_files/plate.dxf) and anything else to makes this step clear.  
-We can also make some important notes in **BOLD** or _italic_  
+1. Scope Stand Prep
+* Dissaembling Scope Stand
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/02.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/03.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/04.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/05.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/06.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/07.jpg)
 
-**Make sure square nuts are pushed in as far as possible, and that they are not at an angle**
+* Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/08.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/09.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/10.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/11.jpg)
+
+* Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/12.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/13.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/14.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/15.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/16.jpg)
+
+* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/17.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/18.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/19.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/20.jpg)
+
+2. Plate Adaptor Assembly  
+**Make sure square nuts are pushed in as far as possible, and that they are not at an angle**  
 ![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Plate_Adapter_Assembly.gif)
-2. Pre-Attach X,Y,Z Axis Motors to Brackets  
-*This is just an initial assembly - the screws shouldn't be fastened tightly. A precise calibration will be performed later
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/21.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/22.jpg)
 
+3. Pre-Attach X,Y,Z Axis Motors to Brackets  
+*This is just an initial assembly - the screws shouldn't be fastened tightly. A precise calibration will be performed later  
 ![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_Motor_Assembly.gif)
 ![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y_Motor_Assembly.gif)
 ![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
-3. Y-Bracket Assembly on Stand Base  
-*The linear axis bars have a tight fit - they might require some jiggling to insert all the way.
-*The central lead screw must be screwed in all the way. It might be a stuck in the beginning and the end - some pliers might be required.
-*The set screws shouldn't be screwed in too tight. The torque required should be, more or less, half of the amount needed to unscrew the cap of a large bottle of water
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/25.jpg)
 
+
+4. Y-Bracket Assembly on Stand Base  
+* The linear axis bars have a tight fit - they might require some jiggling to insert all the way.
+* The central lead screw must be screwed in all the way. It might be a stuck in the beginning and the end - some pliers might be required.
+* The set screws shouldn't be screwed in too tight. The torque required should be, more or less, half of the amount needed to unscrew the cap of water bottle.
 ![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y-bracket-Assembly.gif)
-4. X-Bracket Assembly  
+
+5. X-Bracket Assembly  
 ![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_bracket_Assembly.gif)
-5. Z-Bracket Assembly![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
-6. Z-Axis Scope Holder Assembly
+
+6. Z-Bracket Assembly![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
+
+7. Z-Axis Scope Holder Assembly
 ![Z-axis holder assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z-Axis_Scope_Holder_Assembly.gif)
-7. Motors Fastening, Balancing and Manual Calibration ![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)  
-8. Acrylic Frame to Metal Stand + Temp Sensor Attachment (add pictures) 
-9. X, Y Limit Switches Assembly (add pictures)  
-10. Mount DC and audio sockets to Enclosure Bottom (add pictures)  
-11. Mount Mechanics to Enclosure Bottom Frame (add pictures)  
-12. Attach Enclosure Back To Enclosure Bottom (add animation)  
-13. Mounting Raspberry Pi (add pics / animation)  
-14. Wiring Pi to Assembly (add pics)  
-15. Fixing Scope in the Z-Axis Holder (add pics)  
-16. TOF Sensor Mounting (add pics)  
-17. Finger Rest Plate Assembly (add pics / animation)  
-18. Calibrating Motors (add pics / video)  
-19. Cable Management (add pics)  
-20. Printing + Applying Labels (add pics)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/26.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/27.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/31.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/32.jpg)
+
+8. Motors Fastening, Balancing and Manual Calibration  
+![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)  
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/29.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/30.gif)
+
+9. Acrylic Frame to Metal Stand + Temp Sensor Attachment  
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/33.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/34.jpg)
+
+10. X, Y Limit Switches Assembly (add pictures)  
+
+11. Mount DC and audio sockets to Enclosure Bottom (add pictures)  
+
+12. Mount Mechanics to Enclosure Bottom Frame (add pictures)  
+
+13. Attach Enclosure Back To Enclosure Bottom (add animation)  
+
+14. Mounting Raspberry Pi (add pics / animation)  
+
+15. Wiring Pi to Assembly (add pics)  
+
+16. Fixing Scope in the Z-Axis Holder (add pics)  
+
+17. TOF Sensor Mounting (add pics)  
+
+18. Finger Rest Plate Assembly (add pics / animation)  
+
+19. Calibrating Motors (add pics / video)  
+
+20. Cable Management (add pics)  
+
+21. Printing + Applying Labels (add pics)
 
 ### Enclosure Assembly
 1. Glue Rail Guides to Acrylic Walls (add pics / animation)
