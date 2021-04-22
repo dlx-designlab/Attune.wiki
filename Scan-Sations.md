@@ -54,7 +54,12 @@
   - main plate
 
 2. Scope Stand
-* Dissaembling Scope Stand (add images here)
+* Dissaembling Scope Stand
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
+
 * Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
 * Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
 * Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
