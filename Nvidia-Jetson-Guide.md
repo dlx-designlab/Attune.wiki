@@ -214,7 +214,7 @@ The backup IMG will be quite big (same size as the SD card), shrink it using thi
 
 ## Access the Jetson via SSH
 * From your laptop, connect to the Jetson WiFi Hotspot (ssid: jetscope_##)
-* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh attune@raspberrypi.local`
+* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh attune@attune-jetson.local`
 * U: attune  
 P: attune2020  
 
