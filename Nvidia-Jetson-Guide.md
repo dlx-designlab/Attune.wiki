@@ -214,7 +214,7 @@ The backup IMG will be quite big (same size as the SD card), shrink it using thi
 
 ## Access the Jetson via SSH
 * From your laptop, connect to the Jetson WiFi Hotspot (ssid: jetscope_##)
-* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh pi@raspberrypi.local`
+* Open a terminal and type in: `ssh attune@192.168.4.1` or `ssh attune@raspberrypi.local`
 * U: attune  
 P: attune2020  
 
@@ -226,9 +226,9 @@ In such case remove the cached keys for the address you are trying to connect to
 * Connect to the Pi WiFi Hotspot (default ssid: jetscope_##)
 * Open a terminal window and CD to the directory you want to download the files to (for example `cd ~/Downloads`)
 * To download all the captured images stored on the Pi, Type in:  
- `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
+ `scp -r attune@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics local-copy-of-folder-name`
 * If you want to download the images of a specific user add his UUID to the Path:  
- `scp -r pi@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics/ABCD1234 local-copy-of-folder-name`
+ `scp -r attune@192.168.4.1:~/Projects/Attune/scope_control_app/static/captured_pics/ABCD1234 local-copy-of-folder-name`
 
 ## Update Default Scope Settings
 1. [Connect to the Pi via SSH](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide#access-the-pi-via-ssh)
