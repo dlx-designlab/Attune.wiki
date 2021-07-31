@@ -54,7 +54,7 @@
   - main plate
 
 2. Soldering
-* Solder X, Y Motor cables extensions
+* Solder X, Y Motor cables extensions (~30cm 4 core cable)
 * Solder DC Splitter (add pictures)
 * Solder USB Breakout to Stepdown Converter (add pictures)
 * Solder Stepdown Input cable (add pictures)
