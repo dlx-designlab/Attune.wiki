@@ -286,7 +286,7 @@ In order to update the Scope-Control app to the latest version you will need to:
     * **On MacOS/Linux** open terminal and type: `ssh pi@raspberrypi.local`
     * **On Windows** use [PuTTY](https://www.putty.org/) and open a new SSH connection to: "raspberrypi.local"  
 You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en_US) to be able to connect to "hostname.local" address instead of an IP address  
-![putty-screenshot](https://github.com/dlx-designlab/Attune/blob/master/putty-screenshot.jpg)
+![putty-screenshot](https://github.com/dlx-designlab/Attune/blob/master/img/putty-screenshot.jpg)
 
     If it's the 1st time you are connecting to this Pi, type in: 'yes'  
     Input username (Windows only): pi  
@@ -338,7 +338,7 @@ You might need to install [Bonjour](https://support.apple.com/kb/DL999?locale=en
 `git pull`  
 Input your Github username and password.  
 If successful, you should see the list of the updated files (something similar to this):  
-![git pull screenshot](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/git-update-screenshot.png)
+![git pull screenshot](https://github.com/dlx-designlab/Attune/blob/master/img/git-update-screenshot.png)
 
 12. Activate the "scopi_##" Network:  
 `sudo nano /etc/dhcpcd.conf `  
