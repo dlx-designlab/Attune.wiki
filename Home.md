@@ -16,8 +16,10 @@ If you board has Z-Limit on pin 11 make sure to comment out
 `#define VARIABLE_SPINDLE `  
 In the **config.h** file in the GRBL library
 
-## Raspberry Pi
+## Raspberry Pi & Nvidia Jetson
 [Raspberry Pi CNC Shield](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC)
+[Raspberry Pi](https://www.raspberrypi.org/)
+[Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit)
 
 ## Sensors
 * [TOF Sensor](https://www.adafruit.com/product/3316)
