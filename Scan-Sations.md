@@ -64,87 +64,90 @@
 * Solder sensors to Grove cables (add pictures)
 * [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
 * Solder DC input cable and connector to the splitter (add pictures)
-* Solder Audio Jack and Socket (add pictures)
+* Solder Reset Button / Solder Audio Jack and Socket (add pictures)
 * Solder 5V Connector to PI CNC Shield (add pictures)
+* Solder header pins to CNC board
+* Solder i2c cables to CNC shield
+* Modify TX/RX cables on the Jetson and the CNC Sheild
 * Connect Cables to Green Connectors (add pictures)
 
 3. Software
-- Pi Software Installation
-- Scope Firmware Update
+- Setup the [Jetson](https://github.com/dlx-designlab/Attune/wiki/Nvidia-Jetson-Guide) or the [Pi](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide)
+- [Update the G-Scope Firmware](https://github.com/dlx-designlab/Attune/wiki/G-Scope-Manual)
+- Scope Tip diffuser Assembly (add pictures)
 - Pi and Electronics Assembly (add video / pictures)
-- Scope Tip Diffuser Assembly (add pictures)
 - TOF Sensor Holder Attachment (add pictures)
 
 ### Mechanical Assembly
 1. Scope Stand Prep
 * Dissaembling Scope Stand
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/01.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/02.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/03.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/04.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/05.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/06.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/07.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/02.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/03.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/04.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/05.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/06.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/07.jpg)
 
-* Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/08.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/09.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/10.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/11.jpg)
+* Scope Stand Bottom Hole Milling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/master/Hardware/schematics/Stand_Base_Machining.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/08.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/09.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/10.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/11.jpg)
 
-* Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Plate.PDF)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/12.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/13.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/14.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/15.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/16.jpg)
+* Scope Stand Base Plate Drilling - see [this scematic](https://github.com/dlx-designlab/Attune/blob//master/Hardware/schematics/Stand_Plate.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/12.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/13.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/14.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/15.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/16.jpg)
 
-* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/Hardware/schematics/Stand_Base_Machining.PDF)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/17.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/18.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/19.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/20.jpg)
+* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/master/Hardware/schematics/Stand_Base_Machining.PDF)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/17.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/18.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/19.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/20.jpg)
 
 2. Plate Adaptor Assembly  
 **Make sure square nuts are pushed in as far as possible, and that they are not at an angle**  
-![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Plate_Adapter_Assembly.gif)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/21.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/22.jpg)
+![plate assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Plate_Adapter_Assembly.gif)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/21.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/22.jpg)
 
 3. Pre-Attach X,Y,Z Axis Motors to Brackets  
 *This is just an initial assembly - the screws shouldn't be fastened tightly. A precise calibration will be performed later  
-![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_Motor_Assembly.gif)
-![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y_Motor_Assembly.gif)
-![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_Motor_Assembly.gif)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/25.jpg)
+![X motor assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/X_Motor_Assembly.gif)
+![Y motor assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Y_Motor_Assembly.gif)
+![Z motor assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Z_Motor_Assembly.gif)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/25.jpg)
 
 
 4. Y-Bracket Assembly on Stand Base  
 * The linear axis bars have a tight fit - they might require some jiggling to insert all the way.
 * The central lead screw must be screwed in all the way. It might be a stuck in the beginning and the end - some pliers might be required.
 * The set screws shouldn't be screwed in too tight. The torque required should be, more or less, half of the amount needed to unscrew the cap of water bottle.
-![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Y-bracket-Assembly.gif)
+![Y bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Y-bracket-Assembly.gif)
 
 5. X-Bracket Assembly  
-![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/X_bracket_Assembly.gif)
+![X-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/X_bracket_Assembly.gif)
 
-6. Z-Bracket Assembly![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z_bracket_Assembly.gif)
+6. Z-Bracket Assembly![Z-Bracket assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Z_bracket_Assembly.gif)
 
 7. Z-Axis Scope Holder Assembly
-![Z-axis holder assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Z-Axis_Scope_Holder_Assembly.gif)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/26.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/27.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/31.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/32.jpg)
+![Z-axis holder assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/Z-Axis_Scope_Holder_Assembly.gif)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/26.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/27.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/31.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/32.jpg)
 
 8. Motors Fastening, Balancing and Manual Calibration  
-![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/Hardware/img/Coupling_positioning_ON_MOTOR.jpg)  
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/29.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/30.gif)
+![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/master/img/Coupling_positioning_ON_MOTOR.jpg)  
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/29.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/30.gif)
 
 9. Acrylic Frame to Metal Stand + Temp Sensor Attachment  
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/33.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/Hardware/img/34.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/33.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/34.jpg)
 
 10. X, Y Limit Switches Assembly (add pictures)  
 
@@ -179,7 +182,7 @@
 6. Attach Top Cover (add pics / animation)
 7. Slide in Front Rails (add pics / animation)
 8. Insert Pins into side walls and front rails (add pics / animation)
-![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/Hardware/img/enclosure-animation-full.gif )
+![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/enclosure-animation-full.gif )
 
 ## Calibration and QA:
 The machine default settings are stored in the `Attune/scope_control_app/scope_settings.json` file.  
