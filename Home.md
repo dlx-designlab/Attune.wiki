@@ -1,9 +1,13 @@
-# Welcome to the Attune Project wiki!
+# Welcome to the Attune Project Wiki
 See some details about the project specs and guidelines below
-
 ![Prototype v1 pic](https://github.com/dlx-designlab/Attune/blob/master/img/device-final-assembly.JPG)
 
 # Hardware
+
+## Jetscope Operation Manual
+Click the thumbnail below to view the video:  
+[![Jetscope Manual](https://img.youtube.com/vi/KwEPPjL5W6o/0.jpg)](https://youtu.be/KwEPPjL5W6o)
+
 ## Microscope
 * [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
 * [G-Scope Stand](http://www.genie-tech.co.kr/document/english/product/G-SCOPE_STAND.php)
