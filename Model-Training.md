@@ -8,7 +8,7 @@ When done labelling an image, save your progress. Labelme will create a .json fi
 Use the images and the .json files as described in the next step.  
 
 An example of an annotated image:
-![annotaion example](https://github.com/dlx-designlab/Attune/blob/Hardware/img/apex-annotation.png)
+![annotaion example](https://github.com/dlx-designlab/Attune/blob/master/img/apex-annotation.png)
 
 # Cropping and Exporting tagged images
 Before importing to roboflow convert the .json files to .txt files using [label_converter.py](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/apex_detector/label_converter.py).
