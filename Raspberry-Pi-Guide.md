@@ -1,5 +1,5 @@
 # Setup:
-## Requirements:
+## Requirements
 1. Raspberry Pi3 or above
 2. SD Card (min 16gb)
 3. Raspberry Pi Power Supply. 2 Amps (10W) Min
@@ -7,7 +7,7 @@
 5. [Genie Tech G-Scope](http://www.genie-tech.co.kr/document/english/product/G-SCOPE.php)
 6. For the full assembly instructions and BOM see [Scan-Stations Page](https://github.com/dlx-designlab/Attune/wiki/Scan-Sations)
 
-## Using a preconfigured SD card Image:
+## Pre-configured SD card Image
 1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside
 2. [Write The IMG file to an SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (16GB or bigger)
 3. Insert the card into a RaspberryPi
@@ -23,7 +23,7 @@ update the `ssid=scoPi_##` line and save the file
     - WiFi-AP "**scoPi_##**" is Available
     - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
-## Fresh Install Step by Step:
+## Fresh Install Step by Step
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
@@ -144,7 +144,7 @@ In order to update the Scope-Control app to the latest version you will need to:
 3. Download the update from this Github repo
 4. Re-enable the  #scoPi_##" hotspot
   
-### Please follow the instructions below:
+### Step by step
   
 1. Turn on the scope and connect to the "scoPi_##" hotspot
 
