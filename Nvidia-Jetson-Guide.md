@@ -37,7 +37,7 @@
         sudo nvpmodel -m 2
         sudo jetson_clocks
         ```
-5. Update OS package manager index: `sudo apt-get update && sudo apt udate`
+5. Update OS package manager index: `sudo apt-get update && sudo apt update`
 6. Install dependencies required for YOLOv4 - as described in the 1st step [here](https://github.com/dlx-designlab/Attune/wiki/Model-Training#install-dependencies-required-for-yolov4) 
 7. Install **v4l2** (a tool to control USB video devices):  
     ```
