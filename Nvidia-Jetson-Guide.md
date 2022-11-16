@@ -27,7 +27,7 @@
 2. During / After setup:  
     * **IMPORTANT**: Set Username to "attune", Password to "attune2020", Computer Name to "attune-jetson"
     * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
-3. Attach and setup a Wifi dongle + internet connection
+3. If using a Jetson Nano - Attach and setup a Wifi dongle + internet connection
 4. Adjust  OS Sleep and Power settings:  
     * Settings > Power: Don't Suspend
     * Settings > Brightness & Lock: Never Turn the Screen Off, Lock Off, Don't require a password when waking from suspend
