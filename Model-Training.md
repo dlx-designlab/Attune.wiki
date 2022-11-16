@@ -53,6 +53,7 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
         ```
     * This script will take quite a while to execute (~1h):
         ```
+        sudo apt-get install automake
         cd ~/Projects/jetson_nano
         ./install_protobuf-3.8.0.sh
         ```
