@@ -107,7 +107,11 @@
         sudo pip3 install -e scikit-image/
         ```
 
-13. Install pyexiv2 (a python library to manage image metadata)
+13. Install pyexiv2 (a python library to manage image metadata)  
+    Try:
+    `sudo pip3 install py3exiv2`
+
+    Or  
     ```
     cd ~/Downloads
     git clone https://github.com/mcmclx/py3exiv2.git
