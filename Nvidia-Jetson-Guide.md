@@ -100,7 +100,7 @@
     `sudo pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
     * Python Image Processing library (might take a while):  
         `sudo pip3 install scikit-image`  
-        or  
+        The above command might work but still produce errors when importing to python, in such case try building and installing locally:
         ```
         cd ~/Downloads
         git clone https://github.com/scikit-image/scikit-image.git
@@ -110,8 +110,7 @@
 13. Install pyexiv2 (a python library to manage image metadata)  
     Try:
     `sudo pip3 install py3exiv2`
-
-    Or  
+    or
     ```
     cd ~/Downloads
     git clone https://github.com/mcmclx/py3exiv2.git
