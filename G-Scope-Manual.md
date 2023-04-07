@@ -1,10 +1,14 @@
 # Manual
-Each G-scope should have small booklet included in the box, describing the functionality of each button on the G-Scope. Get familiar with the manual as some buttons have miltiple functionalities which might come handdy when working with the scope.  
+Each G-scope should have a small booklet included in the box, describing the functionality of each button on the G-Scope. Get familiar with the manual as some buttons have multiple functionalities which might come in handy when working with the scope.  
+
+[Genie Tech Software Download Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
 
 # Updating Firmware
+**IMPORTANT:** Make sure the firmware version is matching with the G-Scope version, see the last page in the firmware update manual below.
 1. Download the [Firmware Uploader and Drivers](https://drive.google.com/open?id=1YQM_qMEyGqQvfJqzLtM6RqQVSBEU1Ua9)
 3. Download [the latest firmware](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
 2. Follow [this manual](https://drive.google.com/open?id=12-oNxyQDORUEEqDXW5UGW7Cqoicm1LJv) to install the driver and update the firmware
+
 
 # Scale Calibration
 Some G-Scopes scale calibration might be 1-10% off.  
