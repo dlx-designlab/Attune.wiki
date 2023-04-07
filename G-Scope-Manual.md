@@ -1,25 +1,65 @@
 # Manual
 Each G-scope should have a small booklet included in the box, describing the functionality of each button on the G-Scope. Get familiar with the manual as some buttons have multiple functionalities which might come in handy when working with the scope.  
 
-[Genie Tech Software Download Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
+[Genie Tech Software Downloads Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
 
-# Updating Firmware
+# ⚙️ Updating Firmware
+⚠️ This can only be done on Windows OS ⚠️  
 **IMPORTANT:** Make sure the firmware version is matching with the G-Scope version, see the last page in the firmware update manual below.
 1. Download the [Firmware Uploader and Drivers](https://drive.google.com/open?id=1YQM_qMEyGqQvfJqzLtM6RqQVSBEU1Ua9)
 3. Download [the latest firmware](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
 2. Follow [this manual](https://drive.google.com/open?id=12-oNxyQDORUEEqDXW5UGW7Cqoicm1LJv) to install the driver and update the firmware
 
 
-# Scale Calibration
+# 📏 Scale Calibration
+⚠️ This can only be done on Windows OS ⚠️  
 Some G-Scopes scale calibration might be 1-10% off.  
 Firmware 1.5.5 and above allows re-calibrating the g-scope for focus values range 80-140.  
-A valid step value is an integer between 5 and 20.  
-Please use the [latest AMCAP app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
-Use a microscope calibration slide such as [this](https://www.amazon.co.jp/gp/product/B084V6VV4T/).  
-More details soon...
+You will need to use a microscope calibration slide such as [this one](https://www.amazon.co.jp/gp/product/B084V6VV4T/).  
+  
+## Check Calibration:
+1. Make sure the G-Scope is sitting firmly in its stand and you are comfortable with making fine adjustments on the Z-Axis
+2. Make sure the G-scope is set to x250 magnification and the "Capillary Cap" is attached
+3. Put the calibration slide under the scope and lower the scope so it's touching the slide.  
+   It's recommended to put a white piece of paper below the slide for better image quality and contrast.
+4. Connect the G-Scope to the PC
+5. Download and run the Official G-SCOPE® Windows App from [Genie Tech's Software Downloads Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
+6. Open the "Auto Measurement" Window
+7. Adjust the calibration slide - make sure the measurement ruler is not tilted, is in the frame center and in sharp focus
+8. Download and run the [latest AMCAP_eva app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
+9. In the AMCAP app menu goto: EX-Unit > Control-Panel
+10. Arrange the "Control Panel" and the "Auto Measurement" windows to be side by side
+11. In AF/Lens Control Tab: adjust the focus value to be between 140-130 
+12. Adjust the scope height on the Z axis so the image in the "Auto Measurement" window is in focus again
+13. If needed, repeat step 7 above
+14. Select the "Measurement Calibration" tab in the "Control Panel"
+15. In the "Auto Measurement" window, use the "line-tool" to make a measurement between two notches on the ruler which are 1mm apart.
+16. If the measurement is correct = 1mm (±10μm) check the calibration for other focus values between 80 and 140 (steps 11-13 and 15)
+17. If the measurement is off by more than a few microns (±10μm) the scope needs calibration. In this case, follow the steps below.
 
-# Pixel Dimensions (PD) Settings
-* The capture app saves the image scale information in the captured images metadata.  
+## Calibration
+1. Goto "Control Panel" > "Measurement Calibration" tab > "Capillary Calibration" section
+2. Click "Read" to get the values from the scope
+3. The calibration is done via the 7 focus value boxes:
+    * The left box is the "Focus Value" and the right box is the "Scale Code"
+    * The "Focus Values" should be within the calibration range of 140-80 and go from high to low
+    * A valid step between two values is an **integer between 5 and 20**
+    * A sample set of "Focus Values" is:  
+      `135, 125, 115, 105, 95, 85, 80`  
+      Or, if you want more accurate calibration for lower focus values:  
+      `120, 105, 100, 95, 90, 85, 80`
+4. Starting from the highest "focus value" box - set it to match the current scope "focus value" (Check the AF/ Lens Control Tab) and click "Apply"
+5. Check the measurement in the "Auto Measurement" window
+6. Adjust the value in the "Scale Code" box until the measurement is correct = 1mm (±10μm):
+    * If the measurement value is too low (<1mm) decrease the "Scale Code" value
+    * If the measurement value is too high (>1mm) increase the "Scale Code" value
+    * Press apply and check the measurement 
+    * Keep adjusting until the measurement is matching the real size of the ruler - 1mm (±10μm ±0.01mm)
+10. The end
+
+
+# 📐 Pixel Dimensions (PD) Settings
+* The capture app saves the image scale information in the captured images' metadata.  
 * For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale as **each G-Scope has different values**.  
 * To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/YurisTests/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
 * The script requires:
