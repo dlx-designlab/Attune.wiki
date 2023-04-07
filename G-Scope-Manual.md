@@ -11,4 +11,5 @@ Some G-Scopes scale calibration might be 1-10% off.
 Firmware 1.5.5 and above allows re-calibrating the g-scope for focus values range 80-140.  
 A valid step value is an integer between 5 and 20.  
 Please use the [latest AMCAP app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
+Use a microscope calibration slide such as [this](https://www.amazon.co.jp/gp/product/B084V6VV4T/).  
 More details soon...
