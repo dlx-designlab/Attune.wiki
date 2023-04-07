@@ -25,12 +25,12 @@ You will need to use a microscope calibration slide such as [this one](https://w
 4. Connect the G-Scope to the PC
 5. Download and run the Official G-SCOPE® Windows App from [Genie Tech's Software Downloads Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
 6. Open the "Auto Measurement" Window
-7. Adjust the calibration slide - make sure the measurement ruler is not tilted, is in the frame center and in sharp focus
+7. Adjust the calibration slide - make sure the measurement ruler is not tilted, is in the frame centre and in sharp focus
 8. Download and run the [latest AMCAP_eva app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
 9. In the AMCAP app menu goto: EX-Unit > Control-Panel
 10. Arrange the "Control Panel" and the "Auto Measurement" windows to be side by side
 11. In AF/Lens Control Tab: adjust the focus value to be between 140-130 
-12. Adjust the scope height on the Z axis so the image in the "Auto Measurement" window is in focus again
+12. Adjust the scope height (z-axis) so the image in the "Auto Measurement" window is in focus again
 13. If needed, repeat step 7 above
 14. Select the "Measurement Calibration" tab in the "Control Panel"
 15. In the "Auto Measurement" window, use the "line-tool" to make a measurement between two notches on the ruler which are 1mm apart.
@@ -48,14 +48,26 @@ You will need to use a microscope calibration slide such as [this one](https://w
       `135, 125, 115, 105, 95, 85, 80`  
       Or, if you want more accurate calibration for lower focus values:  
       `120, 105, 100, 95, 90, 85, 80`
-4. Starting from the highest "focus value" box - set it to match the current scope "focus value" (Check the AF/ Lens Control Tab) and click "Apply"
-5. Check the measurement in the "Auto Measurement" window
+4. Starting from the highest "focus value" box - set it to match the current scope "focus value" (e.g. 135, Check the AF/ Lens Control Tab) and click "Apply"
+5. Check the measurement in the "Auto Measurement" window. If needed reposition/resize the red line to match the 1mm notches of the ruler
 6. Adjust the value in the "Scale Code" box until the measurement is correct = 1mm (±10μm):
     * If the measurement value is too low (<1mm) decrease the "Scale Code" value
     * If the measurement value is too high (>1mm) increase the "Scale Code" value
-    * Press apply and check the measurement 
+    * Press "Apply" and check the measurement
     * Keep adjusting until the measurement is matching the real size of the ruler - 1mm (±10μm ±0.01mm)
-10. The end
+7. Move on to the next "Focus Value" box and change the "focus value" to the next value in your range (e.g. 125)
+8. Goto "AF / Lens Control" tab and change the focus to the same value
+9. Adjust the scope height (z-axis) so the scope's image feed is in sharp focus
+10. Go back to the "Measurement Calibration" tab
+10. Repeat steps 5-10 for all 7 boxes
+11. Here is an example of calibrated scope values: 
+11. Hold "Ctrl" and press the "Apply" button (which will now say "Save") to "Save" your calibration
+12. Double-check your calibration by taking measurements for different focus values within your determined range.  
+    Try values which are different from the ones in the "focus value" boxes.
+13. Adjust the "Scale Code" values if needed
+12. Ctrl + "Save" the calibration.
+
+**IMPORTANT**: Measurements outside of minimum and maximum focus will be replaced by PD values of minimum and maximum focus values.
 
 
 # 📐 Pixel Dimensions (PD) Settings
@@ -63,9 +75,10 @@ You will need to use a microscope calibration slide such as [this one](https://w
 * For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale as **each G-Scope has different values**.  
 * To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/YurisTests/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
 * The script requires:
-    * About 70 images for the entire focus range (140~70). 
-    * Each image needs to be perfectly focused
+    * About 70 images for the entire focus range (140~70)
+    * The scope needs to be well calibrated
+    * The images don't have to be in perfect focus
     * The images should be placed in a folder named `gscope##`
-
+* Use the "Official G-SCOPE®" app and the AMCAP_EVA - Control Panel to capture a series of images for all the focus values within the calibrated range. Double-check the min and max values in "AMCAP > EX_Unit > Control Panel > Measurement Calibration" tab
 
 
