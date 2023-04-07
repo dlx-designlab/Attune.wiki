@@ -13,3 +13,15 @@ A valid step value is an integer between 5 and 20.
 Please use the [latest AMCAP app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
 Use a microscope calibration slide such as [this](https://www.amazon.co.jp/gp/product/B084V6VV4T/).  
 More details soon...
+
+# Pixel Dimensions (PD) Settings
+* The capture app saves the image scale information in the captured images metadata.  
+* For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale as **each G-Scope has different values**.  
+* To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/YurisTests/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
+* The script requires:
+    * About 70 images for the entire focus range (140~70). 
+    * Each image needs to be perfectly focused
+    * The images should be placed in a folder named `gscope##`
+
+
+
