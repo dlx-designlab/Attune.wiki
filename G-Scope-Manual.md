@@ -77,9 +77,12 @@ You will need to use a microscope calibration slide such as [this one](https://w
 ## Intro
 * The Attune Capture App saves the image scale information in the captured images' metadata.  
 * For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale (as described above) since **each G-Scope has different values**.  
-* To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/YurisTests/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
+* To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
 
 ## Using the Script
+
+⚠️ It's recommended to run [the script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/focus_to_pd_converter) on macOS or Linux or adjust the code for Windows OS Path syntax ⚠️  
+  
 The script requires:
 * A well-calibrated G-Scope
 * About 50-70 images for the entire calibrated focus range (e.g140~70)
