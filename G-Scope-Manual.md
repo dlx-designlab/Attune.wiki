@@ -17,7 +17,7 @@ Some G-Scopes scale calibration might be 1-10% off.
 Firmware 1.5.5 and above allows re-calibrating the g-scope for focus values range 80-140.  
 You will need to use a microscope calibration slide such as [this one](https://www.amazon.co.jp/gp/product/B084V6VV4T/).  
   
-## Check Calibration:
+## Check Calibration
 1. Make sure the G-Scope is sitting firmly in its stand and you are comfortable with making fine adjustments on the Z-Axis
 2. Make sure the G-scope is set to x250 magnification and the "Capillary Cap" is attached
 3. Put the calibration slide under the scope and lower the scope so it's touching the slide.  
@@ -95,7 +95,9 @@ Use the "Official G-SCOPE®" app and the AMCAP_EVA - Control Panel to capture a 
    Note: you might need to install some dependencies: `PIL`, `numpy`, `matplotlib`
 8. The "Slope" and "Intercept" values will be printed
 9. A chart validating the calculations will be displayed. The fitted line should correspond to the observations.
-10. **IMPORTANT:** Check the data does not include outlier values as those will affect the calulation
+10. **IMPORTANT:** Check the data does not include outlier values as those will affect the calculation
+![Outliers Example 01](https://github.com/dlx-designlab/Attune/blob/master/img/data-outliers-01.png)
+![Outliers Example 02](https://github.com/dlx-designlab/Attune/blob/master/img/data-outliers-02.png)
 11. A `gscope##.csv` file containing all the Focus and PD values from the captured images will be generated next to the script 
 10. You can copy the values from the CSV, and the calculated "slope" and "intercept" into [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to double-check the calculation
 11. After validating, copy the `Intercept` and `Slope` values and update the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json)
