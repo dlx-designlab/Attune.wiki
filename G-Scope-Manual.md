@@ -48,7 +48,7 @@ You will need to use a microscope calibration slide such as [this one](https://w
       `135, 125, 115, 105, 95, 85, 80`  
       Or, if you want more accurate calibration for lower focus values:  
       `120, 105, 100, 95, 90, 85, 80`
-4. Starting from the highest "focus value" box - set it to match the current scope "focus value" (e.g. 135, Check the AF/ Lens Control Tab) and click "Apply"
+4. Starting from the highest "focus value" box - set it to match the current scope "focus value" (e.g. 135, Check the "AF/ Lens Control" Tab) and click "Apply"
 5. Check the measurement in the "Auto Measurement" window. If needed reposition/resize the red line to match the 1mm notches of the ruler
 6. Adjust the value in the "Scale Code" box until the measurement is correct = 1mm (±10μm):
     * If the measurement value is too low (<1mm) decrease the "Scale Code" value
@@ -71,14 +71,33 @@ You will need to use a microscope calibration slide such as [this one](https://w
 
 
 # 📐 Pixel Dimensions (PD) Settings
-* The capture app saves the image scale information in the captured images' metadata.  
-* For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale as **each G-Scope has different values**.  
+## Intro
+* The Attune Capture App saves the image scale information in the captured images' metadata.  
+* For the scale information to be correct, you must set the `Intercept` and `Slope` values of the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json) file after calibrating the G-Scope scale (as described above) since **each G-Scope has different values**.  
 * To calculate the `Intercept` and `Slope` values use [this script](https://github.com/dlx-designlab/Attune/tree/master/Experiments/YurisTests/focus_to_pd_converter) and [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to save and verify your calculations.
-* The script requires:
-    * About 70 images for the entire focus range (140~70)
-    * The scope needs to be well calibrated
-    * The images don't have to be in perfect focus
-    * The images should be placed in a folder named `gscope##`
-* Use the "Official G-SCOPE®" app and the AMCAP_EVA - Control Panel to capture a series of images for all the focus values within the calibrated range. Double-check the min and max values in "AMCAP > EX_Unit > Control Panel > Measurement Calibration" tab
+
+## Using the Script
+The script requires:
+* A well-calibrated G-Scope
+* About 50-70 images for the entire calibrated focus range (e.g140~70)
+* The images don't have to be in perfect focus
+* The images should be placed in a folder named `gscope##` next to the script
+* See an example set of images here. The focus value is the 3rd digit from the end of the file name
+
+Use the "Official G-SCOPE®" app and the AMCAP_EVA - Control Panel to capture a series of images for all the focus values within the calibrated range:
+1. Check the min and max values in "AMCAP > EX_Unit > Control Panel > Measurement Calibration" tab
+2. Adjust the focus value to the highest value in the calibration range (e.g 135) in "AMCAP > EX_Unit > Control Panel > AF/ Lens Control" tab
+3. Capture an image via the "Official G-SCOPE®" app
+4. Reudce the focus value by one step in the "AF/ Lens Control" tab and capture another image
+5. Repeat step 4 to capture images for all the focus values in the calibrated range
+6. Copy the files into a folder named `gscope##` next to the calibration script
+7. Run the script: `sudo python3 focus-to-pd-convert.py --scope gscope##`  
+   Note: you might need to install some dependencies: `PIL`, `numpy`, `matplotlib`
+8. The "Slope" and "Intercept" values will be printed
+9. A chart validating the calculations will be displayed. The fitted line should correspond to the observations.
+10. **IMPORTANT:** Check the data does not include outlier values as those will affect the calulation
+11. A `gscope##.csv` file containing all the Focus and PD values from the captured images will be generated next to the script 
+10. You can copy the values from the CSV, and the calculated "slope" and "intercept" into [this spreadsheet](https://docs.google.com/spreadsheets/d/1KoPPZKwoJv3M23zj6LYY6TtypbhD7jQS7aq2TfIKBik/edit#gid=406418367) to double-check the calculation
+11. After validating, copy the `Intercept` and `Slope` values and update the `PD_Calc` property inside the capture app [scope_settings.json](https://github.com/dlx-designlab/Attune/blob/scope_pi_app/scope_control_app/scope_settings.json)
 
 
