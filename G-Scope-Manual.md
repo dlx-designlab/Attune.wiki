@@ -24,21 +24,24 @@ You will need to use a microscope calibration slide such as [this one](https://w
    It's recommended to put a white piece of paper below the slide for better image quality and contrast.
 4. Connect the G-Scope to the PC
 5. Download and run the Official G-SCOPE® Windows App from [Genie Tech's Software Downloads Page](http://genie-tech.co.kr/document/english/Technical/board_datasheet.php)
-6. Open the "Auto Measurement" Window
-7. Adjust the calibration slide - make sure the measurement ruler is not tilted, is in the frame centre and in sharp focus
+6. Open the "Auto Measurement" Window via this button:  
+   ![Auto Measure Button](https://github.com/dlx-designlab/Attune/blob/master/img/auto-measure-button.png)
+7. Adjust the calibration slide - make sure the measurement ruler is not tilted, is in the frame centre and in sharp focus:
+   ![Auto Measure Window](https://github.com/dlx-designlab/Attune/blob/master/img/auto-measure-window-01.png)
 8. Download and run the [latest AMCAP_eva app](https://drive.google.com/file/d/13cf0XXGNh9nLZDgVwB2bH5wdWP4z5bZR/view?usp=share_link).  
 9. In the AMCAP app menu goto: EX-Unit > Control-Panel
 10. Arrange the "Control Panel" and the "Auto Measurement" windows to be side by side
 11. In AF/Lens Control Tab: adjust the focus value to be between 140-130 
 12. Adjust the scope height (z-axis) so the image in the "Auto Measurement" window is in focus again
 13. If needed, repeat step 7 above
-14. Select the "Measurement Calibration" tab in the "Control Panel"
-15. In the "Auto Measurement" window, use the "line-tool" to make a measurement between two notches on the ruler which are 1mm apart.
-16. If the measurement is correct = 1mm (±10μm) check the calibration for other focus values between 80 and 140 (steps 11-13 and 15)
-17. If the measurement is off by more than a few microns (±10μm) the scope needs calibration. In this case, follow the steps below.
+14. In the "Auto Measurement" window, use the "line-tool" to make a measurement between two notches on the ruler which are 1mm apart:
+   ![Auto Measurement Tool](https://github.com/dlx-designlab/Attune/blob/master/img/auto-measure-window-02.png)
+15. If the measurement is correct = 1mm (±10μm) check the calibration for other focus values between 80 and 140 (steps 11-14)
+16. If the measurement is off by more than a few microns (±10μm) the scope needs calibration. In this case, follow the steps below.
 
 ## Calibration
-1. Goto "Control Panel" > "Measurement Calibration" tab > "Capillary Calibration" section
+1. Goto "Control Panel" > "Measurement Calibration" tab > "Capillary Calibration" section: 
+   ![Measurement Calibration Window](https://github.com/dlx-designlab/Attune/blob/master/img/cap-calibration-window.png)
 2. Click "Read" to get the values from the scope
 3. The calibration is done via the 7 focus value boxes:
     * The left box is the "Focus Value" and the right box is the "Scale Code"
@@ -95,7 +98,7 @@ Use the "Official G-SCOPE®" app and the AMCAP_EVA - Control Panel to capture a 
    Note: you might need to install some dependencies: `PIL`, `numpy`, `matplotlib`
 8. The "Slope" and "Intercept" values will be printed
 9. A chart validating the calculations will be displayed. The fitted line should correspond to the observations.
-10. **IMPORTANT:** Check the data does not include outlier values as those will affect the calculation
+10. **IMPORTANT:** Check the data does not include outlier values as those will affect the calculation:
 ![Outliers Example 01](https://github.com/dlx-designlab/Attune/blob/master/img/data-outliers-01.png)
 ![Outliers Example 02](https://github.com/dlx-designlab/Attune/blob/master/img/data-outliers-02.png)
 11. A `gscope##.csv` file containing all the Focus and PD values from the captured images will be generated next to the script 
