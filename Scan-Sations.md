@@ -102,8 +102,7 @@
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/15.jpg)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/16.jpg)
 
-* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/master/Hardware/schematics/Stand_Base_Machining.PDF)  
-[Tapping Tutorial](https://www.youtube.com/watch?v=r6Ijd9o-C10)
+* Scope Stand X-Bracket Holes Drilling + Tapping - see [this scematic](https://github.com/dlx-designlab/Attune/blob/master/Hardware/schematics/Stand_Base_Machining.PDF) and this [Tapping Tutorial](https://www.youtube.com/watch?v=r6Ijd9o-C10)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/17.jpg)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/18.jpg)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/19.jpg)
