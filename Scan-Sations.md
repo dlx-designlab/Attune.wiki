@@ -143,7 +143,8 @@
 8. Motors Fastening, Balancing and Manual Calibration  
 ![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/master/img/Coupling_positioning_ON_MOTOR.jpg)  
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/29.jpg)
-![Step](https://github.com/dlx-designlab/Attune/blob/master/img/30.gif)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/30.gif)  
+IMPORTNANT: Don't forget to fully fasten the 4 bolts on each motor motor after the calibration is done
 
 9. Acrylic Frame to Metal Stand + Temp Sensor Attachment  
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/33.jpg)
