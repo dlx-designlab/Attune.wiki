@@ -58,8 +58,8 @@
 2. Soldering
 * Solder X, Y Motor cables extensions (~30cm 4 core cable)
 * Solder DC Splitter (add pictures)
-* Solder USB Breakout to Stepdown Converter (add pictures)
-* Solder Stepdown Input cable (add pictures)
+* RapbperryPI/Jeton Nano Only: Solder USB Breakout to Stepdown Converter (add pictures)
+* RapbperryPI/Jeton Nano Only: Solder Stepdown Input cable (add pictures)
 * Solder Pi Shield DC Power cable (add pictures)
 * Solder sensors to Grove cables (add pictures)
 * [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
