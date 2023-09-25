@@ -16,6 +16,7 @@
 
 
 ## Assembly Manual:
+Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
 ### Pre-Assembly Fabrication
 1. Laser Cutting and 3D Printing:
 * 3d print PLA parts:  
@@ -51,25 +52,36 @@
   - [electric assembly plate (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/electric-assembly-jetson-plate-v2.dxf)
 
 * Sand and drill 3D printed parts 
-* Place Inserts (add a video and location images here)
-  - z-bracket
-  - main plate
+* Place 6 Inserts in the following parts:
+  - z-motor-bracket fastner hole
+  - z-axis scope holder fastner hole
+  - main plate limit switches mounting holes (4 inserts)  
+  - ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/36.jpg)
+  - ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/37.jpg)
+
 
 2. Soldering
-* Solder X, Y Motor cables extensions (~30cm 4 core cable)
-* Solder DC Splitter (add pictures)
-* RapbperryPI/Jeton Nano Only: Solder USB Breakout to Stepdown Converter (add pictures)
-* RapbperryPI/Jeton Nano Only: Solder Stepdown Input cable (add pictures)
-* Solder Pi Shield DC Power cable (add pictures)
-* Solder sensors to Grove cables (add pictures)
-* [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
-* Solder DC input cable and connector to the splitter (add pictures)
-* Solder Reset Button / Solder Audio Jack and Socket (add pictures)
-* Solder 5V Connector to PI CNC Shield (add pictures)
-* Solder header pins to CNC board
-* Solder i2c cables to CNC shield
-* Modify TX/RX cables on the Jetson and the CNC Sheild
-* Connect Cables to Green Connectors (add pictures)
+* Solder X and Y Motor cable extensions (~30cm 4 core cable)
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/38.jpg)
+* Make/Solder the DC Power Splitter
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/39_01.jpg)
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/39_02.jpg)
+* Solder sensors to Grove cables  
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/40.jpg)
+* Solder i2c cable to CNC shield.   
+  IMPORTANT: [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/41.jpg)
+* Solder Reset Button / Solder Audio Jack and Socket
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/42.jpg)
+* Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a TX/RX to USB converter
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/43.jpg)
+* Connect Cables to the CNC shield green connectors
+  ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/44.jpg)
+* For RapbperryPI/Jetson-Nano Only: Solder 5V Connector to PI CNC Shield (add pictures)
+* For RapbperryPI/Jetson-Nano Only: Solder USB Breakout to Stepdown Converter (add pictures)
+* For RapbperryPI/Jetson-Nano Only: Solder Stepdown Input cable (add pictures)
+* For RapbperryPI/Jetson-Nano Only: Solder Pi Shield DC Power cable (add pictures)
+* For RapbperryPI/Jetson-Nano Only: Solder DC input cable and connector to the splitter (add pictures)
 
 3. Software
 - Setup the [Jetson](https://github.com/dlx-designlab/Attune/wiki/Nvidia-Jetson-Guide) or the [Pi](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide)
@@ -144,13 +156,15 @@
 ![Coupling positioning](https://github.com/dlx-designlab/Attune/blob/master/img/Coupling_positioning_ON_MOTOR.jpg)  
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/29.jpg)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/30.gif)  
-IMPORTNANT: Don't forget to fully fasten the 4 bolts on each motor motor after the calibration is done
+IMPORTNANT: Don't forget to fully fasten the 4 bolts on each motor after the calibration is done
 
 9. Acrylic Frame to Metal Stand + Temp Sensor Attachment  
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/33.jpg)
 ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/34.jpg)
 
-10. X, Y Limit Switches Assembly (add pictures)  
+10. X, Y Limit Switches Assembly
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/45_01.jpg)
+![Step](https://github.com/dlx-designlab/Attune/blob/master/img/45_02.jpg)
 
 11. Mount DC and audio sockets to Enclosure Bottom (add pictures)  
 
