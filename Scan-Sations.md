@@ -74,8 +74,9 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/41.jpg)
 * Solder Reset Button / Solder Audio Jack and Socket
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/42.jpg)
-* Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a TX/RX to USB converter
+* Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a FTDI (TX/RX to USB) converter
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/43.jpg)
+* Put together the Jetson and the CNC Shield assembly on the "Electric Assembly" acrylic plate.
 * Connect Cables to the CNC shield green connectors
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/44.jpg)
 * For RapbperryPI/Jetson-Nano Only: Solder 5V Connector to PI CNC Shield (add pictures)
