@@ -185,7 +185,7 @@ IMPORTNANT: Don't forget to fully fasten the 4 bolts on each motor after the cal
 
 18. Finger Rest Plate Assembly (add pics / animation)  
 
-19. Calibrating Motors (add pics / video)  
+19. Calibrating Motors - See the [[GRBL]] wiki page
 
 20. Cable Management (add pics)  
 
