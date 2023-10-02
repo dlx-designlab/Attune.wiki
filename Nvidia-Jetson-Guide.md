@@ -11,9 +11,9 @@
 1. Download the latest Zip from [here](https://drive.google.com/drive/u/1/folders/1cELx0-HEcCIOkqIG0UstH8CTW5VAcIql) and Extract the IMG file inside  
 2. [Write The IMG file to an SD card](https://www.jetsonhacks.com/2020/08/08/clone-sd-card-jetson-nano-and-xavier-nx/) (32GB or bigger) 
 3. Insert the card into the Jetson
-3. Upon 1st boot make sure to expand the file-system. The Jetson should do it automatically)
+3. Upon 1st boot make sure to [expand](https://askubuntu.com/questions/886230/how-to-enlarge-a-partition-on-an-micro-sd-card-after-burning-an-ubuntu-image-for) the file-system. The Jetson should do it automatically
 4. Check the file-system was expanded to accommodate all the space available on the SD card:  
-`df -h`
+`df -h` (if not try [this](https://askubuntu.com/questions/886230/how-to-enlarge-a-partition-on-an-micro-sd-card-after-burning-an-ubuntu-image-for))
 6. Update the WiFi-AP SSID to correspond with Attached the GScope number (see section 22 below)  
 7. Reboot the Jetson
 8. Check everything works as expected:
@@ -26,7 +26,7 @@
 1. Follow [this tutorial](https://developer.nvidia.com/embedded/learn/getting-started-jetson) to set-up the Jetson (Nano/Xavier) Dev Kit.
 2. During / After setup:  
     * **IMPORTANT**: Set Username to "attune", Password to "attune2020", Computer Name to "attune-jetson"
-    * After the install check filesystem was properly expanded and is matching the SD card size: `df -h`
+    * After the install check filesystem was properly expanded and is matching the SD card size: `df -h` (if not try [this](https://askubuntu.com/questions/886230/how-to-enlarge-a-partition-on-an-micro-sd-card-after-burning-an-ubuntu-image-for))
 3. If using a Jetson Nano - Attach and setup a Wifi dongle + internet connection
 4. Adjust  OS Sleep and Power settings:  
     * Settings > Power: Don't Suspend
