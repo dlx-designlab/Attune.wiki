@@ -72,6 +72,7 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
 * Solder i2c cable to CNC shield.   
   IMPORTANT: [Flip the SDA and SCL pins of the grove connector on the Pi-GRBL-CNC shield](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656)
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/41.jpg)
+* Solder the 3x2 header pins to the CNC board (add image).
 * Solder Reset Button / Solder Audio Jack and Socket
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/42.jpg)
 * Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a FTDI (TX/RX to USB) converter
