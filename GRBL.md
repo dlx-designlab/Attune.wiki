@@ -3,7 +3,7 @@ We are using GRBL 1.1 which comes pre-installed on the RaspberryPi CNC Hat.
  
 More information about working with and configuring GRBL can be found on the [GRBL Settings Wiki](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration)
 
-IMPORTANT: [Double Check the VREF](https://www.circuitist.com/how-to-set-driver-current-a4988-drv8825-tmc2208-tmc2209/) of the motor drives before performing the calibration below.
+:warning: IMPORTANT: [Double Check the VREF](https://www.circuitist.com/how-to-set-driver-current-a4988-drv8825-tmc2208-tmc2209/) of the motor drives before performing the calibration below.
 
 The easiest way to configure and check GRBL settings, such as motion limits and motor behavior is via the bCNC software:
 1. If it's not pre-installed on the system, get it via pip: 
@@ -15,9 +15,9 @@ The easiest way to configure and check GRBL settings, such as motion limits and 
 3. In "File" tab, select the right port (e.g. /dev/ttlUSB0), Baud (for GRBL 1.1 it's 115200), GRBL version and click "OPEN"
 4. In "Terminal" tab type `$$` in the "command" box and check the settings correspond to the template below
 5. Check limit switches are Installed and GRBL settings $20-$22 are set to "1"
-6. **IMPORTANT**: BE READY to UNPLUG MOTORS POWER supply in case the homing cycle goes in the wrong direction - away from the limit switches.
+6. :warning: **IMPORTANT**: BE READY to UNPLUG MOTORS POWER supply in case the homing cycle goes in the wrong direction - away from the limit switches.
 7. In "Control" tab, click "Home" to check homing cycle works as expected.
-8. **IMPORTANT**: Once Homing is complete, click "XYZ=0".  
+8. :warning: **IMPORTANT**: Once Homing is complete, click "XYZ=0".  
    "WPos" should update to 0,0,0  
    "MPos" should update to the soft limits (settings $130-132) negative values + the value of setting $27.  
    For example if $13=16 and $27=2, after "Homing" the MPos for X axis should be -15 + 2 = -13mm
