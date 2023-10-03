@@ -17,7 +17,10 @@ The easiest way to configure and check GRBL settings, such as motion limits and 
 5. Check limit switches are Installed and GRBL settings $20-$22 are set to "1"
 6. **IMPORTANT**: BE READY to UNPLUG MOTORS POWER supply in case the homing cycle goes in the wrong direction - away from the limit switches.
 7. In "Control" tab, click "Home" to check homing cycle works as expected.
-8. **IMPORTANT**: Once Homing is complete, click "XYZ=0". "WPos" should update to 0,0,0 and the "MPos" to the soft limits (settings $130-132) negative values (+1 mm)
+8. **IMPORTANT**: Once Homing is complete, click "XYZ=0".  
+   "WPos" should update to 0,0,0  
+   "MPos" should update to the soft limits (settings $130-132) negative values + the value of setting $27.  
+   For example if $13=16 and $27=2, after "Homing" the MPos for X axis should be -15 + 2 = -13mm
 9. Check motors motion smoothness, speed, noise and range using the control-arrows buttons
 10. Double check the "WPos" is set to 0,0,0 and "MPos" to the soft limits negative values after "Homing".
 
