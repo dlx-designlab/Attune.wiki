@@ -75,7 +75,8 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
 * Solder the 3x2 header pins to the CNC board (add image).
 * Solder Reset Button / Solder Audio Jack and Socket
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/42.jpg)
-* Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a FTDI (TX/RX to USB) converter
+* Re-Solder the header pins on the CNC shield > Modify TX/RX pins on the CNC sheild not to touch the header pins on the jetson (as the Jetson TX/RX pins scramble the data). Solder 2 female jumper-wires to those pins to be attached to a FTDI (TX/RX to USB) converter.  
+  :warning: IMPORTANT: Double-check the jumper position on the FTDI converter is on the 3V logic pins:  
   ![Step](https://github.com/dlx-designlab/Attune/blob/master/img/43.jpg)
 * Put together the Jetson and the CNC Shield assembly on the "Electric Assembly" acrylic plate.
 * Connect Cables to the CNC shield green connectors
