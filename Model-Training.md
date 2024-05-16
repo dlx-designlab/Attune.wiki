@@ -102,7 +102,7 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
     ```  
     Put your finger under the microscope and check if capillaries are being detected.
 
-# Roboflow YOLOv8 (on Raspberyy Pi 5)
+# Roboflow YOLOv8 (on Raspbery Pi 5)
 
 ## Roboflow
 Open Roboflow and create a new dataset with "Object Detection (Bounding Box)" as the Dataset Type.  
@@ -139,17 +139,17 @@ sudo mv /usr/lib/python3.11/EXTERNALLY-MANAGED /usr/lib/python3.11/EXTERNALLY-MA
         ```
         mkdir Attune
         cd Attune
-        git clone PUT TEST SCRIPT HERE TODO
-        cd PUT LOCATION OF SCRIPT TODO
-        python3 SCRIPT TODO
+        git clone git@github.com:dlx-designlab/Attune.git
+        cd tests
+        python3 testModel.py
         ```
 
-    * Copy the .pt of the YOLO model to `PATH TODO`  
+    * Copy the .pt of the YOLO model to the /tests folder  
 
     * The conversion to openvino will be done by executing the test script, you will then find a folder with the name best_openvino_model
         ```
 4. Test the model (remember to have the G-Scope connected)  
-**Note:** You might need to update the model file name in the `SCRIPT TODO.py` script itself TODO
+**Note:** You might need to update the model file name in the testModel.py script itself
 **Note:** If you have the error ModuleNotFoundError: No module named 'ultralytics.nn.modules.conv'; 'ultralytics.nn.modules' is not a package, run `pip install --upgrade ultralytics`
 
     Put your finger under the microscope and check if capillaries are being detected.
