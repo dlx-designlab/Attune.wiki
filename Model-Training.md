@@ -137,17 +137,16 @@ sudo mv /usr/lib/python3.11/EXTERNALLY-MANAGED /usr/lib/python3.11/EXTERNALLY-MA
 3. Compile and test the custom model:
     * Download test scripts:
         ```
-        mkdir Attune
-        cd Attune
         git clone git@github.com:dlx-designlab/Attune.git
-        cd tests
+        git switch scope_pi_app
+        cd Attune/tests
         python3 testModel.py
         ```
 
     * Copy the .pt of the YOLO model to the /tests folder  
 
     * The conversion to openvino will be done by executing the test script, you will then find a folder with the name best_openvino_model
-        ```
+
 4. Test the model (remember to have the G-Scope connected)  
 **Note:** You might need to update the model file name in the testModel.py script itself
 **Note:** If you have the error ModuleNotFoundError: No module named 'ultralytics.nn.modules.conv'; 'ultralytics.nn.modules' is not a package, run `pip install --upgrade ultralytics`
