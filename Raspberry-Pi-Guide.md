@@ -27,7 +27,7 @@ update the `ssid=scoPi_##` line and save the file
 1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
-    * Change default password to "attune2020"
+    * Change default password to "attunePi5"
     * Check filesystem was properly expanded and is matching the SD card size: `df -h`
     * Install latest RaspbianOS updates   
     `sudo apt-get update && sudo apt-get upgrade`
@@ -36,15 +36,25 @@ update the `ssid=scoPi_##` line and save the file
 4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
 **IMPORTANT:** when installing `libuvc` use the modified version compatible with the G-Scope:  
 `git clone https://github.com/yurikleb/libuvc`
+OR
+enter these commands
+```
+sudo apt-get install build-essential cmake unzip pkg-config
+sudo apt-get install libusb-1.0-0-dev
+sudo apt-get install libjpeg-dev
+sudo apt-get install libturbojpeg0-dev
+pip install -vvv pupil-labs-uvc --timeout=60 --retries=10
+```
+**IMPORTANT:** You might need to run the pip command multiple times before it works 
 5. Install OpenCV 4: Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
-`pip3 install opencv-contrib-python==4.1.0.25`
+`pip install opencv-contrib-python`
 
 6. Install a few more required dependencies:  
 for file management:  
-`pip3 install pyfolder pyzip pyexiv2`  
+` pip install pyfolder pyzip py3exiv2 `
 for communication with the TMP and TOF sensors:  
-`pip3 install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
+`pip install adafruit-circuitpython-vl6180x adafruit-circuitpython-mlx90614`  
 7. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
 8. Attach a G-Scope to the Pi

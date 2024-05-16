@@ -15,20 +15,22 @@ Before importing to roboflow convert the .json files to .txt files using [label_
 
 This process takes the circles from labelme and converts them to squares, padding the squares by 10px in each direction. This padding improves object detection.
 
-# Roboflow
+# Roboflow YOLOv4
+
+## Roboflow
 Open Roboflow and create a new dataset with "Object Detection (Bounding Box)" as the Dataset Type.  
 Upload the images and .txt files to Roboflow, the images should be previewed with bounding boxes drawn over the apexes.  
 Generate a version of the dataset without resize (Auto-Orient is fine).  
 Under "Export your dataset" select the "YOLO Darknet" format and click "Get Link".  
 Copy the Jupyter snippet.  
 
-# Colab
+## Colab
 Open the [training Colab](https://colab.research.google.com/drive/1Iv-ZcJ93kTETEASVOFm0tEmFH8c4f27Z?usp=sharing) and replace the curl command under "Set up Custom Dataset for YOLOv4" with the one you copied previously.  
 Run the first two commands, if you don't have a Tesla T4 refresh the page and try again - it's substantially quicker.  
 Run the rest of the commands.  
 Download the cfg/custom-yolov4-tiny-detector.cfg and backup/backup/custom-yolov4-tiny-detector_best.weights files from the darknet folder in the Colab sidebar.  
 
-# Convert to TensorTR
+## Convert to TensorTR
 At the end of the previous step, you should have 2 files: .cfg and .weights  
 You can also download the latest version from [here](https://drive.google.com/drive/u/1/folders/136dqbZByFWj8gAgZn6YKGu23IRrQTnVt)  
 You will need to **convert them to an ONNX and then to TRT format** on the machine that will be running the detection software.  
@@ -99,3 +101,56 @@ You will need to **convert them to an ONNX and then to TRT format** on the machi
     python3 trt_yolo.py --usb 0 -m [model-file-name-without-extension] -c 1
     ```  
     Put your finger under the microscope and check if capillaries are being detected.
+
+# Roboflow YOLOv8 (on Raspberyy Pi 5)
+
+## Roboflow
+Open Roboflow and create a new dataset with "Object Detection (Bounding Box)" as the Dataset Type.  
+Upload the images and .txt files to Roboflow, the images should be previewed with bounding boxes drawn over the apexes.  
+Generate a version of the dataset without resize (Auto-Orient is fine).  
+Under "Export your dataset" select the "YOLOv8" format, check the show download code box.  
+Copy the Jupyter snippet.  
+
+## Colab
+Open the [training Colab](https://colab.research.google.com/drive/1ZI6sbpvouBnP14TJBPggpMdc9fW8LtpM?usp=drive_link) and replace the code block under "Step 5: EXporting dataset" with the one you copied previously then, run the code.
+Before running the next command, change the model parameter to yolov8n.pt, change the data parameter and put the correct location (Warning : you might need to also change some locations in the data.yaml file). Finally change the imgsz to 224 and you can choose a number of epochs.
+Download the apex-detection-8/runs/detect/train/weights/best.pt file from the content folder in the Colab sidebar.  
+
+## Convert to OpenVino
+At the end of the previous step, you should have a best.pt file.  
+You can also download the latest version from [here](https://drive.google.com/drive/folders/1mSb23cLzP1uFV3qQb69tc4ZwrNPvMu8D?usp=drive_link)  
+You will need to **convert them to openvino** on the machine that will be running the detection software.  
+
+**The instructions below are for the Raspberry Pi 5**
+
+1. Install the requirements.txt file from [this project](https://github.com/Arijit1080/Licence-Plate-Detection-using-YOLO-V8) and run on the RPI5 the command 
+```
+pip install -r requirements.txt
+```
+**Note:** If you encounter errors when using the pip command, use a python environment by following [this link](https://github.com/DAVIDNYARKO123/pyenv) or run this command :
+```
+sudo mv /usr/lib/python3.11/EXTERNALLY-MANAGED /usr/lib/python3.11/EXTERNALLY-MANAGED.old
+```
+
+2. Make sure the G-Scope is connected and working (follow steps 8-15 [here](https://github.com/dlx-designlab/Attune/wiki/Raspberry-Pi-Guide#Fresh-Install-Step-by-Step) OR if it is only for testing simply plug it in)
+
+3. Compile and test the custom model:
+    * Download test scripts:
+        ```
+        mkdir Attune
+        cd Attune
+        git clone PUT TEST SCRIPT HERE TODO
+        cd PUT LOCATION OF SCRIPT TODO
+        python3 SCRIPT TODO
+        ```
+
+    * Copy the .pt of the YOLO model to `PATH TODO`  
+
+    * The conversion to openvino will be done by executing the test script, you will then find a folder with the name best_openvino_model
+        ```
+4. Test the model (remember to have the G-Scope connected)  
+**Note:** You might need to update the model file name in the `SCRIPT TODO.py` script itself TODO
+**Note:** If you have the error ModuleNotFoundError: No module named 'ultralytics.nn.modules.conv'; 'ultralytics.nn.modules' is not a package, run `pip install --upgrade ultralytics`
+
+    Put your finger under the microscope and check if capillaries are being detected.
+
