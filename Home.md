@@ -32,6 +32,7 @@ In the **config.h** file in the GRBL library
 ## Motors
 * [Nema8 Stepper 2x2x4cm ](https://www.omc-stepperonline.com/nema-8-bipolar-1-8deg-1-4ncm-1-98oz-in-0-2a-20x20x28mm-4-wires-8hs11-0204s)
 * [Stepper Drivers - DRV8825](https://www.pololu.com/product/2133)
+* [Adjusting the Vref of the Driver](https://zerotohero.engineering/setting-vref-for-drv8825-and-a4988-motor-drivers/)
 
 # Software / Firmware
 ## GRBL
