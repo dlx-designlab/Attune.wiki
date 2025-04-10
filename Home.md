@@ -29,6 +29,9 @@ In the **config.h** file in the GRBL library
 * [TOF Sensor](https://www.adafruit.com/product/3316)
 * [Temperature Sensor](https://www.adafruit.com/product/1748)
 
+To make sure the sensors are detected on the Raspberry, run this command : 
+`i2cdetect -q -y 1 `  
+
 ## Motors
 * [Nema8 Stepper 2x2x4cm ](https://www.omc-stepperonline.com/nema-8-bipolar-1-8deg-1-4ncm-1-98oz-in-0-2a-20x20x28mm-4-wires-8hs11-0204s)
 * [Stepper Drivers - DRV8825](https://www.pololu.com/product/2133)
