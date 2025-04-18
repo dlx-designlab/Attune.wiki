@@ -15,7 +15,7 @@
 
 
 
-## Assembly Manual:
+## Assembly Manual
 Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
 ### Pre-Assembly Fabrication
 1. Laser Cutting and 3D Printing:
@@ -203,7 +203,7 @@ IMPORTNANT: Don't forget to fully fasten the 4 bolts on each motor after the cal
 8. Insert Pins into side walls and front rails (add pics / animation)
 ![enclosure assembly animation](https://github.com/dlx-designlab/Attune/blob/master/img/enclosure-animation-full.gif )
 
-## Calibration and QA:
+## Calibration and QA
 The machine default settings are stored in the `Attune/scope_control_app/scope_settings.json` file.  
 Use this file to optimize the default machine settings. 
 
