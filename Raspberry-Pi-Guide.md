@@ -26,7 +26,7 @@ update the `ssid=scoPi_##` line and save the file
 ## Fresh Install Step by Step
 1. Install the latest version of the OS (Bookworm version) for the Raspberry pi 5 by using [this installer](https://www.raspberrypi.com/software/). If the latest version of the OS is not a Bookworm one, find the latest version of Bookworm by using [the history of releases](https://en.wikipedia.org/wiki/Raspberry_Pi_OS#Releases) and [the files to download](https://www.raspberrypi.com/software/operating-systems/)
 2. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield
-2. Configure all Raspbian OS Settings:
+3. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
     * Change default password to "attunePi5"
     * Check filesystem was properly expanded and is matching the SD card size: `df -h`
@@ -40,8 +40,8 @@ pip3 install bCNC
 ```
 (If you have issus with bCNC, here is the [github](https://github.com/vlachoudis/bCNC/wiki/Installation))
 
-3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
-4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
+5. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
+6. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
 **IMPORTANT:** when installing `libuvc` use the modified version compatible with the G-Scope:  
 `git clone https://github.com/yurikleb/libuvc`
 OR
@@ -55,11 +55,11 @@ pip install -vvv pupil-labs-uvc --timeout=60 --retries=10
 ```
 **IMPORTANT:** You might need to run the pip command multiple times before it works 
 
-5. Install OpenCV : Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
+7. Install OpenCV : Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip install opencv-contrib-python`
 
-6. Install a few more required dependencies:  
+8. Install a few more required dependencies:  
 for file management:  
 ` pip install pyfolder pyzip pyexiv2`
 **IMPORTANT:**If pyexiv2 is not working, run `sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev` then `pip3 install py3exiv2`
@@ -68,26 +68,26 @@ for communication with the TMP and TOF sensors:
 `pip3 install adafruit-circuitpython-vl6180x`
 `pip3 install adafruit-circuitpython-mlx90614`  
 
-7. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
+9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
-8. Attach a G-Scope to the Pi
-9. Clone the "scope_pi_app" branch of this repo:  
+10. Attach a G-Scope to the Pi
+11. Clone the "scope_pi_app" branch of this repo:  
 `mkdir ~/Projects`  
 `cd ~/Projects/`  
 `git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
-10. Try running the scope control app:  
+12. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
 Open a browser and navigate to: http://localhost:5000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 **IMPORTANT:** If the scope does not work, put the firmware on version 1.4.2
-11. Grab a coffee
-12. In Pi Preferences > Raspberry Pi Configuration:  
+13. Grab a coffee
+14. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-13. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1)  
+15. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1)  
 
-14. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
+16. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`  
 `sudo reboot now`  
@@ -116,7 +116,7 @@ If everything was installed correctly you should see the video feed from the sco
   
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
-15. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+17. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
