@@ -24,13 +24,21 @@ update the `ssid=scoPi_##` line and save the file
     - Connection to http://192.168.4.1:8000  works from another device (phone or laptop)
 
 ## Fresh Install Step by Step
-1. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield and setup the lastest Raspbian-OS with GRBL Support
+1. Install the latest version of the OS (Bookworm version) for the Raspberry pi 5 by using [this installer](https://www.raspberrypi.com/software/). If the latest version of the OS is not a Bookworm one, find the latest version of Bookworm by using [the history of releases](https://en.wikipedia.org/wiki/Raspberry_Pi_OS#Releases) and [the files to download](https://www.raspberrypi.com/software/operating-systems/)
+2. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield
 2. Configure all Raspbian OS Settings:
     * Configure Wifi connection, Timezone and Languge Settings.
     * Change default password to "attunePi5"
     * Check filesystem was properly expanded and is matching the SD card size: `df -h`
     * Install latest RaspbianOS updates   
     `sudo apt-get update && sudo apt-get upgrade`
+
+4. Install the bCNC drivers by using these commmands : 
+```
+pip config set global.break-system-packages true
+pip3 install bCNC
+```
+(If you have issus with bCNC, here is the [github](https://github.com/vlachoudis/bCNC/wiki/Installation))
 
 3. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
 4. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
