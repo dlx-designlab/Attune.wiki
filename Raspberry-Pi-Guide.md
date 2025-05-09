@@ -78,7 +78,10 @@ Basically you only need the dependencies from step #2 and then install openCV vi
    `pip install pyfolder pyzip pyexiv2 icecream`  
      
    **IMPORTANT:** If the pyexiv2 install is not working, try:  
-   `sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev` then `pip3 install py3exiv2`.  
+   ```
+   sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev`  
+   pip3 install py3exiv2
+   ``` 
      
    For communication with the TMP and TOF sensors:  
    ```
