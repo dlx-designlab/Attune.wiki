@@ -88,8 +88,10 @@ Basically you only need the dependencies from step #2 and then install openCV vi
    ```  
         
    For Image Processing:
-   `pip install ultralytics`
-   `scikit-image`
+   ```
+   pip install ultralytics
+   pip install scikit-image
+   ```
 
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
