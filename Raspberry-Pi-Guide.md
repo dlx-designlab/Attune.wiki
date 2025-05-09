@@ -75,7 +75,7 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 
 8. Install a few more required dependencies:  
    For file management:  
-   `pip install pyfolder pyzip pyexiv2`  
+   `pip install pyfolder pyzip pyexiv2 icecream`  
      
    **IMPORTANT:** If the pyexiv2 install is not working, try:  
    `sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev` then `pip3 install py3exiv2`.  
@@ -85,7 +85,11 @@ Basically you only need the dependencies from step #2 and then install openCV vi
    pip3 install adafruit-circuitpython-neopixel
    pip3 install adafruit-circuitpython-vl6180x
    pip3 install adafruit-circuitpython-mlx90614
-   ```
+   ```  
+        
+   For Image Processing:
+   `pip install ultralytics`
+   `scikit-image`
 
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
