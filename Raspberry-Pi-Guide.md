@@ -33,40 +33,59 @@ update the `ssid=scoPi_##` line and save the file
     * Install latest RaspbianOS updates   
     `sudo apt-get update && sudo apt-get upgrade`
 
-4. Install the bCNC drivers by using these commmands : 
-```
-pip config set global.break-system-packages true
-pip3 install bCNC
-```
-(If you have issus with bCNC, here is the [github](https://github.com/vlachoudis/bCNC/wiki/Installation))
+4. Install the [bCNC](https://github.com/vlachoudis/bCNC/wiki/Installation): 
+    ```
+    pip config set global.break-system-packages true
+    pip3 install bCNC
+    ```
 
-5. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using one of the g-code tools on the pi desktop.
-6. Install CMake, and [pyuvc](https://github.com/pupil-labs/pyuvc) following [those instructions](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
-**IMPORTANT:** when installing `libuvc` use the modified version compatible with the G-Scope:  
-`git clone https://github.com/yurikleb/libuvc`
-OR
-enter these commands
-```
-sudo apt-get install build-essential cmake unzip pkg-config
-sudo apt-get install libusb-1.0-0-dev
-sudo apt-get install libjpeg-dev
-sudo apt-get install libturbojpeg0-dev
-pip install -vvv pupil-labs-uvc --timeout=60 --retries=10
-```
-**IMPORTANT:** You might need to run the pip command multiple times before it works 
+5. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using bCNC.
+6. Install CMake, our custom version of [libuvc](https://github.com/yurikleb/libuvc) and [pyuvc](https://github.com/pupil-labs/pyuvc) 
+   ```
+   sudo apt-get install build-essential cmake unzip pkg-config
+   sudo apt-get install libusb-1.0-0-dev
+   sudo apt-get install libjpeg-dev
+   sudo apt-get install libturbojpeg0-dev
+   pip install -vvv pupil-labs-uvc --timeout=60 --retries=10
+   ```
+   Install our custom version of `libuvc` modified for the G-Scope:  
+   ```
+   cd ~/Downloads
+   git clone https://github.com/yurikleb/libuvc
+   cd libuvc/  
+   mkdir build  
+   cd build  
+   cmake ..  
+   make && sudo make install  
+   sudo ldconfig  
+   ```
+
+   Set UDEV rules:
+   ```
+   echo 'SUBSYSTEM=="usb",  ENV{DEVTYPE}=="usb_device", GROUP="plugdev", MODE="0664"' | sudo tee /etc/udev/rules.d/10-libuvc.rules > /dev/null  
+   sudo udevadm trigger
+   ```
+
+   **Tip:** If you run into problems, try [this thread](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
+
 
 7. Install OpenCV : Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
 Basically you only need the dependencies from step #2 and then install openCV via this command:  
 `pip install opencv-contrib-python`
 
 8. Install a few more required dependencies:  
-for file management:  
-` pip install pyfolder pyzip pyexiv2`
-**IMPORTANT:**If pyexiv2 is not working, run `sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev` then `pip3 install py3exiv2`
-for communication with the TMP and TOF sensors:  
-`pip3 install adafruit-circuitpython-neopixel`
-`pip3 install adafruit-circuitpython-vl6180x`
-`pip3 install adafruit-circuitpython-mlx90614`  
+   For file management:  
+   `pip install pyfolder pyzip pyexiv2`  
+     
+   **IMPORTANT:** If the pyexiv2 install is not working, try:  
+   `sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev` then `pip3 install py3exiv2`.  
+     
+   For communication with the TMP and TOF sensors:  
+   ```
+   pip3 install adafruit-circuitpython-neopixel
+   pip3 install adafruit-circuitpython-vl6180x
+   pip3 install adafruit-circuitpython-mlx90614
+   ```
 
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
