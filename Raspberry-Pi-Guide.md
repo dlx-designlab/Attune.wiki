@@ -99,10 +99,10 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
 10. Attach a G-Scope to the Pi
-11. Clone the "scope_pi_app" branch of this repo:  
+11. Clone the "scope_pi_app_RPI5" branch of this repo:  
 `mkdir ~/Projects`  
 `cd ~/Projects/`  
-`git clone --single-branch --branch scope_pi_app https://github.com/dlx-designlab/Attune.git`
+`git clone --single-branch --branch scope_pi_app_RPI5 https://github.com/dlx-designlab/Attune.git`
 12. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
