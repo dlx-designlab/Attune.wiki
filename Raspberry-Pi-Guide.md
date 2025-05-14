@@ -99,23 +99,26 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
 **IMPORTANT:** Protoneer CNC Shield - the SDA and SCL pins of the I2C/GROVE connector are flipped. Make sure to cross solder the cables connected to those pins. more info [here](https://github.com/dlx-designlab/Attune/blob/Python_CV_Tests/img/cnc-board-i2c.jpg) and [here](https://forum.protoneer.co.nz/viewtopic.php?f=22&t=7656).
 10. Attach a G-Scope to the Pi
-11. Clone the "scope_pi_app_RPI5" branch of this repo:  
+11. Clone the "scope_pi_app_RPI5" branch of this repo :  
 `mkdir ~/Projects`  
 `cd ~/Projects/`  
 `git clone --single-branch --branch scope_pi_app_RPI5 https://github.com/dlx-designlab/Attune.git`
-12. Try running the scope control app:  
+12. Create a new folder `captured_pics`: 
+`cd Projects/Attune/scope_control_app/static`
+`mkdir captured_pics`
+13. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
 `flask run`  
 Open a browser and navigate to: http://localhost:5000/  
 If everything was installed correctly you should see the video feed from the scope (G-Scope light should turn on) and be able to adjust the scope controls.
 **IMPORTANT:** If the scope does not work, put the firmware on version 1.4.2
-13. Grab a coffee
-14. In Pi Preferences > Raspberry Pi Configuration:  
+14. Grab a coffee
+15. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-15. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1)  
+16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1)  
 
-16. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
+17. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
 `pip3 install gunicorn`  
 `sudo reboot now`  
@@ -144,7 +147,7 @@ If everything was installed correctly you should see the video feed from the sco
   
     More details in [this tutorial](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-xvii-deployment-on-linux)  
 
-17. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
+18. Save your current setup in an IMG file: [Cloning the SD Card](https://beebom.com/how-clone-raspberry-pi-sd-card-windows-linux-macos/)  
 The backup IMG will be quite big (same size as the SD card), shrink it using this [handy script](https://github.com/Drewsif/PiShrink)
 
 # Maintenance 
