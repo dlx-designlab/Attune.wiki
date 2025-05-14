@@ -103,8 +103,8 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 `mkdir ~/Projects`  
 `cd ~/Projects/`  
 `git clone --single-branch --branch scope_pi_app_RPI5 https://github.com/dlx-designlab/Attune.git`
-12. Create a new folder `captured_pics`: 
-`cd Projects/Attune/scope_control_app/static`
+12. Create a new folder for the pictures captured :  
+`cd Projects/Attune/scope_control_app/static`  
 `mkdir captured_pics`
 13. Try running the scope control app:  
 `cd ~/Projects/Attune/scope_control_app`  
