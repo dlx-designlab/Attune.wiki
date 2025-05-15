@@ -75,11 +75,9 @@ Basically you only need the dependencies from step #2 and then install openCV vi
 
 8. Install a few more required dependencies:  
    For file management:  
-   `pip install pyfolder pyzip pyexiv2 icecream`  
-     
-   **IMPORTANT:** If the pyexiv2 install is not working, try:  
    ```
-   sudo apt-get install build-essential python-all-dev libexiv2-dev libboost-python-dev`  
+   pip install pyfolder pyzip pyexiv2 icecream
+   sudo apt-get install build-essential libexiv2-dev libboost-python-dev  
    pip3 install py3exiv2
    ``` 
      
@@ -94,6 +92,7 @@ Basically you only need the dependencies from step #2 and then install openCV vi
    ```
    pip install ultralytics
    pip install scikit-image
+   pip install openvino
    ```
 
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
