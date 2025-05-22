@@ -27,7 +27,8 @@ update the `ssid=scoPi_##` line and save the file
 1. Install the latest version of the OS (Bookworm version) for the Raspberry pi 5 by using [this installer](https://www.raspberrypi.com/software/). If the latest version of the OS is not a Bookworm one, find the latest version of Bookworm by using [the history of releases](https://en.wikipedia.org/wiki/Raspberry_Pi_OS#Releases) and [the files to download](https://www.raspberrypi.com/software/operating-systems/)
 2. Follow [this tutorial](https://wiki.protoneer.co.nz/Raspberry_Pi_CNC_-_Quick_Start_Guide#What_you_will_need_to_get_started) to assemble the Pi + CNC Shield
 3. Configure all Raspbian OS Settings:
-    * Configure Wifi connection, Timezone and Languge Settings.
+    * Change username by "attunePi5"
+    * Configure Wifi connection, Timezone and Language Settings.
     * Change default password to "attunePi5"
     * Check filesystem was properly expanded and is matching the SD card size: `df -h`
     * Install latest RaspbianOS updates   
@@ -142,7 +143,7 @@ And then change some settings to access this hotspot :
     Input the following settings and save the file:  
     ```
     [program:scope_app]
-    command=/home/attunePi5/.local/bin/gunicorn -b localhost:8000 --workers=1 --threads=4 app:APP
+    command=/home/attunePi5/.local/bin/gunicorn -b 0.0.0.0:8000 --workers=1 --threads=4 app:APP
     directory=/home/attunePi5/Projects/Attune/scope_control_app
     user=attunePi5
     autostart=true
