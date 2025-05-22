@@ -69,8 +69,20 @@ update the `ssid=scoPi_##` line and save the file
    **Tip:** If you run into problems, try [this thread](https://github.com/pupil-labs/pyuvc/issues/62#issuecomment-603061122)  
 
 
-7. Install OpenCV : Try Method 1 (pip install) from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
-Basically you only need the dependencies from step #2 and then install openCV via this command:  
+7. Install OpenCV : 
+   ```
+   sudo apt-get install build-essential cmake pkg-config
+   sudo apt-get install libjpeg-dev libtiff5-dev libpng-dev
+   sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
+   sudo apt-get install libxvidcore-dev libx264-dev
+   sudo apt-get install libfontconfig1-dev libcairo2-dev
+   sudo apt-get install libgdk-pixbuf2.0-dev libpango1.0-dev
+   sudo apt-get install libgtk2.0-dev libgtk-3-dev
+   sudo apt-get install libatlas-base-dev gfortran
+   sudo apt-get install python3-dev   
+   ``` 
+You can have more information in step #2 from [this tutorial](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/).  
+Then install openCV via this command:  
 `pip install opencv-contrib-python`
 
 8. Install a few more required dependencies:  
@@ -92,7 +104,6 @@ Basically you only need the dependencies from step #2 and then install openCV vi
    ```
    pip install ultralytics
    pip install scikit-image
-   pip install openvino
    ```
 
 9. Check [SPI](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#spi-on-pi), [Remote GPIO](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html) and [I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi) are enabled  
@@ -115,7 +126,10 @@ If everything was installed correctly you should see the video feed from the sco
 15. In Pi Preferences > Raspberry Pi Configuration:  
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
-16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1)  
+16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1) with the IPV4 address set to 192.168.4.1
+And then change some settings to access this hotspot : 
+`sudo nmcli connection modify "attunetest" 802-11-wireless.band bg`  
+`sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`   
 
 17. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
@@ -128,9 +142,9 @@ If everything was installed correctly you should see the video feed from the sco
     Input the following settings and save the file:  
     ```
     [program:scope_app]
-    command=/home/pi/.local/bin/gunicorn -b localhost:8000 --workers=1 --threads=4 app:APP
-    directory=/home/pi/Projects/Attune/scope_control_app
-    user=pi
+    command=/home/attunePi5/.local/bin/gunicorn -b localhost:8000 --workers=1 --threads=4 app:APP
+    directory=/home/attunePi5/Projects/Attune/scope_control_app
+    user=attunePi5
     autostart=true
     autorestart=true
     stopasgroup=true
