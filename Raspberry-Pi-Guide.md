@@ -132,9 +132,10 @@ If everything was installed correctly you should see the video feed from the sco
     - Enable the SSH interface
 
 16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1) with the IPV4 address set to 192.168.4.1
+
 And then change some settings to access this hotspot :  
-`sudo nmcli connection modify "attunetest" 802-11-wireless.band bg`  
-`sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`      
+   `sudo nmcli connection modify "attunetest" 802-11-wireless.band bg`  
+   `sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`      
 
 17. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
