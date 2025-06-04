@@ -39,6 +39,10 @@ update the `ssid=scoPi_##` line and save the file
     pip config set global.break-system-packages true
     pip3 install bCNC
     ```
+Then launch bCNC to initialize the home coordinates (HOME the motors, then set the coordinates of X, Y and Z to 0). Type this to launch bCNC : 
+    ```
+    bCNC
+    ```
 
 5. Attach a Motor Driver + Stepper Motor and test GRBL motor control Works as expected using bCNC.
 6. Install CMake, our custom version of [libuvc](https://github.com/yurikleb/libuvc) and [pyuvc](https://github.com/pupil-labs/pyuvc) 
