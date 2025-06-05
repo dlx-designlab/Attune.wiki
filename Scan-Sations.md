@@ -26,7 +26,7 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
   - [z-motor bracket](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/z-bracket.stl)
   - [z-axis microscope holder](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/z-axis-scope-holder.stl)
   - [z-axis microscope holder spacer](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/z-clamp-spacer.stl)
-  - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/limit-switch-spacer.stl)
+  - [limit switch spacer (x2)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/limit-switch-spacer-V2.stl)
   - [TOF range sensor mount](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/tof-sensor-mount.stl)  
   - [FTDI Board Adapter](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/FTDI-Adapter.stl)
   - [finger rest](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/finger_rest.stl)  
@@ -41,7 +41,8 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
   - [top compartment cover](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Top%20Cover.stl)
   - [top compartment frame](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Compartment.stl)
   - [side panel pins x2](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/side-panel-pin.stl)
-
+  - [temperature sensor](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Temp_sensor_support.stl)
+  - [step down support](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/StepDown_support.stl)
   
 * Laser-cut acrylic parts:
   - [hand rest / scope mount plate (5mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Scope-Plate.dxf)
