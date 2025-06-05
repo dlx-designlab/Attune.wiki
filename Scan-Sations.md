@@ -51,7 +51,7 @@ Detailed Photos can be found [here](https://photos.app.goo.gl/Vhz6LPEAj7ewaac58)
   - [phone/tablet rest plate (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Front-top-panel.dxf)
   - [front cover plate (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/Front-Bottom-panel.dxf)
   - [two side panels (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/side-panels.dxf)
-  - [electric assembly plate (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/electric-assembly-jetson-plate-v2.dxf)
+  - [electric assembly plate (3mm)](https://github.com/dlx-designlab/Attune/blob/master/Hardware/cad_files/plate_RPI5_V2.dxf)
 
 * Sand and drill 3D printed parts 
 * Place 6 Inserts in the following parts:
