@@ -139,7 +139,8 @@ If everything was installed correctly you should see the video feed from the sco
 
 And then change some settings to access this hotspot :  
    `sudo nmcli connection modify "attunetest" 802-11-wireless.band bg`  
-   `sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`      
+   `sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`  
+Make sure to delete or remove the prority on the others WIFI you have used.    
 
 17. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
 `sudo apt-get install supervisor`  
