@@ -4,7 +4,8 @@ We are using GRBL 1.1 which comes pre-installed on the RaspberryPi CNC Hat.
 More information about working with and configuring GRBL can be found on the [GRBL Settings Wiki](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration)
 
 :warning: IMPORTANT: [Double Check the VREF](https://www.circuitist.com/how-to-set-driver-current-a4988-drv8825-tmc2208-tmc2209/) of the motor drives before performing the calibration below.
-The volate on each motor should be 200mV but you can increase it to 500mV maximum if the motor has difficulties to move.
+
+The voltage on each motor should be `200 mV` but you can increase it to `500 mV` maximum if the motor has difficulties to move.
 
 The easiest way to configure and check GRBL settings, such as motion limits and motor behavior is via the bCNC software:
 1. If it's not pre-installed on the system, get it via pip: 
