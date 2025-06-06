@@ -4,7 +4,7 @@ See some details about the project specs and guidelines below
 
 # Hardware
 
-## Jetscope Operation Manual
+## Operation Manual
 Click the thumbnail below to view the video:  
 [![Jetscope Manual](https://img.youtube.com/vi/KwEPPjL5W6o/0.jpg)](https://youtu.be/KwEPPjL5W6o)
 
