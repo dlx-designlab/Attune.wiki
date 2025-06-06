@@ -135,17 +135,47 @@ If everything was installed correctly you should see the video feed from the sco
     - Change Pi boot settings to "Boot to CLI"
     - Enable the SSH interface
 
-16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/) (only the step 1) with the IPV4 address set to 192.168.4.1
+16. [Configure the Pi as an Access Point](https://astroisk.nl/astronomy-in-the-field-setting-up-a-raspberry-pi-5-as-a-wifi-access-point/)  
+    (only step 1) with the SSID set to `attune-##` and the IPV4 address set to `192.168.4.1`
+  
+    Then change some settings to access this hotspot :  
+    ```    
+    sudo nmcli connection modify "attune-##" 802-11-wireless.band bg
+    sudo nmcli connection modify "attune-##" 802-11-wireless.channel 6
+    ```  
+    Make sure to delete or remove the prority on the others WIFI you have used.  
+    
+    Another option is to update the hotspot `.nmconnection` config file in `/etc/NetworkManager/system-connections/`  
+    Sample config:
+    ```
+	[connection]
+	id=attune-###
+	uuid=###-###-###-###-###
+	type=wifi
+	interface-name=wlan0
+	timestamp=###
 
-And then change some settings to access this hotspot :  
-   `sudo nmcli connection modify "attunetest" 802-11-wireless.band bg`  
-   `sudo nmcli connection modify "attunetest" 802-11-wireless.channel 6`  
-Make sure to delete or remove the prority on the others WIFI you have used.    
+	[wifi]
+	band=bg
+	channel=6
+	mode=ap
+	ssid=attune-###
 
-17. Setup a server and make the "scope_control_app" run Automatically when the Pi boots up:  
-`sudo apt-get install supervisor`  
-`pip3 install gunicorn`  
-`sudo reboot now`  
+	[ipv4]
+	address1=192.168.4.1/24
+	method=shared
+
+	[ipv6]
+	addr-gen-mode=stable-privacy
+	method=shared
+    ```
+
+17. Setup a server and make the "scope_control_app" run automatically when the Pi boots up:  
+    ```
+    sudo apt-get install supervisor
+    pip3 install gunicorn
+    sudo reboot now
+    ```
   
     create a new config file for the "scope_control_app":   
     `sudo nano /etc/supervisor/conf.d/scope_app.conf`  
