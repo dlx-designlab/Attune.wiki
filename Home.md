@@ -1,5 +1,5 @@
 # Welcome to the Attune Project Wiki
-See some details about the project specs and guidelines below
+
 ![Prototype v1 pic](https://github.com/dlx-designlab/Attune/blob/master/img/device-final-assembly.JPG)
 
 # Hardware
@@ -44,7 +44,6 @@ See [GRBL Page](https://github.com/dlx-designlab/Attune/wiki/GRBL) for more info
 
 ## Microscope Control
 * [G-Scope Firmwares and Uploader](https://drive.google.com/drive/u/0/folders/1rbuHPXCD_8iMz7jaTIC8zG0RAdadoAn5)
-* Node.js Based [UVCC](https://www.npmjs.com/package/uvcc)
 * [Python UVC Library](https://github.com/pupil-labs/pyuvc)
 * [RaspberryPi Webcam](https://www.raspberrypi.org/documentation/usage/webcams/)
 * [Linux V4L2-CTL](https://www.kurokesu.com/main/2016/01/16/manual-usb-camera-settings-in-linux/)
